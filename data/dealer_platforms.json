@@ -1,0 +1,8394 @@
+{
+ "Albany Subaru": {
+  "site": "https://www.albanysubaru.com",
+  "status": 403,
+  "final": "https://www.albanysubaru.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.albanysubaru.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.albanysubaru.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.albanysubaru.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.albanysubaru.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.albanysubaru.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "All Star Ford": {
+  "site": "https://allstarford.net",
+  "status": 403,
+  "final": "https://allstarford.net/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://allstarford.net/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://allstarford.net/",
+    403,
+    0
+   ],
+   [
+    "https://www.allstarford.net/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.allstarford.net/",
+    403,
+    0
+   ],
+   [
+    "https://allstarford.net/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Ammaar's Toyota Vacaville": {
+  "site": "https://www.toyotavacaville.com",
+  "status": 403,
+  "final": "https://www.toyotavacaville.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.toyotavacaville.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.toyotavacaville.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.toyotavacaville.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.toyotavacaville.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.toyotavacaville.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Anderson Honda": {
+  "site": "http://www.andersonhonda.com",
+  "status": 200,
+  "final": "https://www.andersonhonda.com/newcar-inventory-en-us.htm",
+  "len": 499983,
+  "platform": "",
+  "attempts": [
+   [
+    "http://www.andersonhonda.com/searchnew.aspx",
+    200,
+    499983
+   ]
+  ]
+ },
+ "Antioch Chrysler Jeep Dodge Inc": {
+  "site": "https://www.antiochchryslerjeepdodge.com",
+  "status": 403,
+  "final": "https://www.antiochchryslerjeepdodge.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.antiochchryslerjeepdodge.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.antiochchryslerjeepdodge.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.antiochchryslerjeepdodge.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.antiochchryslerjeepdodge.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.antiochchryslerjeepdodge.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Antioch Toyota": {
+  "site": "https://antiochtoyota.com",
+  "status": 403,
+  "final": "https://antiochtoyota.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://antiochtoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://antiochtoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.antiochtoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.antiochtoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://antiochtoyota.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Auburn Chrysler Dodge Jeep Ram": {
+  "site": "https://auburnjeep.com",
+  "status": 403,
+  "final": "https://auburnjeep.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://auburnjeep.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://auburnjeep.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.auburnjeep.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.auburnjeep.com/",
+    403,
+    0
+   ],
+   [
+    "https://auburnjeep.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Auburn Honda": {
+  "site": "https://www.auburnhonda.com",
+  "status": 403,
+  "final": "https://www.auburnhonda.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.auburnhonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.auburnhonda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.auburnhonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.auburnhonda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.auburnhonda.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Auburn Toyota": {
+  "site": "https://www.auburntoyota.com",
+  "status": 403,
+  "final": "https://www.auburntoyota.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.auburntoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.auburntoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.auburntoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.auburntoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.auburntoyota.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Audi Burlingame": {
+  "site": "https://audiburlingame.com",
+  "status": 500,
+  "final": "https://audiburlingame.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://audiburlingame.com/searchnew.aspx",
+    500,
+    0
+   ],
+   [
+    "https://audiburlingame.com/",
+    503,
+    0
+   ],
+   [
+    "https://www.audiburlingame.com/searchnew.aspx",
+    500,
+    0
+   ],
+   [
+    "https://www.audiburlingame.com/",
+    503,
+    0
+   ],
+   [
+    "https://audiburlingame.com/new-inventory/index.htm",
+    500,
+    0
+   ]
+  ]
+ },
+ "Audi Concord": {
+  "site": "https://audiconcord.com",
+  "status": 500,
+  "final": "https://audiconcord.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://audiconcord.com/searchnew.aspx",
+    500,
+    0
+   ],
+   [
+    "https://audiconcord.com/",
+    503,
+    0
+   ],
+   [
+    "https://www.audiconcord.com/searchnew.aspx",
+    500,
+    0
+   ],
+   [
+    "https://www.audiconcord.com/",
+    503,
+    0
+   ],
+   [
+    "https://audiconcord.com/new-inventory/index.htm",
+    500,
+    0
+   ]
+  ]
+ },
+ "Audi Elk Grove": {
+  "site": "https://audielkgrove.com",
+  "status": 500,
+  "final": "https://audielkgrove.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://audielkgrove.com/searchnew.aspx",
+    500,
+    0
+   ],
+   [
+    "https://audielkgrove.com/",
+    503,
+    0
+   ],
+   [
+    "https://www.audielkgrove.com/searchnew.aspx",
+    500,
+    0
+   ],
+   [
+    "https://www.audielkgrove.com/",
+    503,
+    0
+   ],
+   [
+    "https://audielkgrove.com/new-inventory/index.htm",
+    500,
+    0
+   ]
+  ]
+ },
+ "Audi Fremont": {
+  "site": "https://audioffremont.com",
+  "status": 500,
+  "final": "https://audioffremont.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://audioffremont.com/searchnew.aspx",
+    500,
+    0
+   ],
+   [
+    "https://audioffremont.com/",
+    503,
+    0
+   ],
+   [
+    "https://www.audioffremont.com/searchnew.aspx",
+    500,
+    0
+   ],
+   [
+    "https://www.audioffremont.com/",
+    503,
+    0
+   ],
+   [
+    "https://audioffremont.com/new-inventory/index.htm",
+    500,
+    0
+   ]
+  ]
+ },
+ "Audi Livermore": {
+  "site": "https://livermoreaudi.com",
+  "status": 500,
+  "final": "https://livermoreaudi.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://livermoreaudi.com/searchnew.aspx",
+    500,
+    0
+   ],
+   [
+    "https://livermoreaudi.com/",
+    503,
+    0
+   ],
+   [
+    "https://www.livermoreaudi.com/searchnew.aspx",
+    500,
+    0
+   ],
+   [
+    "https://www.livermoreaudi.com/",
+    503,
+    0
+   ],
+   [
+    "https://livermoreaudi.com/new-inventory/index.htm",
+    500,
+    0
+   ]
+  ]
+ },
+ "Audi Marin": {
+  "site": "https://audimarin.com",
+  "status": 500,
+  "final": "https://audimarin.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://audimarin.com/searchnew.aspx",
+    500,
+    0
+   ],
+   [
+    "https://audimarin.com/",
+    503,
+    0
+   ],
+   [
+    "https://www.audimarin.com/searchnew.aspx",
+    500,
+    0
+   ],
+   [
+    "https://www.audimarin.com/",
+    503,
+    0
+   ],
+   [
+    "https://audimarin.com/new-inventory/index.htm",
+    500,
+    0
+   ]
+  ]
+ },
+ "Audi Modesto": {
+  "site": "https://audimodesto.com",
+  "status": 500,
+  "final": "https://audimodesto.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://audimodesto.com/searchnew.aspx",
+    500,
+    0
+   ],
+   [
+    "https://audimodesto.com/",
+    503,
+    0
+   ],
+   [
+    "https://www.audimodesto.com/searchnew.aspx",
+    500,
+    0
+   ],
+   [
+    "https://www.audimodesto.com/",
+    503,
+    0
+   ],
+   [
+    "https://audimodesto.com/new-inventory/index.htm",
+    500,
+    0
+   ]
+  ]
+ },
+ "Audi Napa Valley": {
+  "site": "https://audinapavalley.com",
+  "status": 403,
+  "final": "https://audinapavalley.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://audinapavalley.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://audinapavalley.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.audinapavalley.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.audinapavalley.com/",
+    403,
+    0
+   ],
+   [
+    "https://audinapavalley.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Audi Oakland": {
+  "site": "https://audioakland.com",
+  "status": 500,
+  "final": "https://audioakland.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://audioakland.com/searchnew.aspx",
+    500,
+    0
+   ],
+   [
+    "https://audioakland.com/",
+    503,
+    0
+   ],
+   [
+    "https://www.audioakland.com/searchnew.aspx",
+    500,
+    0
+   ],
+   [
+    "https://www.audioakland.com/",
+    503,
+    0
+   ],
+   [
+    "https://audioakland.com/new-inventory/index.htm",
+    500,
+    0
+   ]
+  ]
+ },
+ "Audi Palo Alto": {
+  "site": "https://audipaloalto.com",
+  "status": 500,
+  "final": "https://audipaloalto.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://audipaloalto.com/searchnew.aspx",
+    500,
+    0
+   ],
+   [
+    "https://audipaloalto.com/",
+    503,
+    0
+   ],
+   [
+    "https://www.audipaloalto.com/searchnew.aspx",
+    500,
+    0
+   ],
+   [
+    "https://www.audipaloalto.com/",
+    503,
+    0
+   ],
+   [
+    "https://audipaloalto.com/new-inventory/index.htm",
+    500,
+    0
+   ]
+  ]
+ },
+ "Audi Rocklin": {
+  "site": "https://audirocklin.com",
+  "status": 500,
+  "final": "https://audirocklin.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://audirocklin.com/searchnew.aspx",
+    500,
+    0
+   ],
+   [
+    "https://audirocklin.com/",
+    503,
+    0
+   ],
+   [
+    "https://www.audirocklin.com/searchnew.aspx",
+    500,
+    0
+   ],
+   [
+    "https://www.audirocklin.com/",
+    503,
+    0
+   ],
+   [
+    "https://audirocklin.com/new-inventory/index.htm",
+    500,
+    0
+   ]
+  ]
+ },
+ "Audi San Francisco": {
+  "site": "https://audisanfrancisco.com",
+  "status": 500,
+  "final": "https://audisanfrancisco.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://audisanfrancisco.com/searchnew.aspx",
+    500,
+    0
+   ],
+   [
+    "https://audisanfrancisco.com/",
+    503,
+    0
+   ],
+   [
+    "https://www.audisanfrancisco.com/searchnew.aspx",
+    500,
+    0
+   ],
+   [
+    "https://www.audisanfrancisco.com/",
+    503,
+    0
+   ],
+   [
+    "https://audisanfrancisco.com/new-inventory/index.htm",
+    500,
+    0
+   ]
+  ]
+ },
+ "Audi San Jose": {
+  "site": "https://audisanjose.com",
+  "status": 500,
+  "final": "https://audisanjose.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://audisanjose.com/searchnew.aspx",
+    500,
+    0
+   ],
+   [
+    "https://audisanjose.com/",
+    503,
+    0
+   ],
+   [
+    "https://www.audisanjose.com/searchnew.aspx",
+    500,
+    0
+   ],
+   [
+    "https://www.audisanjose.com/",
+    503,
+    0
+   ],
+   [
+    "https://audisanjose.com/new-inventory/index.htm",
+    500,
+    0
+   ]
+  ]
+ },
+ "AutoNation Acura Stevens Creek": {
+  "site": "https://www.autonationacurastevenscreek.com",
+  "status": 403,
+  "final": "https://www.autonationacurastevenscreek.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.autonationacurastevenscreek.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.autonationacurastevenscreek.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.autonationacurastevenscreek.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.autonationacurastevenscreek.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.autonationacurastevenscreek.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "AutoNation Honda Fremont": {
+  "site": "https://www.autonationhondafremont.com",
+  "status": 403,
+  "final": "https://www.autonationhondafremont.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.autonationhondafremont.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.autonationhondafremont.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.autonationhondafremont.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.autonationhondafremont.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.autonationhondafremont.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "AutoNation Honda Roseville": {
+  "site": "http://www.autonationhondaroseville.com",
+  "status": 403,
+  "final": "http://www.autonationhondaroseville.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "http://www.autonationhondaroseville.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "http://www.autonationhondaroseville.com/",
+    403,
+    0
+   ],
+   [
+    "http://www.autonationhondaroseville.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "http://www.autonationhondaroseville.com/",
+    403,
+    0
+   ],
+   [
+    "http://www.autonationhondaroseville.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "AutoNation Subaru Roseville": {
+  "site": "https://www.autonationsubaruroseville.com",
+  "status": 403,
+  "final": "https://www.autonationsubaruroseville.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.autonationsubaruroseville.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.autonationsubaruroseville.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.autonationsubaruroseville.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.autonationsubaruroseville.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.autonationsubaruroseville.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "AutoNation Toyota Hayward": {
+  "site": "https://autonationtoyotahayward.com",
+  "status": 403,
+  "final": "https://autonationtoyotahayward.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://autonationtoyotahayward.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://autonationtoyotahayward.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.autonationtoyotahayward.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.autonationtoyotahayward.com/",
+    403,
+    0
+   ],
+   [
+    "https://autonationtoyotahayward.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Autobahn Motors": {
+  "site": "https://www.autobahnmotors.com",
+  "status": 403,
+  "final": "https://www.autobahnmotors.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.autobahnmotors.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.autobahnmotors.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.autobahnmotors.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.autobahnmotors.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.autobahnmotors.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Autonation Chrysler Dodge Jeep Ram Roseville": {
+  "site": "https://autonationchryslerdodgejeepramroseville.com",
+  "status": 403,
+  "final": "https://autonationchryslerdodgejeepramroseville.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://autonationchryslerdodgejeepramroseville.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://autonationchryslerdodgejeepramroseville.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.autonationchryslerdodgejeepramroseville.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.autonationchryslerdodgejeepramroseville.com/",
+    403,
+    0
+   ],
+   [
+    "https://autonationchryslerdodgejeepramroseville.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Autoworld": {
+  "site": "https://autoworlddodge.com",
+  "status": 403,
+  "final": "https://autoworlddodge.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://autoworlddodge.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://autoworlddodge.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.autoworlddodge.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.autoworlddodge.com/",
+    403,
+    0
+   ],
+   [
+    "https://autoworlddodge.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "BMW Concord": {
+  "site": "https://bmwconcord.com",
+  "status": 403,
+  "final": "https://www.bmwconcord.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://bmwconcord.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://bmwconcord.com/",
+    0,
+    8
+   ],
+   [
+    "https://www.bmwconcord.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.bmwconcord.com/",
+    403,
+    0
+   ],
+   [
+    "https://bmwconcord.com/new-inventory/index.htm",
+    0,
+    8
+   ]
+  ]
+ },
+ "BMW of Fremont": {
+  "site": "https://bmwoffremont.com",
+  "status": 403,
+  "final": "https://bmwoffremont.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://bmwoffremont.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://bmwoffremont.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.bmwoffremont.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.bmwoffremont.com/",
+    403,
+    0
+   ],
+   [
+    "https://bmwoffremont.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "BMW of Mountain View": {
+  "site": "https://bmwofmountainview.com",
+  "status": 403,
+  "final": "https://bmwofmountainview.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://bmwofmountainview.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://bmwofmountainview.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.bmwofmountainview.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.bmwofmountainview.com/",
+    403,
+    0
+   ],
+   [
+    "https://bmwofmountainview.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "BMW of Napa Valley": {
+  "site": "https://bmwofnapavalley.com",
+  "status": 403,
+  "final": "https://bmwofnapavalley.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://bmwofnapavalley.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://bmwofnapavalley.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.bmwofnapavalley.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.bmwofnapavalley.com/",
+    403,
+    0
+   ],
+   [
+    "https://bmwofnapavalley.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "BMW of Roseville": {
+  "site": "https://bmwofroseville.com",
+  "status": 403,
+  "final": "https://bmwofroseville.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://bmwofroseville.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://bmwofroseville.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.bmwofroseville.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.bmwofroseville.com/",
+    403,
+    0
+   ],
+   [
+    "https://bmwofroseville.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "BMW of San Francisco": {
+  "site": "https://bmwsf.com",
+  "status": 403,
+  "final": "https://bmwsf.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://bmwsf.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://bmwsf.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.bmwsf.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.bmwsf.com/",
+    403,
+    0
+   ],
+   [
+    "https://bmwsf.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "BMW of San Rafael": {
+  "site": "https://bmwofsanrafael.com",
+  "status": 200,
+  "final": "https://bmwofsanrafael.com/",
+  "len": 373028,
+  "platform": "dealer_com",
+  "attempts": [
+   [
+    "https://bmwofsanrafael.com/searchnew.aspx",
+    404,
+    0
+   ],
+   [
+    "https://bmwofsanrafael.com/",
+    200,
+    373028
+   ]
+  ]
+ },
+ "Berkeley Honda Autocenter": {
+  "site": "https://www.berkeleyhonda.com",
+  "status": 403,
+  "final": "https://www.berkeleyhonda.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.berkeleyhonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.berkeleyhonda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.berkeleyhonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.berkeleyhonda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.berkeleyhonda.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Big Valley Ford": {
+  "site": "https://bigvalleyford.biz",
+  "status": 403,
+  "final": "https://www.bigvalleyford.biz/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://bigvalleyford.biz/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://bigvalleyford.biz/",
+    0,
+    8
+   ],
+   [
+    "https://www.bigvalleyford.biz/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.bigvalleyford.biz/",
+    403,
+    0
+   ],
+   [
+    "https://bigvalleyford.biz/new-inventory/index.htm",
+    0,
+    8
+   ]
+  ]
+ },
+ "Bill Brandt Ford, Inc.": {
+  "site": "https://billbrandtford.com",
+  "status": 403,
+  "final": "https://www.billbrandtford.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://billbrandtford.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://billbrandtford.com/",
+    0,
+    8
+   ],
+   [
+    "https://www.billbrandtford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.billbrandtford.com/",
+    403,
+    0
+   ],
+   [
+    "https://billbrandtford.com/new-inventory/index.htm",
+    0,
+    8
+   ]
+  ]
+ },
+ "Boardwalk Chrysler Dodge Jeep Ram": {
+  "site": "https://boardwalkchryslerdodgejeepram.com",
+  "status": 200,
+  "final": "https://www.boardwalkchryslerdodgejeepram.com/searchnew.aspx",
+  "len": 499990,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://boardwalkchryslerdodgejeepram.com/searchnew.aspx",
+    200,
+    499990
+   ]
+  ]
+ },
+ "Cabral Chrysler Jeep Dodge Ram FIAT": {
+  "site": "https://www.cabralchryslerjeepdodge.com",
+  "status": 403,
+  "final": "https://www.cabralchryslerjeepdodge.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.cabralchryslerjeepdodge.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.cabralchryslerjeepdodge.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.cabralchryslerjeepdodge.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.cabralchryslerjeepdodge.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.cabralchryslerjeepdodge.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Capital City Honda": {
+  "site": "https://www.capcityhonda.com",
+  "status": 403,
+  "final": "https://www.capcityhonda.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.capcityhonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.capcityhonda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.capcityhonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.capcityhonda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.capcityhonda.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Capitol Ford": {
+  "site": "https://capitolford.com",
+  "status": 403,
+  "final": "https://capitolford.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://capitolford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://capitolford.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.capitolford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.capitolford.com/",
+    403,
+    0
+   ],
+   [
+    "https://capitolford.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Capitol Honda": {
+  "site": "https://www.capitolhonda.com",
+  "status": 403,
+  "final": "https://www.capitolhonda.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.capitolhonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.capitolhonda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.capitolhonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.capitolhonda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.capitolhonda.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Capitol Subaru": {
+  "site": "https://www.capitolsubarusj.com",
+  "status": 403,
+  "final": "https://www.capitolsubarusj.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.capitolsubarusj.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.capitolsubarusj.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.capitolsubarusj.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.capitolsubarusj.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.capitolsubarusj.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Capitol Toyota": {
+  "site": "https://capitoltoyota.com",
+  "status": 200,
+  "final": "https://www.capitoltoyota.com/",
+  "len": 377395,
+  "platform": "dealer_com",
+  "attempts": [
+   [
+    "https://capitoltoyota.com/searchnew.aspx",
+    200,
+    377395
+   ]
+  ]
+ },
+ "Cardinaleway Chrysler Dodge Jeep Ram Santa Rosa": {
+  "site": "https://cardinalewaycdjr.com",
+  "status": 403,
+  "final": "https://cardinalewaycdjr.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://cardinalewaycdjr.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://cardinalewaycdjr.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.cardinalewaycdjr.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.cardinalewaycdjr.com/",
+    403,
+    0
+   ],
+   [
+    "https://cardinalewaycdjr.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Carvana Chrysler Dodge Jeep Ram": {
+  "site": "https://carvanacdjrsacramento.com",
+  "status": 200,
+  "final": "https://www.carvanacdjrsacramento.com/",
+  "len": 72096,
+  "platform": "",
+  "attempts": [
+   [
+    "https://carvanacdjrsacramento.com/searchnew.aspx",
+    404,
+    0
+   ],
+   [
+    "https://carvanacdjrsacramento.com/",
+    200,
+    72096
+   ]
+  ]
+ },
+ "Central Valley Chrysler Jeep Dodge": {
+  "site": "https://www.centralvalleychryslerjeepdodge.com",
+  "status": 403,
+  "final": "https://www.centralvalleychryslerjeepdodge.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.centralvalleychryslerjeepdodge.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.centralvalleychryslerjeepdodge.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.centralvalleychryslerjeepdodge.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.centralvalleychryslerjeepdodge.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.centralvalleychryslerjeepdodge.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Chrysler Dodge Jeep Ram Morgan Hill": {
+  "site": "https://www.morganhill-cdjr.com",
+  "status": 403,
+  "final": "https://www.morganhill-cdjr.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.morganhill-cdjr.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.morganhill-cdjr.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.morganhill-cdjr.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.morganhill-cdjr.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.morganhill-cdjr.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "City Toyota": {
+  "site": "https://citytoyota.com",
+  "status": 403,
+  "final": "https://citytoyota.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://citytoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://citytoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.citytoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.citytoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://citytoyota.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Coliseum Lexus of Oakland": {
+  "site": "https://www.coliseumlexusofoakland.com",
+  "status": 403,
+  "final": "https://www.coliseumlexusofoakland.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.coliseumlexusofoakland.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.coliseumlexusofoakland.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.coliseumlexusofoakland.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.coliseumlexusofoakland.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.coliseumlexusofoakland.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Concord Honda": {
+  "site": "https://www.concordhonda.com",
+  "status": 403,
+  "final": "https://www.concordhonda.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.concordhonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.concordhonda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.concordhonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.concordhonda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.concordhonda.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Concord Toyota": {
+  "site": "https://concordtoyota.com",
+  "status": 403,
+  "final": "https://concordtoyota.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://concordtoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://concordtoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.concordtoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.concordtoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://concordtoyota.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Cypress Coast Subaru": {
+  "site": "https://www.cypresscoastsubaru.com",
+  "status": 200,
+  "final": "https://www.cypresscoastsubaru.com/",
+  "len": 402222,
+  "platform": "team_velocity",
+  "attempts": [
+   [
+    "https://www.cypresscoastsubaru.com/searchnew.aspx",
+    404,
+    0
+   ],
+   [
+    "https://www.cypresscoastsubaru.com/",
+    200,
+    402222
+   ]
+  ]
+ },
+ "Delta Honda": {
+  "site": "https://www.deltahonda.com",
+  "status": 403,
+  "final": "https://www.deltahonda.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.deltahonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.deltahonda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.deltahonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.deltahonda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.deltahonda.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Diablo Subaru of Walnut Creek": {
+  "site": "https://www.diablosubaru.com",
+  "status": 403,
+  "final": "https://www.diablosubaru.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.diablosubaru.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.diablosubaru.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.diablosubaru.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.diablosubaru.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.diablosubaru.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Dirito Brothers Walnut Creek Volkswagen": {
+  "site": "https://www.diritovw.com",
+  "status": 403,
+  "final": "https://www.diritovw.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.diritovw.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.diritovw.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.diritovw.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.diritovw.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.diritovw.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Downtown Ford of Sacramento": {
+  "site": "https://downtownfordsacramento.com",
+  "status": 403,
+  "final": "https://downtownfordsacramento.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://downtownfordsacramento.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://downtownfordsacramento.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.downtownfordsacramento.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.downtownfordsacramento.com/",
+    403,
+    0
+   ],
+   [
+    "https://downtownfordsacramento.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Downtown Subaru": {
+  "site": "https://www.subaruofoakland.com",
+  "status": 200,
+  "final": "https://www.subaruofoakland.com/",
+  "len": 368550,
+  "platform": "team_velocity",
+  "attempts": [
+   [
+    "https://www.subaruofoakland.com/searchnew.aspx",
+    404,
+    0
+   ],
+   [
+    "https://www.subaruofoakland.com/",
+    200,
+    368550
+   ]
+  ]
+ },
+ "Downtown Toyota of Oakland": {
+  "site": "https://downtowntoyota.com",
+  "status": 403,
+  "final": "https://www.downtowntoyota.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://downtowntoyota.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://downtowntoyota.com/",
+    0,
+    8
+   ],
+   [
+    "https://www.downtowntoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.downtowntoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://downtowntoyota.com/new-inventory/index.htm",
+    0,
+    8
+   ]
+  ]
+ },
+ "DuPratt Ford Auburn": {
+  "site": "https://auburnford.net",
+  "status": 200,
+  "final": "https://www.duprattfordauburn.com/searchnew.aspx",
+  "len": 499988,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://auburnford.net/searchnew.aspx",
+    200,
+    499988
+   ]
+  ]
+ },
+ "DuPratt Ford Dixon": {
+  "site": "https://duprattforddixon.com",
+  "status": 200,
+  "final": "https://www.duprattforddixon.com/searchnew.aspx",
+  "len": 499981,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://duprattforddixon.com/searchnew.aspx",
+    200,
+    499981
+   ]
+  ]
+ },
+ "Dublin Buick GMC": {
+  "site": "https://dublinbuickgmc.com",
+  "status": 200,
+  "final": "https://www.dublinbuickgmc.com/searchnew.aspx",
+  "len": 499990,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://dublinbuickgmc.com/searchnew.aspx",
+    200,
+    499990
+   ]
+  ]
+ },
+ "Dublin Cadillac": {
+  "site": "https://www.dublincadillac.com",
+  "status": 200,
+  "final": "https://www.dublincadillac.com/searchnew.aspx",
+  "len": 499990,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://www.dublincadillac.com/searchnew.aspx",
+    200,
+    499990
+   ]
+  ]
+ },
+ "Dublin Honda": {
+  "site": "https://www.dublinhonda.com",
+  "status": 200,
+  "final": "https://www.dublinhonda.com/",
+  "len": 365936,
+  "platform": "dealer_com",
+  "attempts": [
+   [
+    "https://www.dublinhonda.com/searchnew.aspx",
+    200,
+    365936
+   ]
+  ]
+ },
+ "Dublin INFINITI": {
+  "site": "https://dublininfiniti.com",
+  "status": 200,
+  "final": "https://www.dublininfiniti.com/searchnew.aspx",
+  "len": 499990,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://dublininfiniti.com/searchnew.aspx",
+    200,
+    499990
+   ]
+  ]
+ },
+ "Dublin Toyota": {
+  "site": "https://dublintoyota.com",
+  "status": 200,
+  "final": "https://www.dublintoyota.com/searchnew.aspx",
+  "len": 499990,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://dublintoyota.com/searchnew.aspx",
+    200,
+    499990
+   ]
+  ]
+ },
+ "East Bay BMW": {
+  "site": "https://eastbaybmw.com",
+  "status": 403,
+  "final": "https://www.eastbaybmw.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://eastbaybmw.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://eastbaybmw.com/",
+    0,
+    8
+   ],
+   [
+    "https://www.eastbaybmw.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.eastbaybmw.com/",
+    403,
+    0
+   ],
+   [
+    "https://eastbaybmw.com/new-inventory/index.htm",
+    0,
+    8
+   ]
+  ]
+ },
+ "El Cerrito Honda": {
+  "site": "https://www.elcerritohonda.com",
+  "status": 200,
+  "final": "https://www.elcerritohonda.com/",
+  "len": 405312,
+  "platform": "team_velocity",
+  "attempts": [
+   [
+    "https://www.elcerritohonda.com/searchnew.aspx",
+    404,
+    0
+   ],
+   [
+    "https://www.elcerritohonda.com/",
+    200,
+    405312
+   ]
+  ]
+ },
+ "El Dorado Honda": {
+  "site": "https://www.eldoradohonda.com",
+  "status": 403,
+  "final": "https://www.eldoradohonda.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.eldoradohonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.eldoradohonda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.eldoradohonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.eldoradohonda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.eldoradohonda.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Elk Grove Chrysler Dodge Jeep Ram": {
+  "site": "https://www.elkgrovecdjr.com",
+  "status": 403,
+  "final": "https://www.elkgrovecdjr.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.elkgrovecdjr.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.elkgrovecdjr.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.elkgrovecdjr.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.elkgrovecdjr.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.elkgrovecdjr.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Elk Grove Ford": {
+  "site": "https://elkgroveford.com",
+  "status": 403,
+  "final": "https://www.elkgroveford.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://elkgroveford.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://elkgroveford.com/",
+    0,
+    8
+   ],
+   [
+    "https://www.elkgroveford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.elkgroveford.com/",
+    403,
+    0
+   ],
+   [
+    "https://elkgroveford.com/new-inventory/index.htm",
+    0,
+    8
+   ]
+  ]
+ },
+ "Elk Grove Honda": {
+  "site": "https://www.elkgrovehonda.com",
+  "status": 403,
+  "final": "https://www.elkgrovehonda.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.elkgrovehonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.elkgrovehonda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.elkgrovehonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.elkgrovehonda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.elkgrovehonda.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Elk Grove Subaru": {
+  "site": "https://www.elkgrovesubaru.com",
+  "status": 403,
+  "final": "https://www.elkgrovesubaru.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.elkgrovesubaru.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.elkgrovesubaru.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.elkgrovesubaru.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.elkgrovesubaru.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.elkgrovesubaru.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Elk Grove Toyota": {
+  "site": "https://elkgrovetoyota.com",
+  "status": 200,
+  "final": "https://www.elkgrovetoyota.com/",
+  "len": 235825,
+  "platform": "",
+  "attempts": [
+   [
+    "https://elkgrovetoyota.com/searchnew.aspx",
+    302,
+    0
+   ],
+   [
+    "https://elkgrovetoyota.com/",
+    200,
+    235825
+   ]
+  ]
+ },
+ "Envision Honda of Milpitas": {
+  "site": "https://www.envisionhondaofmilpitas.com",
+  "status": 403,
+  "final": "https://www.envisionhondaofmilpitas.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.envisionhondaofmilpitas.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.envisionhondaofmilpitas.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.envisionhondaofmilpitas.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.envisionhondaofmilpitas.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.envisionhondaofmilpitas.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Envision Toyota of Milpitas": {
+  "site": "https://toyotamilpitas.com",
+  "status": 403,
+  "final": "https://www.toyotamilpitas.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://toyotamilpitas.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://toyotamilpitas.com/",
+    0,
+    8
+   ],
+   [
+    "https://www.toyotamilpitas.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.toyotamilpitas.com/",
+    403,
+    0
+   ],
+   [
+    "https://toyotamilpitas.com/new-inventory/index.htm",
+    0,
+    8
+   ]
+  ]
+ },
+ "Fairfield Chevrolet": {
+  "site": "https://www.fairfieldchevrolet.net",
+  "status": 200,
+  "final": "https://www.fairfieldchevrolet.net/searchnew.aspx",
+  "len": 499990,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://www.fairfieldchevrolet.net/searchnew.aspx",
+    200,
+    499990
+   ]
+  ]
+ },
+ "Fairfield Subaru": {
+  "site": "https://www.fairfieldsubaru.com",
+  "status": 200,
+  "final": "https://www.fairfieldsubaru.com/",
+  "len": 354586,
+  "platform": "team_velocity",
+  "attempts": [
+   [
+    "https://www.fairfieldsubaru.com/searchnew.aspx",
+    404,
+    0
+   ],
+   [
+    "https://www.fairfieldsubaru.com/",
+    200,
+    354586
+   ]
+  ]
+ },
+ "Folsom Lake Chrysler Dodge Jeep Ram": {
+  "site": "https://www.folsomcdjr.com",
+  "status": 403,
+  "final": "https://www.folsomcdjr.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.folsomcdjr.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.folsomcdjr.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.folsomcdjr.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.folsomcdjr.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.folsomcdjr.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Folsom Lake Ford, Inc.": {
+  "site": "https://folsomlakeford.com",
+  "status": 403,
+  "final": "https://www.folsomlakeford.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://folsomlakeford.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://folsomlakeford.com/",
+    0,
+    8
+   ],
+   [
+    "https://www.folsomlakeford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.folsomlakeford.com/",
+    403,
+    0
+   ],
+   [
+    "https://folsomlakeford.com/new-inventory/index.htm",
+    0,
+    8
+   ]
+  ]
+ },
+ "Folsom Lake Honda": {
+  "site": "http://www.folsomlakehonda.com",
+  "status": 403,
+  "final": "http://www.folsomlakehonda.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "http://www.folsomlakehonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "http://www.folsomlakehonda.com/",
+    403,
+    0
+   ],
+   [
+    "http://www.folsomlakehonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "http://www.folsomlakehonda.com/",
+    403,
+    0
+   ],
+   [
+    "http://www.folsomlakehonda.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Folsom Lake Toyota": {
+  "site": "https://folsomlaketoyota.com",
+  "status": 403,
+  "final": "https://folsomlaketoyota.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://folsomlaketoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://folsomlaketoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.folsomlaketoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.folsomlaketoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://folsomlaketoyota.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Ford Fairfield": {
+  "site": "https://fordfairfield.com",
+  "status": 403,
+  "final": "https://fordfairfield.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://fordfairfield.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://fordfairfield.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.fordfairfield.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.fordfairfield.com/",
+    403,
+    0
+   ],
+   [
+    "https://fordfairfield.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Ford of Oakland": {
+  "site": "https://fordofoakland.com",
+  "status": 403,
+  "final": "https://fordofoakland.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://fordofoakland.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://fordofoakland.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.fordofoakland.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.fordofoakland.com/",
+    403,
+    0
+   ],
+   [
+    "https://fordofoakland.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Freeman Lexus": {
+  "site": "https://freemanlexus.com",
+  "status": 200,
+  "final": "https://www.freemanlexus.com/searchnew.aspx",
+  "len": 499990,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://freemanlexus.com/searchnew.aspx",
+    200,
+    499990
+   ]
+  ]
+ },
+ "Freeman Toyota": {
+  "site": "https://freeman-toyota.com",
+  "status": 403,
+  "final": "https://freeman-toyota.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://freeman-toyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://freeman-toyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.freeman-toyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.freeman-toyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://freeman-toyota.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Fremont Buick GMC": {
+  "site": "https://www.fremontbuickgmc.com",
+  "status": 200,
+  "final": "https://www.fremontbuickgmc.com/searchnew.aspx",
+  "len": 499989,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://www.fremontbuickgmc.com/searchnew.aspx",
+    200,
+    499989
+   ]
+  ]
+ },
+ "Fremont Chrysler Dodge Jeep Ram": {
+  "site": "https://fremontcdjr.com",
+  "status": 403,
+  "final": "https://fremontcdjr.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://fremontcdjr.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://fremontcdjr.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.fremontcdjr.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.fremontcdjr.com/",
+    403,
+    0
+   ],
+   [
+    "https://fremontcdjr.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Fremont Ford": {
+  "site": "https://fremontford.com",
+  "status": 200,
+  "final": "https://www.fremontford.com/searchnew.aspx",
+  "len": 499990,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://fremontford.com/searchnew.aspx",
+    200,
+    499990
+   ]
+  ]
+ },
+ "Fremont Toyota": {
+  "site": "https://fremonttoyota.com",
+  "status": 403,
+  "final": "https://fremonttoyota.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://fremonttoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://fremonttoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.fremonttoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.fremonttoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://fremonttoyota.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Frontier Ford": {
+  "site": "https://frontierford.com",
+  "status": 403,
+  "final": "https://frontierford.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://frontierford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://frontierford.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.frontierford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.frontierford.com/",
+    403,
+    0
+   ],
+   [
+    "https://frontierford.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Future Chrysler Dodge Jeep Ram of Concord": {
+  "site": "https://futurecdjr.com",
+  "status": 403,
+  "final": "https://futurecdjr.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://futurecdjr.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://futurecdjr.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.futurecdjr.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.futurecdjr.com/",
+    403,
+    0
+   ],
+   [
+    "https://futurecdjr.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Future Chrysler Dodge Jeep Ram of Fairfield": {
+  "site": "https://futurecdjroffairfield.com",
+  "status": 403,
+  "final": "https://futurecdjroffairfield.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://futurecdjroffairfield.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://futurecdjroffairfield.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.futurecdjroffairfield.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.futurecdjroffairfield.com/",
+    403,
+    0
+   ],
+   [
+    "https://futurecdjroffairfield.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Future Ford": {
+  "site": "https://futurefordofsacramento.com",
+  "status": 200,
+  "final": "https://www.futurefordofsacramento.com/inventory/new-vehicles/",
+  "len": 499991,
+  "platform": "",
+  "attempts": [
+   [
+    "https://futurefordofsacramento.com/searchnew.aspx",
+    200,
+    499991
+   ]
+  ]
+ },
+ "Future Ford of Concord": {
+  "site": "https://futurefordofconcord.com",
+  "status": 403,
+  "final": "https://futurefordofconcord.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://futurefordofconcord.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://futurefordofconcord.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.futurefordofconcord.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.futurefordofconcord.com/",
+    403,
+    0
+   ],
+   [
+    "https://futurefordofconcord.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Future Ford of Roseville": {
+  "site": "https://future-ford.com",
+  "status": 0,
+  "final": "https://future-ford.com/new-inventory/index.htm",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://future-ford.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://future-ford.com/",
+    0,
+    8
+   ],
+   [
+    "https://www.future-ford.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://www.future-ford.com/",
+    0,
+    8
+   ],
+   [
+    "https://future-ford.com/new-inventory/index.htm",
+    0,
+    8
+   ]
+  ]
+ },
+ "Future Honda": {
+  "site": "https://www.thefuturehonda.com",
+  "status": 403,
+  "final": "https://www.thefuturehonda.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.thefuturehonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.thefuturehonda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.thefuturehonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.thefuturehonda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.thefuturehonda.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Future Lincoln of Concord": {
+  "site": "https://futurelincolnofconcord.com",
+  "status": 403,
+  "final": "https://futurelincolnofconcord.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://futurelincolnofconcord.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://futurelincolnofconcord.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.futurelincolnofconcord.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.futurelincolnofconcord.com/",
+    403,
+    0
+   ],
+   [
+    "https://futurelincolnofconcord.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Future Lincoln of Roseville": {
+  "site": "https://futurelincolnofroseville.com",
+  "status": 403,
+  "final": "https://www.futurelincolnofroseville.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://futurelincolnofroseville.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://futurelincolnofroseville.com/",
+    0,
+    8
+   ],
+   [
+    "https://www.futurelincolnofroseville.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.futurelincolnofroseville.com/",
+    403,
+    0
+   ],
+   [
+    "https://futurelincolnofroseville.com/new-inventory/index.htm",
+    0,
+    8
+   ]
+  ]
+ },
+ "GMC of Vacaville": {
+  "site": "https://vacavillegmc.com",
+  "status": 403,
+  "final": "https://vacavillegmc.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://vacavillegmc.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://vacavillegmc.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.vacavillegmc.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.vacavillegmc.com/",
+    403,
+    0
+   ],
+   [
+    "https://vacavillegmc.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Genesis of Dublin": {
+  "site": "https://www.dublingenesis.com",
+  "status": 200,
+  "final": "https://www.dublingenesis.com/searchnew.aspx",
+  "len": 499989,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://www.dublingenesis.com/searchnew.aspx",
+    200,
+    499989
+   ]
+  ]
+ },
+ "Geweke Kia": {
+  "site": "https://www.gewekekia.com",
+  "status": 200,
+  "final": "https://www.gewekekia.com/searchnew.aspx",
+  "len": 499990,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://www.gewekekia.com/searchnew.aspx",
+    200,
+    499990
+   ]
+  ]
+ },
+ "Gilroy Chrysler Dodge Jeep Ram": {
+  "site": "https://gilroycdjr.com",
+  "status": 403,
+  "final": "https://gilroycdjr.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://gilroycdjr.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://gilroycdjr.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.gilroycdjr.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.gilroycdjr.com/",
+    403,
+    0
+   ],
+   [
+    "https://gilroycdjr.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Gold Rush Subaru": {
+  "site": "https://www.goldrushsubaru.com",
+  "status": 403,
+  "final": "https://www.goldrushsubaru.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.goldrushsubaru.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.goldrushsubaru.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.goldrushsubaru.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.goldrushsubaru.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.goldrushsubaru.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Greenwood Ford": {
+  "site": "https://teamgreenwoodford.com",
+  "status": 403,
+  "final": "https://teamgreenwoodford.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://teamgreenwoodford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://teamgreenwoodford.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.teamgreenwoodford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.teamgreenwoodford.com/",
+    403,
+    0
+   ],
+   [
+    "https://teamgreenwoodford.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Haidlen Ford, Inc.": {
+  "site": "https://haidlenford.com",
+  "status": 403,
+  "final": "https://www.haidlenford.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://haidlenford.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://haidlenford.com/",
+    0,
+    8
+   ],
+   [
+    "https://www.haidlenford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.haidlenford.com/",
+    403,
+    0
+   ],
+   [
+    "https://haidlenford.com/new-inventory/index.htm",
+    0,
+    8
+   ]
+  ]
+ },
+ "Hanlee's Chrysler Dodge Jeep Ram": {
+  "site": "https://hanleesdavischryslerdodgejeepram.com",
+  "status": 403,
+  "final": "https://hanleesdavischryslerdodgejeepram.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://hanleesdavischryslerdodgejeepram.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://hanleesdavischryslerdodgejeepram.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.hanleesdavischryslerdodgejeepram.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.hanleesdavischryslerdodgejeepram.com/",
+    403,
+    0
+   ],
+   [
+    "https://hanleesdavischryslerdodgejeepram.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Hanlees Chrysler Dodge Jeep Ram of Napa": {
+  "site": "https://hanleesnapachryslerdodgejeepram.com",
+  "status": 403,
+  "final": "https://hanleesnapachryslerdodgejeepram.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://hanleesnapachryslerdodgejeepram.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://hanleesnapachryslerdodgejeepram.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.hanleesnapachryslerdodgejeepram.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.hanleesnapachryslerdodgejeepram.com/",
+    403,
+    0
+   ],
+   [
+    "https://hanleesnapachryslerdodgejeepram.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Hanlees Fairfield Toyota": {
+  "site": "https://hanleesfairfieldtoyota.com",
+  "status": 403,
+  "final": "https://hanleesfairfieldtoyota.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://hanleesfairfieldtoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://hanleesfairfieldtoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.hanleesfairfieldtoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.hanleesfairfieldtoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://hanleesfairfieldtoyota.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Hanlees Hilltop Toyota": {
+  "site": "https://hanleesrichmondtoyota.com",
+  "status": 403,
+  "final": "https://hanleesrichmondtoyota.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://hanleesrichmondtoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://hanleesrichmondtoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.hanleesrichmondtoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.hanleesrichmondtoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://hanleesrichmondtoyota.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Hanlees Subaru": {
+  "site": "https://www.hanleesnapasubaru.com",
+  "status": 403,
+  "final": "https://www.hanleesnapasubaru.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.hanleesnapasubaru.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.hanleesnapasubaru.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.hanleesnapasubaru.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.hanleesnapasubaru.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.hanleesnapasubaru.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Hanlees Toyota": {
+  "site": "https://hanleesdavistoyota.com",
+  "status": 403,
+  "final": "https://hanleesdavistoyota.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://hanleesdavistoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://hanleesdavistoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.hanleesdavistoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.hanleesdavistoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://hanleesdavistoyota.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Hansel BMW of Santa Rosa": {
+  "site": "https://hanselbmwofsantarosa.com",
+  "status": 403,
+  "final": "https://hanselbmwofsantarosa.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://hanselbmwofsantarosa.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://hanselbmwofsantarosa.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.hanselbmwofsantarosa.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.hanselbmwofsantarosa.com/",
+    403,
+    0
+   ],
+   [
+    "https://hanselbmwofsantarosa.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Hansel Ford": {
+  "site": "https://hanselford.com",
+  "status": 403,
+  "final": "https://hanselford.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://hanselford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://hanselford.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.hanselford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.hanselford.com/",
+    403,
+    0
+   ],
+   [
+    "https://hanselford.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Hansel Ford of Napa": {
+  "site": "https://hanselfordofnapa.com",
+  "status": 403,
+  "final": "https://hanselfordofnapa.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://hanselfordofnapa.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://hanselfordofnapa.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.hanselfordofnapa.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.hanselfordofnapa.com/",
+    403,
+    0
+   ],
+   [
+    "https://hanselfordofnapa.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Hansel Ford of Petaluma": {
+  "site": "https://hanselfordofpetaluma.com",
+  "status": 403,
+  "final": "https://hanselfordofpetaluma.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://hanselfordofpetaluma.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://hanselfordofpetaluma.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.hanselfordofpetaluma.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.hanselfordofpetaluma.com/",
+    403,
+    0
+   ],
+   [
+    "https://hanselfordofpetaluma.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Hansel Honda": {
+  "site": "https://www.hanselhonda.com",
+  "status": 403,
+  "final": "https://www.hanselhonda.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.hanselhonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.hanselhonda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.hanselhonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.hanselhonda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.hanselhonda.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Hansel Lincoln": {
+  "site": "https://hansellincoln.com",
+  "status": 403,
+  "final": "https://hansellincoln.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://hansellincoln.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://hansellincoln.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.hansellincoln.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.hansellincoln.com/",
+    403,
+    0
+   ],
+   [
+    "https://hansellincoln.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Hansel Subaru": {
+  "site": "https://www.hanselsubaru.com",
+  "status": 403,
+  "final": "https://www.hanselsubaru.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.hanselsubaru.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.hanselsubaru.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.hanselsubaru.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.hanselsubaru.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.hanselsubaru.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Hansel Toyota": {
+  "site": "https://hanseltoyota.com",
+  "status": 403,
+  "final": "https://hanseltoyota.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://hanseltoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://hanseltoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.hanseltoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.hanseltoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://hanseltoyota.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Hayward Honda": {
+  "site": "https://www.haywardhonda.com",
+  "status": 200,
+  "final": "https://www.haywardhonda.com/",
+  "len": 375689,
+  "platform": "team_velocity",
+  "attempts": [
+   [
+    "https://www.haywardhonda.com/searchnew.aspx",
+    200,
+    375689
+   ]
+  ]
+ },
+ "Hayward Nissan": {
+  "site": "https://www.haywardnissan.com",
+  "status": 403,
+  "final": "https://www.haywardnissan.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.haywardnissan.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.haywardnissan.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.haywardnissan.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.haywardnissan.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.haywardnissan.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Healdsburg Chrysler Dodge Jeep Ram": {
+  "site": "https://www.healdsburgcdjr.com",
+  "status": 403,
+  "final": "https://www.healdsburgcdjr.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.healdsburgcdjr.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.healdsburgcdjr.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.healdsburgcdjr.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.healdsburgcdjr.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.healdsburgcdjr.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Heritage Ford": {
+  "site": "https://heritagefordmodesto.com",
+  "status": 403,
+  "final": "https://www.heritagefordmodesto.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://heritagefordmodesto.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://heritagefordmodesto.com/",
+    0,
+    8
+   ],
+   [
+    "https://www.heritagefordmodesto.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.heritagefordmodesto.com/",
+    403,
+    0
+   ],
+   [
+    "https://heritagefordmodesto.com/new-inventory/index.htm",
+    0,
+    8
+   ]
+  ]
+ },
+ "Hilltop Chrysler Dodge Jeep Ram": {
+  "site": "https://www.hilltopchryslerjeepdodge.com",
+  "status": 403,
+  "final": "https://www.hilltopchryslerjeepdodge.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.hilltopchryslerjeepdodge.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.hilltopchryslerjeepdodge.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.hilltopchryslerjeepdodge.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.hilltopchryslerjeepdodge.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.hilltopchryslerjeepdodge.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Hilltop Ford": {
+  "site": "https://hilltopford.com",
+  "status": 403,
+  "final": "https://hilltopford.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://hilltopford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://hilltopford.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.hilltopford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.hilltopford.com/",
+    403,
+    0
+   ],
+   [
+    "https://hilltopford.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Hoblit Chrysler Jeep Dodge, Inc.": {
+  "site": "https://www.hoblitdodge.com",
+  "status": 403,
+  "final": "https://www.hoblitdodge.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.hoblitdodge.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.hoblitdodge.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.hoblitdodge.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.hoblitdodge.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.hoblitdodge.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Honda San Carlos": {
+  "site": "https://www.hondasancarlos.com",
+  "status": 403,
+  "final": "https://www.hondasancarlos.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.hondasancarlos.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.hondasancarlos.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.hondasancarlos.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.hondasancarlos.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.hondasancarlos.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Honda of Oakland": {
+  "site": "https://www.hondaoakland.com",
+  "status": 403,
+  "final": "https://www.hondaoakland.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.hondaoakland.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.hondaoakland.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.hondaoakland.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.hondaoakland.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.hondaoakland.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Honda of Serramonte": {
+  "site": "https://www.hondaofserramonte.com",
+  "status": 403,
+  "final": "https://www.hondaofserramonte.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.hondaofserramonte.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.hondaofserramonte.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.hondaofserramonte.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.hondaofserramonte.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.hondaofserramonte.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Honda of Stevens Creek": {
+  "site": "https://www.hondaofstevenscreek.com",
+  "status": 403,
+  "final": "https://www.hondaofstevenscreek.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.hondaofstevenscreek.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.hondaofstevenscreek.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.hondaofstevenscreek.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.hondaofstevenscreek.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.hondaofstevenscreek.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Honda of Vallejo": {
+  "site": "https://www.hondaofvallejo.com",
+  "status": 403,
+  "final": "https://www.hondaofvallejo.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.hondaofvallejo.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.hondaofvallejo.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.hondaofvallejo.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.hondaofvallejo.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.hondaofvallejo.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Hyundai of Gilroy": {
+  "site": "https://www.hyundaiofgilroy.com",
+  "status": 200,
+  "final": "https://www.hyundaiofgilroy.com/",
+  "len": 278519,
+  "platform": "team_velocity",
+  "attempts": [
+   [
+    "https://www.hyundaiofgilroy.com/searchnew.aspx",
+    200,
+    278519
+   ]
+  ]
+ },
+ "James Ford Inc": {
+  "site": "https://jamesford.com",
+  "status": 403,
+  "final": "https://www.jamesford.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://jamesford.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://jamesford.com/",
+    0,
+    8
+   ],
+   [
+    "https://www.jamesford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.jamesford.com/",
+    403,
+    0
+   ],
+   [
+    "https://jamesford.com/new-inventory/index.htm",
+    0,
+    8
+   ]
+  ]
+ },
+ "Jimmy Vasser Toyota": {
+  "site": "https://jimmyvassertoyota.com",
+  "status": 200,
+  "final": "https://www.jimmyvassertoyota.com/searchnew.aspx",
+  "len": 499990,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://jimmyvassertoyota.com/searchnew.aspx",
+    200,
+    499990
+   ]
+  ]
+ },
+ "Kastner Honda": {
+  "site": "https://www.kastnerhonda.com",
+  "status": 403,
+  "final": "https://www.kastnerhonda.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.kastnerhonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.kastnerhonda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.kastnerhonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.kastnerhonda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.kastnerhonda.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Land Rover San Francisco": {
+  "site": "https://www.landroversanfrancisco.com",
+  "status": 403,
+  "final": "https://www.landroversanfrancisco.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.landroversanfrancisco.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.landroversanfrancisco.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.landroversanfrancisco.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.landroversanfrancisco.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.landroversanfrancisco.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Lexus Stevens Creek": {
+  "site": "https://lexusstevenscreek.com",
+  "status": 200,
+  "final": "https://www.lexusstevenscreek.com/searchnew.aspx",
+  "len": 499990,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://lexusstevenscreek.com/searchnew.aspx",
+    200,
+    499990
+   ]
+  ]
+ },
+ "Lexus of Concord, LLC": {
+  "site": "https://lexusofconcord.com",
+  "status": 403,
+  "final": "https://lexusofconcord.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://lexusofconcord.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://lexusofconcord.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.lexusofconcord.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.lexusofconcord.com/",
+    403,
+    0
+   ],
+   [
+    "https://lexusofconcord.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Lexus of Marin": {
+  "site": "https://lexusmarin.com",
+  "status": 403,
+  "final": "https://lexusmarin.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://lexusmarin.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://lexusmarin.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.lexusmarin.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.lexusmarin.com/",
+    403,
+    0
+   ],
+   [
+    "https://lexusmarin.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Lexus of Pleasanton": {
+  "site": "https://lexusofpleasanton.com",
+  "status": 403,
+  "final": "https://www.lexusofpleasanton.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://lexusofpleasanton.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://lexusofpleasanton.com/",
+    0,
+    8
+   ],
+   [
+    "https://www.lexusofpleasanton.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.lexusofpleasanton.com/",
+    403,
+    0
+   ],
+   [
+    "https://lexusofpleasanton.com/new-inventory/index.htm",
+    0,
+    8
+   ]
+  ]
+ },
+ "Lexus of Roseville": {
+  "site": "https://lexusofroseville.com",
+  "status": 403,
+  "final": "https://lexusofroseville.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://lexusofroseville.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://lexusofroseville.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.lexusofroseville.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.lexusofroseville.com/",
+    403,
+    0
+   ],
+   [
+    "https://lexusofroseville.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Lexus of Sacramento": {
+  "site": "https://lexusofsacramento.com",
+  "status": 403,
+  "final": "https://www.lexusofsacramento.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://lexusofsacramento.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://lexusofsacramento.com/",
+    0,
+    8
+   ],
+   [
+    "https://www.lexusofsacramento.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.lexusofsacramento.com/",
+    403,
+    0
+   ],
+   [
+    "https://lexusofsacramento.com/new-inventory/index.htm",
+    0,
+    8
+   ]
+  ]
+ },
+ "Lexus of Serramonte": {
+  "site": "https://lexusserramonte.com",
+  "status": 403,
+  "final": "https://lexusserramonte.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://lexusserramonte.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://lexusserramonte.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.lexusserramonte.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.lexusserramonte.com/",
+    403,
+    0
+   ],
+   [
+    "https://lexusserramonte.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Livermore Ford": {
+  "site": "https://www.livermoreford.net",
+  "status": 200,
+  "final": "https://www.livermoreford.net/",
+  "len": 446615,
+  "platform": "team_velocity",
+  "attempts": [
+   [
+    "https://www.livermoreford.net/searchnew.aspx",
+    200,
+    446615
+   ]
+  ]
+ },
+ "Livermore Honda": {
+  "site": "https://www.livermorehonda.com",
+  "status": 200,
+  "final": "https://www.livermorehonda.com/",
+  "len": 389062,
+  "platform": "dealer_com",
+  "attempts": [
+   [
+    "https://www.livermorehonda.com/searchnew.aspx",
+    200,
+    389062
+   ]
+  ]
+ },
+ "Livermore Lincoln": {
+  "site": "https://livermorelincoln.net",
+  "status": 200,
+  "final": "https://www.livermorelincoln.net/",
+  "len": 416392,
+  "platform": "team_velocity",
+  "attempts": [
+   [
+    "https://livermorelincoln.net/searchnew.aspx",
+    200,
+    416392
+   ]
+  ]
+ },
+ "Livermore Subaru": {
+  "site": "https://www.livermoresubaru.com",
+  "status": 403,
+  "final": "https://www.livermoresubaru.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.livermoresubaru.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.livermoresubaru.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.livermoresubaru.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.livermoresubaru.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.livermoresubaru.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Livermore Toyota": {
+  "site": "https://livermoretoyota.com",
+  "status": 200,
+  "final": "https://www.livermoretoyota.com/searchnew.aspx",
+  "len": 499990,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://livermoretoyota.com/searchnew.aspx",
+    200,
+    499990
+   ]
+  ]
+ },
+ "Lodi Chrysler Dodge Jeep Ram": {
+  "site": "https://www.lodicdjr.com",
+  "status": 403,
+  "final": "https://www.lodicdjr.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.lodicdjr.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.lodicdjr.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.lodicdjr.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.lodicdjr.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.lodicdjr.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Lodi Honda": {
+  "site": "http://www.lodihonda.com",
+  "status": 403,
+  "final": "http://www.lodihonda.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "http://www.lodihonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "http://www.lodihonda.com/",
+    403,
+    0
+   ],
+   [
+    "http://www.lodihonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "http://www.lodihonda.com/",
+    403,
+    0
+   ],
+   [
+    "http://www.lodihonda.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Lodi Toyota": {
+  "site": "https://loditoyota.com",
+  "status": 403,
+  "final": "https://loditoyota.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://loditoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://loditoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.loditoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.loditoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://loditoyota.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "MINI of Berkeley": {
+  "site": "https://www.miniofberkeley.com",
+  "status": 200,
+  "final": "https://www.miniofberkeley.com/searchnew.aspx",
+  "len": 499990,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://www.miniofberkeley.com/searchnew.aspx",
+    200,
+    499990
+   ]
+  ]
+ },
+ "Magnussen's Toyota of Palo Alto": {
+  "site": "https://toyotapaloalto.com",
+  "status": 403,
+  "final": "https://www.toyotapaloalto.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://toyotapaloalto.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://toyotapaloalto.com/",
+    0,
+    8
+   ],
+   [
+    "https://www.toyotapaloalto.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.toyotapaloalto.com/",
+    403,
+    0
+   ],
+   [
+    "https://toyotapaloalto.com/new-inventory/index.htm",
+    0,
+    8
+   ]
+  ]
+ },
+ "Maita Subaru": {
+  "site": "https://www.maitasubaru.com",
+  "status": 403,
+  "final": "https://www.maitasubaru.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.maitasubaru.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.maitasubaru.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.maitasubaru.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.maitasubaru.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.maitasubaru.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Maita's Toyota of Sacramento": {
+  "site": "https://maitatoyota.com",
+  "status": 403,
+  "final": "https://maitatoyota.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://maitatoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://maitatoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.maitatoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.maitatoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://maitatoyota.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Manly Honda": {
+  "site": "https://www.manlyhonda.com",
+  "status": 200,
+  "final": "https://www.manlyhonda.com/searchnew.aspx",
+  "len": 192380,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.manlyhonda.com/searchnew.aspx",
+    200,
+    192380
+   ]
+  ]
+ },
+ "Marin County Ford": {
+  "site": "https://marincountyford.com",
+  "status": 403,
+  "final": "https://marincountyford.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://marincountyford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://marincountyford.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.marincountyford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.marincountyford.com/",
+    403,
+    0
+   ],
+   [
+    "https://marincountyford.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Marin Honda": {
+  "site": "https://www.marinhonda.com",
+  "status": 200,
+  "final": "https://www.marinhonda.com/searchnew.aspx",
+  "len": 499989,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://www.marinhonda.com/searchnew.aspx",
+    200,
+    499989
+   ]
+  ]
+ },
+ "Marin Subaru": {
+  "site": "https://www.marinsubaru.com",
+  "status": 200,
+  "final": "https://www.marinsubaru.com/",
+  "len": 343830,
+  "platform": "team_velocity",
+  "attempts": [
+   [
+    "https://www.marinsubaru.com/searchnew.aspx",
+    404,
+    0
+   ],
+   [
+    "https://www.marinsubaru.com/",
+    200,
+    343830
+   ]
+  ]
+ },
+ "Mazda San Francisco": {
+  "site": "https://www.mazdasanfrancisco.com",
+  "status": 403,
+  "final": "https://www.mazdasanfrancisco.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.mazdasanfrancisco.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.mazdasanfrancisco.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.mazdasanfrancisco.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.mazdasanfrancisco.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.mazdasanfrancisco.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "McAuley Lincoln": {
+  "site": "https://mcauleylincoln.com",
+  "status": 403,
+  "final": "https://www.mcauleylincoln.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://mcauleylincoln.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://mcauleylincoln.com/",
+    0,
+    8
+   ],
+   [
+    "https://www.mcauleylincoln.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.mcauleylincoln.com/",
+    403,
+    0
+   ],
+   [
+    "https://mcauleylincoln.com/new-inventory/index.htm",
+    0,
+    8
+   ]
+  ]
+ },
+ "Merced Toyota": {
+  "site": "https://mercedtoyota.com",
+  "status": 403,
+  "final": "https://mercedtoyota.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://mercedtoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://mercedtoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.mercedtoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.mercedtoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://mercedtoyota.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Mercedes-Benz of El Dorado Hills": {
+  "site": "https://mbofedh.com",
+  "status": 403,
+  "final": "https://www.mbofedh.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://mbofedh.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://mbofedh.com/",
+    0,
+    8
+   ],
+   [
+    "https://www.mbofedh.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.mbofedh.com/",
+    403,
+    0
+   ],
+   [
+    "https://mbofedh.com/new-inventory/index.htm",
+    0,
+    8
+   ]
+  ]
+ },
+ "Mercedes-Benz of Fairfield": {
+  "site": "https://mercedesfairfield.com",
+  "status": 403,
+  "final": "https://mercedesfairfield.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://mercedesfairfield.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://mercedesfairfield.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.mercedesfairfield.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.mercedesfairfield.com/",
+    403,
+    0
+   ],
+   [
+    "https://mercedesfairfield.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Mercedes-Benz of Fremont": {
+  "site": "https://mboffremont.com",
+  "status": 403,
+  "final": "https://mboffremont.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://mboffremont.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://mboffremont.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.mboffremont.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.mboffremont.com/",
+    403,
+    0
+   ],
+   [
+    "https://mboffremont.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Mercedes-Benz of Marin": {
+  "site": "https://mbofmarin.com",
+  "status": 200,
+  "final": "https://www.mbofmarin.com/searchnew.aspx",
+  "len": 499990,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://mbofmarin.com/searchnew.aspx",
+    200,
+    499990
+   ]
+  ]
+ },
+ "Mercedes-Benz of Modesto": {
+  "site": "https://mbofmodesto.com",
+  "status": 403,
+  "final": "https://mbofmodesto.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://mbofmodesto.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://mbofmodesto.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.mbofmodesto.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.mbofmodesto.com/",
+    403,
+    0
+   ],
+   [
+    "https://mbofmodesto.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Mercedes-Benz of Oakland": {
+  "site": "https://oaklandbenz.com",
+  "status": 403,
+  "final": "https://oaklandbenz.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://oaklandbenz.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://oaklandbenz.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.oaklandbenz.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.oaklandbenz.com/",
+    403,
+    0
+   ],
+   [
+    "https://oaklandbenz.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Mercedes-Benz of Palo Alto": {
+  "site": "https://mercedesbenzpaloalto.com",
+  "status": 200,
+  "final": "https://www.mercedesbenzpaloalto.com/searchnew.aspx",
+  "len": 499977,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://mercedesbenzpaloalto.com/searchnew.aspx",
+    200,
+    499977
+   ]
+  ]
+ },
+ "Mercedes-Benz of Pleasanton": {
+  "site": "https://mbofpleasanton.com",
+  "status": 403,
+  "final": "https://mbofpleasanton.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://mbofpleasanton.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://mbofpleasanton.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.mbofpleasanton.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.mbofpleasanton.com/",
+    403,
+    0
+   ],
+   [
+    "https://mbofpleasanton.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Mercedes-Benz of Rocklin": {
+  "site": "https://mbofrocklin.com",
+  "status": 403,
+  "final": "https://www.mbofrocklin.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://mbofrocklin.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://mbofrocklin.com/",
+    0,
+    8
+   ],
+   [
+    "https://www.mbofrocklin.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.mbofrocklin.com/",
+    403,
+    0
+   ],
+   [
+    "https://mbofrocklin.com/new-inventory/index.htm",
+    0,
+    8
+   ]
+  ]
+ },
+ "Mercedes-Benz of Sacramento": {
+  "site": "https://mbsacramento.com",
+  "status": 403,
+  "final": "https://www.mbsacramento.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://mbsacramento.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://mbsacramento.com/",
+    0,
+    8
+   ],
+   [
+    "https://www.mbsacramento.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.mbsacramento.com/",
+    403,
+    0
+   ],
+   [
+    "https://mbsacramento.com/new-inventory/index.htm",
+    0,
+    8
+   ]
+  ]
+ },
+ "Mercedes-Benz of San Francisco": {
+  "site": "https://sfbenz.com",
+  "status": 403,
+  "final": "https://sfbenz.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://sfbenz.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://sfbenz.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.sfbenz.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.sfbenz.com/",
+    403,
+    0
+   ],
+   [
+    "https://sfbenz.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Mercedes-Benz of San Jose": {
+  "site": "https://mbsanjose.com",
+  "status": 403,
+  "final": "https://mbsanjose.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://mbsanjose.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://mbsanjose.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.mbsanjose.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.mbsanjose.com/",
+    403,
+    0
+   ],
+   [
+    "https://mbsanjose.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Mercedes-Benz of Santa Rosa": {
+  "site": "https://mbofsantarosa.com",
+  "status": 403,
+  "final": "https://mbofsantarosa.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://mbofsantarosa.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://mbofsantarosa.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.mbofsantarosa.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.mbofsantarosa.com/",
+    403,
+    0
+   ],
+   [
+    "https://mbofsantarosa.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Mercedes-Benz of Stevens Creek": {
+  "site": "https://www.mbofstevenscreek.com",
+  "status": 403,
+  "final": "https://www.mbofstevenscreek.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.mbofstevenscreek.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.mbofstevenscreek.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.mbofstevenscreek.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.mbofstevenscreek.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.mbofstevenscreek.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Mercedes-Benz of Stockton": {
+  "site": "https://mbofstockton.com",
+  "status": 200,
+  "final": "https://www.mbofstockton.com/",
+  "len": 343284,
+  "platform": "team_velocity",
+  "attempts": [
+   [
+    "https://mbofstockton.com/searchnew.aspx",
+    200,
+    343284
+   ]
+  ]
+ },
+ "Mercedes-Benz of Walnut Creek": {
+  "site": "https://www.mbofwalnutcreek.com",
+  "status": 403,
+  "final": "https://www.mbofwalnutcreek.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.mbofwalnutcreek.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.mbofwalnutcreek.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.mbofwalnutcreek.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.mbofwalnutcreek.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.mbofwalnutcreek.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Mission Valley Ford Truck Sls": {
+  "site": "https://www.missionvalleyford.com",
+  "status": 200,
+  "final": "https://www.missionvalleyford.com/searchnew.aspx",
+  "len": 499990,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://www.missionvalleyford.com/searchnew.aspx",
+    200,
+    499990
+   ]
+  ]
+ },
+ "Mistlin Honda": {
+  "site": "https://www.mistlinhonda.com",
+  "status": 200,
+  "final": "https://www.mistlinhonda.com/",
+  "len": 476921,
+  "platform": "dealer_eprocess",
+  "attempts": [
+   [
+    "https://www.mistlinhonda.com/searchnew.aspx",
+    404,
+    0
+   ],
+   [
+    "https://www.mistlinhonda.com/",
+    200,
+    476921
+   ]
+  ]
+ },
+ "Modesto Subaru": {
+  "site": "https://www.modestosubaru.com",
+  "status": 403,
+  "final": "https://www.modestosubaru.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.modestosubaru.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.modestosubaru.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.modestosubaru.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.modestosubaru.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.modestosubaru.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Modesto Toyota": {
+  "site": "https://modestotoyota.com",
+  "status": 200,
+  "final": "https://www.modestotoyota.com/",
+  "len": 218385,
+  "platform": "",
+  "attempts": [
+   [
+    "https://modestotoyota.com/searchnew.aspx",
+    302,
+    0
+   ],
+   [
+    "https://modestotoyota.com/",
+    200,
+    218385
+   ]
+  ]
+ },
+ "Niello Audi": {
+  "site": "https://nielloaudi.com",
+  "status": 500,
+  "final": "https://nielloaudi.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://nielloaudi.com/searchnew.aspx",
+    500,
+    0
+   ],
+   [
+    "https://nielloaudi.com/",
+    503,
+    0
+   ],
+   [
+    "https://www.nielloaudi.com/searchnew.aspx",
+    500,
+    0
+   ],
+   [
+    "https://www.nielloaudi.com/",
+    503,
+    0
+   ],
+   [
+    "https://nielloaudi.com/new-inventory/index.htm",
+    500,
+    0
+   ]
+  ]
+ },
+ "Niello BMW Sacramento": {
+  "site": "https://bmw.niello.com",
+  "status": 403,
+  "final": "https://bmw.niello.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://bmw.niello.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://bmw.niello.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.bmw.niello.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.bmw.niello.com/",
+    403,
+    0
+   ],
+   [
+    "https://bmw.niello.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Niello BMW of Elk Grove": {
+  "site": "https://elkgrove.niello.com",
+  "status": 403,
+  "final": "https://elkgrove.niello.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://elkgrove.niello.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://elkgrove.niello.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.elkgrove.niello.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.elkgrove.niello.com/",
+    403,
+    0
+   ],
+   [
+    "https://elkgrove.niello.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Normandin Chrysler Dodge Jeep Ram FIAT": {
+  "site": "https://www.normandinchryslerjeep.net",
+  "status": 403,
+  "final": "https://www.normandinchryslerjeep.net/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.normandinchryslerjeep.net/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.normandinchryslerjeep.net/",
+    403,
+    0
+   ],
+   [
+    "https://www.normandinchryslerjeep.net/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.normandinchryslerjeep.net/",
+    403,
+    0
+   ],
+   [
+    "https://www.normandinchryslerjeep.net/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "North Bay Ford": {
+  "site": "https://northbayford.com",
+  "status": 403,
+  "final": "https://northbayford.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://northbayford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://northbayford.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.northbayford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.northbayford.com/",
+    403,
+    0
+   ],
+   [
+    "https://northbayford.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Novato Toyota": {
+  "site": "https://www.novatotoyota.com",
+  "status": 200,
+  "final": "https://www.novatotoyota.com/searchnew.aspx",
+  "len": 499990,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://www.novatotoyota.com/searchnew.aspx",
+    200,
+    499990
+   ]
+  ]
+ },
+ "Oakland Acura": {
+  "site": "https://oaklandacura.com",
+  "status": 403,
+  "final": "https://oaklandacura.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://oaklandacura.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://oaklandacura.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.oaklandacura.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.oaklandacura.com/",
+    403,
+    0
+   ],
+   [
+    "https://oaklandacura.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Ocean Honda": {
+  "site": "https://www.oceanhondasantacruz.com",
+  "status": 403,
+  "final": "https://www.oceanhondasantacruz.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.oceanhondasantacruz.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.oceanhondasantacruz.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.oceanhondasantacruz.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.oceanhondasantacruz.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.oceanhondasantacruz.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Ocean Honda of Burlingame": {
+  "site": "https://oceanhondaburlingame.com",
+  "status": 403,
+  "final": "https://oceanhondaburlingame.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://oceanhondaburlingame.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://oceanhondaburlingame.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.oceanhondaburlingame.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.oceanhondaburlingame.com/",
+    403,
+    0
+   ],
+   [
+    "https://oceanhondaburlingame.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "One Toyota of Oakland": {
+  "site": "https://onetoyota.com",
+  "status": 403,
+  "final": "https://onetoyota.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://onetoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://onetoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.onetoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.onetoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://onetoyota.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Peter Pan BMW": {
+  "site": "https://peterpanbmw.com",
+  "status": 403,
+  "final": "https://peterpanbmw.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://peterpanbmw.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://peterpanbmw.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.peterpanbmw.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.peterpanbmw.com/",
+    403,
+    0
+   ],
+   [
+    "https://peterpanbmw.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Phil Waterford's Manteca Ford": {
+  "site": "https://mantecafm.com",
+  "status": 403,
+  "final": "https://www.mantecafm.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://mantecafm.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://mantecafm.com/",
+    0,
+    8
+   ],
+   [
+    "https://www.mantecafm.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.mantecafm.com/",
+    403,
+    0
+   ],
+   [
+    "https://mantecafm.com/new-inventory/index.htm",
+    0,
+    8
+   ]
+  ]
+ },
+ "Porsche Burlingame": {
+  "site": "https://burlingame.porsche.com",
+  "status": 429,
+  "final": "https://burlingame.porsche.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://burlingame.porsche.com/searchnew.aspx",
+    429,
+    0
+   ],
+   [
+    "https://burlingame.porsche.com/",
+    429,
+    0
+   ],
+   [
+    "https://www.burlingame.porsche.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://www.burlingame.porsche.com/",
+    0,
+    8
+   ],
+   [
+    "https://burlingame.porsche.com/new-inventory/index.htm",
+    429,
+    0
+   ]
+  ]
+ },
+ "Porsche Fremont": {
+  "site": "https://porschefremont.com",
+  "status": 429,
+  "final": "https://porschefremont.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://porschefremont.com/searchnew.aspx",
+    429,
+    0
+   ],
+   [
+    "https://porschefremont.com/",
+    429,
+    0
+   ],
+   [
+    "https://www.porschefremont.com/searchnew.aspx",
+    429,
+    0
+   ],
+   [
+    "https://www.porschefremont.com/",
+    429,
+    0
+   ],
+   [
+    "https://porschefremont.com/new-inventory/index.htm",
+    429,
+    0
+   ]
+  ]
+ },
+ "Porsche Livermore": {
+  "site": "https://porscheoflivermore.com",
+  "status": 0,
+  "final": "https://porscheoflivermore.com/new-inventory/index.htm",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://porscheoflivermore.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://porscheoflivermore.com/",
+    0,
+    8
+   ],
+   [
+    "https://www.porscheoflivermore.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://www.porscheoflivermore.com/",
+    0,
+    8
+   ],
+   [
+    "https://porscheoflivermore.com/new-inventory/index.htm",
+    0,
+    8
+   ]
+  ]
+ },
+ "Porsche Marin": {
+  "site": "https://porschemarin.com",
+  "status": 429,
+  "final": "https://porschemarin.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://porschemarin.com/searchnew.aspx",
+    429,
+    0
+   ],
+   [
+    "https://porschemarin.com/",
+    429,
+    0
+   ],
+   [
+    "https://www.porschemarin.com/searchnew.aspx",
+    429,
+    0
+   ],
+   [
+    "https://www.porschemarin.com/",
+    429,
+    0
+   ],
+   [
+    "https://porschemarin.com/new-inventory/index.htm",
+    429,
+    0
+   ]
+  ]
+ },
+ "Porsche Redwood City": {
+  "site": "https://porscheredwoodcity.com",
+  "status": 429,
+  "final": "https://porscheredwoodcity.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://porscheredwoodcity.com/searchnew.aspx",
+    429,
+    0
+   ],
+   [
+    "https://porscheredwoodcity.com/",
+    429,
+    0
+   ],
+   [
+    "https://www.porscheredwoodcity.com/searchnew.aspx",
+    429,
+    0
+   ],
+   [
+    "https://www.porscheredwoodcity.com/",
+    429,
+    0
+   ],
+   [
+    "https://porscheredwoodcity.com/new-inventory/index.htm",
+    429,
+    0
+   ]
+  ]
+ },
+ "Porsche Rocklin": {
+  "site": "https://porscherocklin.com",
+  "status": 429,
+  "final": "https://porscherocklin.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://porscherocklin.com/searchnew.aspx",
+    429,
+    0
+   ],
+   [
+    "https://porscherocklin.com/",
+    429,
+    0
+   ],
+   [
+    "https://www.porscherocklin.com/searchnew.aspx",
+    429,
+    0
+   ],
+   [
+    "https://www.porscherocklin.com/",
+    429,
+    0
+   ],
+   [
+    "https://porscherocklin.com/new-inventory/index.htm",
+    429,
+    0
+   ]
+  ]
+ },
+ "Porsche Sacramento": {
+  "site": "https://sacramento.porsche.com",
+  "status": 429,
+  "final": "https://sacramento.porsche.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://sacramento.porsche.com/searchnew.aspx",
+    429,
+    0
+   ],
+   [
+    "https://sacramento.porsche.com/",
+    429,
+    0
+   ],
+   [
+    "https://www.sacramento.porsche.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://www.sacramento.porsche.com/",
+    0,
+    8
+   ],
+   [
+    "https://sacramento.porsche.com/new-inventory/index.htm",
+    429,
+    0
+   ]
+  ]
+ },
+ "Porsche San Francisco": {
+  "site": "https://porschesanfrancisco.com",
+  "status": 429,
+  "final": "https://porschesanfrancisco.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://porschesanfrancisco.com/searchnew.aspx",
+    429,
+    0
+   ],
+   [
+    "https://porschesanfrancisco.com/",
+    429,
+    0
+   ],
+   [
+    "https://www.porschesanfrancisco.com/searchnew.aspx",
+    429,
+    0
+   ],
+   [
+    "https://www.porschesanfrancisco.com/",
+    429,
+    0
+   ],
+   [
+    "https://porschesanfrancisco.com/new-inventory/index.htm",
+    429,
+    0
+   ]
+  ]
+ },
+ "Porsche Stevens Creek": {
+  "site": "https://stevenscreek.porsche.com/en",
+  "status": 429,
+  "final": "https://stevenscreek.porsche.com/en/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://stevenscreek.porsche.com/en/searchnew.aspx",
+    429,
+    0
+   ],
+   [
+    "https://stevenscreek.porsche.com/en/",
+    429,
+    0
+   ],
+   [
+    "https://www.stevenscreek.porsche.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://www.stevenscreek.porsche.com/",
+    0,
+    8
+   ],
+   [
+    "https://stevenscreek.porsche.com/en/new-inventory/index.htm",
+    429,
+    0
+   ]
+  ]
+ },
+ "Porsche Walnut Creek": {
+  "site": "https://porschewalnutcreek.com",
+  "status": 403,
+  "final": "https://porschewalnutcreek.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://porschewalnutcreek.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://porschewalnutcreek.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.porschewalnutcreek.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.porschewalnutcreek.com/",
+    403,
+    0
+   ],
+   [
+    "https://porschewalnutcreek.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Premier Subaru of Fremont": {
+  "site": "https://www.premiersubaruoffremont.com",
+  "status": 403,
+  "final": "https://www.premiersubaruoffremont.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.premiersubaruoffremont.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.premiersubaruoffremont.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.premiersubaruoffremont.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.premiersubaruoffremont.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.premiersubaruoffremont.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Price Ford of Turlock": {
+  "site": "https://pricefordofturlock.com",
+  "status": 200,
+  "final": "https://www.pricefordofturlock.com/",
+  "len": 499993,
+  "platform": "",
+  "attempts": [
+   [
+    "https://pricefordofturlock.com/searchnew.aspx",
+    404,
+    0
+   ],
+   [
+    "https://pricefordofturlock.com/",
+    200,
+    499993
+   ]
+  ]
+ },
+ "Price Honda of Turlock": {
+  "site": "https://www.pricehondaofturlock.com",
+  "status": 200,
+  "final": "https://www.pricehondaofturlock.com/searchnew.aspx",
+  "len": 388790,
+  "platform": "dealer_eprocess",
+  "attempts": [
+   [
+    "https://www.pricehondaofturlock.com/searchnew.aspx",
+    200,
+    388790
+   ]
+  ]
+ },
+ "Putnam Chrysler Jeep Dodge": {
+  "site": "https://putnam-dodge-chrysler-jeep.com",
+  "status": 403,
+  "final": "https://putnam-dodge-chrysler-jeep.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://putnam-dodge-chrysler-jeep.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://putnam-dodge-chrysler-jeep.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.putnam-dodge-chrysler-jeep.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.putnam-dodge-chrysler-jeep.com/",
+    403,
+    0
+   ],
+   [
+    "https://putnam-dodge-chrysler-jeep.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Putnam Ford": {
+  "site": "https://putnamfordburlingame.com",
+  "status": 403,
+  "final": "https://www.putnamfordburlingame.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://putnamfordburlingame.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://putnamfordburlingame.com/",
+    0,
+    8
+   ],
+   [
+    "https://www.putnamfordburlingame.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.putnamfordburlingame.com/",
+    403,
+    0
+   ],
+   [
+    "https://putnamfordburlingame.com/new-inventory/index.htm",
+    0,
+    8
+   ]
+  ]
+ },
+ "Putnam Lexus": {
+  "site": "https://putnamlexus.com",
+  "status": 403,
+  "final": "https://www.putnamlexus.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://putnamlexus.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://putnamlexus.com/",
+    0,
+    8
+   ],
+   [
+    "https://www.putnamlexus.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.putnamlexus.com/",
+    403,
+    0
+   ],
+   [
+    "https://putnamlexus.com/new-inventory/index.htm",
+    0,
+    8
+   ]
+  ]
+ },
+ "Putnam Mazda": {
+  "site": "https://www.putnammazda.com",
+  "status": 403,
+  "final": "https://www.putnammazda.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.putnammazda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.putnammazda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.putnammazda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.putnammazda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.putnammazda.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Putnam Subaru": {
+  "site": "https://www.putnamsubaruofburlingame.com",
+  "status": 403,
+  "final": "https://www.putnamsubaruofburlingame.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.putnamsubaruofburlingame.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.putnamsubaruofburlingame.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.putnamsubaruofburlingame.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.putnamsubaruofburlingame.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.putnamsubaruofburlingame.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Putnam Toyota": {
+  "site": "https://putnamtoyota.com",
+  "status": 403,
+  "final": "https://www.putnamtoyota.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://putnamtoyota.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://putnamtoyota.com/",
+    0,
+    8
+   ],
+   [
+    "https://www.putnamtoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.putnamtoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://putnamtoyota.com/new-inventory/index.htm",
+    0,
+    8
+   ]
+  ]
+ },
+ "Razzari Dodge Chrysler Jeep": {
+  "site": "https://razzaridodgechrysler.com",
+  "status": 403,
+  "final": "https://razzaridodgechrysler.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://razzaridodgechrysler.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://razzaridodgechrysler.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.razzaridodgechrysler.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.razzaridodgechrysler.com/",
+    403,
+    0
+   ],
+   [
+    "https://razzaridodgechrysler.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Razzari Ford": {
+  "site": "https://fordrazzari.com",
+  "status": 403,
+  "final": "https://fordrazzari.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://fordrazzari.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://fordrazzari.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.fordrazzari.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.fordrazzari.com/",
+    403,
+    0
+   ],
+   [
+    "https://fordrazzari.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Rio Vista Dodge Chrysler Jeep Inc": {
+  "site": "https://riovistadodgechryslerjeep.com",
+  "status": 403,
+  "final": "https://riovistadodgechryslerjeep.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://riovistadodgechryslerjeep.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://riovistadodgechryslerjeep.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.riovistadodgechryslerjeep.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.riovistadodgechryslerjeep.com/",
+    403,
+    0
+   ],
+   [
+    "https://riovistadodgechryslerjeep.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Rio Vista Ford, Inc.": {
+  "site": "https://riovistaford.com",
+  "status": 403,
+  "final": "https://www.riovistaford.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://riovistaford.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://riovistaford.com/",
+    0,
+    8
+   ],
+   [
+    "https://www.riovistaford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.riovistaford.com/",
+    403,
+    0
+   ],
+   [
+    "https://riovistaford.com/new-inventory/index.htm",
+    0,
+    8
+   ]
+  ]
+ },
+ "Roseville Toyota": {
+  "site": "https://www.rosevilletoyota.com",
+  "status": 200,
+  "final": "https://www.rosevilletoyota.com/searchnew.aspx",
+  "len": 499990,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://www.rosevilletoyota.com/searchnew.aspx",
+    200,
+    499990
+   ]
+  ]
+ },
+ "Sager Ford": {
+  "site": "https://sagerford.com",
+  "status": 403,
+  "final": "https://sagerford.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://sagerford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://sagerford.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.sagerford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.sagerford.com/",
+    403,
+    0
+   ],
+   [
+    "https://sagerford.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "San Francisco Honda": {
+  "site": "https://www.sfhonda.com",
+  "status": 403,
+  "final": "https://www.sfhonda.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.sfhonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.sfhonda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.sfhonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.sfhonda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.sfhonda.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "San Francisco Toyota": {
+  "site": "https://www.sftoyota.com",
+  "status": 200,
+  "final": "https://www.sftoyota.com/searchnew.aspx",
+  "len": 499990,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://www.sftoyota.com/searchnew.aspx",
+    200,
+    499990
+   ]
+  ]
+ },
+ "San Jose Mitsubishi": {
+  "site": "https://www.sanjosemitsubishi.com",
+  "status": 200,
+  "final": "https://www.sanjosemitsubishi.com/mitsubishi-san-jose-ca.html",
+  "len": 499990,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://www.sanjosemitsubishi.com/searchnew.aspx",
+    200,
+    499990
+   ]
+  ]
+ },
+ "San Leandro Chrysler Dodge Jeep Ram": {
+  "site": "https://www.sanleandrocdjr.com",
+  "status": 403,
+  "final": "https://www.sanleandrocdjr.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.sanleandrocdjr.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.sanleandrocdjr.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.sanleandrocdjr.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.sanleandrocdjr.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.sanleandrocdjr.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "San Leandro Honda": {
+  "site": "https://www.sanleandrohonda.com",
+  "status": 403,
+  "final": "https://www.sanleandrohonda.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.sanleandrohonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.sanleandrohonda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.sanleandrohonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.sanleandrohonda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.sanleandrohonda.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "San Leandro Mitsubishi": {
+  "site": "https://www.sanleandromitsubishi.com",
+  "status": 200,
+  "final": "https://www.sanleandromitsubishi.com/searchnew.aspx",
+  "len": 499990,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://www.sanleandromitsubishi.com/searchnew.aspx",
+    200,
+    499990
+   ]
+  ]
+ },
+ "Santa Cruz Subaru": {
+  "site": "https://www.santacruzsubaru.com",
+  "status": 403,
+  "final": "https://www.santacruzsubaru.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.santacruzsubaru.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.santacruzsubaru.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.santacruzsubaru.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.santacruzsubaru.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.santacruzsubaru.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Santa Cruz Toyota": {
+  "site": "https://santacruztoyota.com",
+  "status": 403,
+  "final": "https://santacruztoyota.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://santacruztoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://santacruztoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.santacruztoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.santacruztoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://santacruztoyota.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Serramonte Ford": {
+  "site": "https://serramonteford.com",
+  "status": 403,
+  "final": "https://serramonteford.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://serramonteford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://serramonteford.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.serramonteford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.serramonteford.com/",
+    403,
+    0
+   ],
+   [
+    "https://serramonteford.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Serramonte Subaru": {
+  "site": "https://www.serramontesubaru.com",
+  "status": 403,
+  "final": "https://www.serramontesubaru.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.serramontesubaru.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.serramontesubaru.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.serramontesubaru.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.serramontesubaru.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.serramontesubaru.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Shingle Springs Subaru": {
+  "site": "https://www.shinglespringssubaru.com",
+  "status": 403,
+  "final": "https://www.shinglespringssubaru.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.shinglespringssubaru.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.shinglespringssubaru.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.shinglespringssubaru.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.shinglespringssubaru.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.shinglespringssubaru.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Shottenkirk Honda of Davis": {
+  "site": "http://www.shottenkirkdavishonda.com",
+  "status": 200,
+  "final": "https://www.shottenkirkdavishonda.com/",
+  "len": 202932,
+  "platform": "dealer_com",
+  "attempts": [
+   [
+    "http://www.shottenkirkdavishonda.com/searchnew.aspx",
+    302,
+    0
+   ],
+   [
+    "http://www.shottenkirkdavishonda.com/",
+    200,
+    202932
+   ]
+  ]
+ },
+ "Smothers European Volvo Cars": {
+  "site": "https://www.smotherseuropeanvolvocars.com",
+  "status": 403,
+  "final": "https://www.smotherseuropeanvolvocars.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.smotherseuropeanvolvocars.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.smotherseuropeanvolvocars.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.smotherseuropeanvolvocars.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.smotherseuropeanvolvocars.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.smotherseuropeanvolvocars.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Sonora Ford": {
+  "site": "https://mysonoraford.com",
+  "status": 200,
+  "final": "https://www.mysonoraford.com:443/",
+  "len": 499990,
+  "platform": "",
+  "attempts": [
+   [
+    "https://mysonoraford.com/searchnew.aspx",
+    404,
+    0
+   ],
+   [
+    "https://mysonoraford.com/",
+    200,
+    499990
+   ]
+  ]
+ },
+ "Steve Hopkins Honda": {
+  "site": "https://www.stevehopkinshonda.com",
+  "status": 200,
+  "final": "https://www.stevehopkinshonda.com/",
+  "len": 334750,
+  "platform": "dealer_com",
+  "attempts": [
+   [
+    "https://www.stevehopkinshonda.com/searchnew.aspx",
+    200,
+    334750
+   ]
+  ]
+ },
+ "Stevens Creek BMW": {
+  "site": "https://stevenscreekbmw.com",
+  "status": 403,
+  "final": "https://stevenscreekbmw.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://stevenscreekbmw.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://stevenscreekbmw.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.stevenscreekbmw.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.stevenscreekbmw.com/",
+    403,
+    0
+   ],
+   [
+    "https://stevenscreekbmw.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Stevens Creek Chrysler Jeep Dodge": {
+  "site": "https://www.stevenscreekcjd.com",
+  "status": 0,
+  "final": "https://www.stevenscreekcjd.com/new-inventory/index.htm",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.stevenscreekcjd.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://www.stevenscreekcjd.com/",
+    0,
+    8
+   ],
+   [
+    "https://www.stevenscreekcjd.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://www.stevenscreekcjd.com/",
+    0,
+    8
+   ],
+   [
+    "https://www.stevenscreekcjd.com/new-inventory/index.htm",
+    0,
+    8
+   ]
+  ]
+ },
+ "Stevens Creek Lincoln": {
+  "site": "https://sclincoln.com",
+  "status": 200,
+  "final": "https://www.sclincoln.com/searchnew.aspx",
+  "len": 499990,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://sclincoln.com/searchnew.aspx",
+    200,
+    499990
+   ]
+  ]
+ },
+ "Stevens Creek Subaru": {
+  "site": "https://www.stevenscreeksubaru.com",
+  "status": 200,
+  "final": "https://www.stevenscreeksubaru.com/searchnew.aspx",
+  "len": 499989,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://www.stevenscreeksubaru.com/searchnew.aspx",
+    200,
+    499989
+   ]
+  ]
+ },
+ "Stevens Creek Toyota": {
+  "site": "https://stevenscreektoyota.com",
+  "status": 200,
+  "final": "https://www.stevenscreektoyota.com/searchnew.aspx",
+  "len": 499990,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://stevenscreektoyota.com/searchnew.aspx",
+    200,
+    499990
+   ]
+  ]
+ },
+ "Stewart Chrysler Dodge Jeep Ram": {
+  "site": "https://stewartchryslerdodgejeepram.com",
+  "status": 403,
+  "final": "https://stewartchryslerdodgejeepram.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://stewartchryslerdodgejeepram.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://stewartchryslerdodgejeepram.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.stewartchryslerdodgejeepram.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.stewartchryslerdodgejeepram.com/",
+    403,
+    0
+   ],
+   [
+    "https://stewartchryslerdodgejeepram.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Stockton Dodge Chrysler Jeep Ram": {
+  "site": "https://stocktondodgecorporation.com",
+  "status": 403,
+  "final": "https://stocktondodgecorporation.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://stocktondodgecorporation.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://stocktondodgecorporation.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.stocktondodgecorporation.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.stocktondodgecorporation.com/",
+    403,
+    0
+   ],
+   [
+    "https://stocktondodgecorporation.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Stockton Honda": {
+  "site": "http://www.stocktonhonda.com",
+  "status": 403,
+  "final": "http://www.stocktonhonda.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "http://www.stocktonhonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "http://www.stocktonhonda.com/",
+    403,
+    0
+   ],
+   [
+    "http://www.stocktonhonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "http://www.stocktonhonda.com/",
+    403,
+    0
+   ],
+   [
+    "http://www.stocktonhonda.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Stoneridge Chrysler Jeep Dodge of Dublin": {
+  "site": "https://www.stoneridgechryslerjeepdodgeofdublin.com",
+  "status": 403,
+  "final": "https://www.stoneridgechryslerjeepdodgeofdublin.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.stoneridgechryslerjeepdodgeofdublin.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.stoneridgechryslerjeepdodgeofdublin.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.stoneridgechryslerjeepdodgeofdublin.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.stoneridgechryslerjeepdodgeofdublin.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.stoneridgechryslerjeepdodgeofdublin.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Subaru of Hayward": {
+  "site": "https://subaruofhayward.com",
+  "status": 200,
+  "final": "https://subaruofhayward.com/",
+  "len": 309997,
+  "platform": "dealer_com",
+  "attempts": [
+   [
+    "https://subaruofhayward.com/searchnew.aspx",
+    404,
+    0
+   ],
+   [
+    "https://subaruofhayward.com/",
+    200,
+    309997
+   ]
+  ]
+ },
+ "Subaru of Sonora": {
+  "site": "https://www.subaruofsonora.com",
+  "status": 403,
+  "final": "https://www.subaruofsonora.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.subaruofsonora.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.subaruofsonora.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.subaruofsonora.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.subaruofsonora.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.subaruofsonora.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Sunnyvale Chrysler Dodge Jeep Ram": {
+  "site": "https://www.sunnyvalecdjr.com",
+  "status": 403,
+  "final": "https://www.sunnyvalecdjr.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.sunnyvalecdjr.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.sunnyvalecdjr.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.sunnyvalecdjr.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.sunnyvalecdjr.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.sunnyvalecdjr.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Sunnyvale Ford": {
+  "site": "https://sunnyvaleford.com",
+  "status": 403,
+  "final": "https://www.sunnyvaleford.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://sunnyvaleford.com/searchnew.aspx",
+    0,
+    8
+   ],
+   [
+    "https://sunnyvaleford.com/",
+    0,
+    8
+   ],
+   [
+    "https://www.sunnyvaleford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.sunnyvaleford.com/",
+    403,
+    0
+   ],
+   [
+    "https://sunnyvaleford.com/new-inventory/index.htm",
+    0,
+    8
+   ]
+  ]
+ },
+ "Sunnyvale Honda": {
+  "site": "https://www.sunnyvalehonda.com",
+  "status": 403,
+  "final": "https://www.sunnyvalehonda.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.sunnyvalehonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.sunnyvalehonda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.sunnyvalehonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.sunnyvalehonda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.sunnyvalehonda.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Swickard Toyota 101": {
+  "site": "https://swickardtoyota101.com",
+  "status": 200,
+  "final": "https://www.swickardtoyota101.com/searchnew.aspx",
+  "len": 499988,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://swickardtoyota101.com/searchnew.aspx",
+    200,
+    499988
+   ]
+  ]
+ },
+ "The Ford Store Morgan Hill": {
+  "site": "https://fordstoremorganhill.com",
+  "status": 200,
+  "final": "https://www.fordstoremorganhill.com/car-dealer-san-jose-ca.html",
+  "len": 283355,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://fordstoremorganhill.com/searchnew.aspx",
+    200,
+    283355
+   ]
+  ]
+ },
+ "The Ford Store San Leandro": {
+  "site": "https://www.fordsanleandro.com",
+  "status": 403,
+  "final": "https://www.fordsanleandro.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.fordsanleandro.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.fordsanleandro.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.fordsanleandro.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.fordsanleandro.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.fordsanleandro.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Thompson's Toyota of Placerville": {
+  "site": "https://thompsonstoyota.com",
+  "status": 403,
+  "final": "https://thompsonstoyota.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://thompsonstoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://thompsonstoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.thompsonstoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.thompsonstoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://thompsonstoyota.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Thompsons Chrysler Dodge Jeep Ram": {
+  "site": "https://thompsonschryslerdodgejeepram.com",
+  "status": 403,
+  "final": "https://thompsonschryslerdodgejeepram.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://thompsonschryslerdodgejeepram.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://thompsonschryslerdodgejeepram.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.thompsonschryslerdodgejeepram.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.thompsonschryslerdodgejeepram.com/",
+    403,
+    0
+   ],
+   [
+    "https://thompsonschryslerdodgejeepram.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Towne Ford Sales": {
+  "site": "https://www.towneford.com",
+  "status": 200,
+  "final": "https://www.towneford.com/searchnew.aspx",
+  "len": 499990,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://www.towneford.com/searchnew.aspx",
+    200,
+    499990
+   ]
+  ]
+ },
+ "Toyota Marin": {
+  "site": "https://toyotamarin.com",
+  "status": 200,
+  "final": "https://www.toyotamarin.com/",
+  "len": 225505,
+  "platform": "",
+  "attempts": [
+   [
+    "https://toyotamarin.com/searchnew.aspx",
+    302,
+    0
+   ],
+   [
+    "https://toyotamarin.com/",
+    200,
+    225505
+   ]
+  ]
+ },
+ "Toyota Sunnyvale": {
+  "site": "https://toyotasunnyvale.com",
+  "status": 200,
+  "final": "https://www.toyotasunnyvale.com/",
+  "len": 244191,
+  "platform": "",
+  "attempts": [
+   [
+    "https://toyotasunnyvale.com/searchnew.aspx",
+    302,
+    0
+   ],
+   [
+    "https://toyotasunnyvale.com/",
+    200,
+    244191
+   ]
+  ]
+ },
+ "Toyota Town": {
+  "site": "https://toyotaofstockton.com",
+  "status": 403,
+  "final": "https://toyotaofstockton.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://toyotaofstockton.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://toyotaofstockton.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.toyotaofstockton.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.toyotaofstockton.com/",
+    403,
+    0
+   ],
+   [
+    "https://toyotaofstockton.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Toyota of Berkeley": {
+  "site": "https://toyotaofberkeley.com",
+  "status": 200,
+  "final": "https://www.toyotaofberkeley.com/",
+  "len": 353409,
+  "platform": "dealer_com",
+  "attempts": [
+   [
+    "https://toyotaofberkeley.com/searchnew.aspx",
+    200,
+    353409
+   ]
+  ]
+ },
+ "Toyota of Vallejo": {
+  "site": "https://toyotavallejo.com",
+  "status": 200,
+  "final": "https://www.toyotavallejo.com/searchnew.aspx",
+  "len": 499989,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://toyotavallejo.com/searchnew.aspx",
+    200,
+    499989
+   ]
+  ]
+ },
+ "Tracy Chrysler Dodge Jeep Ram": {
+  "site": "https://www.tracycdjr.com",
+  "status": 403,
+  "final": "https://www.tracycdjr.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.tracycdjr.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.tracycdjr.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.tracycdjr.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.tracycdjr.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.tracycdjr.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Tracy Ford": {
+  "site": "https://tracyford.com",
+  "status": 403,
+  "final": "https://tracyford.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://tracyford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://tracyford.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.tracyford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.tracyford.com/",
+    403,
+    0
+   ],
+   [
+    "https://tracyford.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Tracy Honda": {
+  "site": "https://tracyhonda.com",
+  "status": 200,
+  "final": "https://tracyhonda.com/",
+  "len": 499930,
+  "platform": "dealer_com",
+  "attempts": [
+   [
+    "https://tracyhonda.com/searchnew.aspx",
+    404,
+    0
+   ],
+   [
+    "https://tracyhonda.com/",
+    200,
+    499930
+   ]
+  ]
+ },
+ "Tracy Toyota": {
+  "site": "https://tracytoyota.com",
+  "status": 403,
+  "final": "https://tracytoyota.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://tracytoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://tracytoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.tracytoyota.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.tracytoyota.com/",
+    403,
+    0
+   ],
+   [
+    "https://tracytoyota.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Turlock Chrysler Dodge Jeep Ram": {
+  "site": "https://www.turlockchryslerdodgejeepram.com",
+  "status": 403,
+  "final": "https://www.turlockchryslerdodgejeepram.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.turlockchryslerdodgejeepram.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.turlockchryslerdodgejeepram.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.turlockchryslerdodgejeepram.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.turlockchryslerdodgejeepram.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.turlockchryslerdodgejeepram.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Vacaville Honda": {
+  "site": "https://www.vacavillehonda.com",
+  "status": 403,
+  "final": "https://www.vacavillehonda.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.vacavillehonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.vacavillehonda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.vacavillehonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.vacavillehonda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.vacavillehonda.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Vallejo Chrysler Dodge Jeep Ram": {
+  "site": "https://www.vallejochryslerdodgejeepram.com",
+  "status": 403,
+  "final": "https://www.vallejochryslerdodgejeepram.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.vallejochryslerdodgejeepram.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.vallejochryslerdodgejeepram.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.vallejochryslerdodgejeepram.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.vallejochryslerdodgejeepram.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.vallejochryslerdodgejeepram.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Valley BMW": {
+  "site": "https://valley-bmw.com",
+  "status": 403,
+  "final": "https://valley-bmw.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://valley-bmw.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://valley-bmw.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.valley-bmw.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.valley-bmw.com/",
+    403,
+    0
+   ],
+   [
+    "https://valley-bmw.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Valley Lexus": {
+  "site": "https://valleylexus.com",
+  "status": 403,
+  "final": "https://valleylexus.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://valleylexus.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://valleylexus.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.valleylexus.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.valleylexus.com/",
+    403,
+    0
+   ],
+   [
+    "https://valleylexus.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Victory Honda of Morgan Hill": {
+  "site": "https://victoryhondamorganhill.com",
+  "status": 403,
+  "final": "https://victoryhondamorganhill.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://victoryhondamorganhill.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://victoryhondamorganhill.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.victoryhondamorganhill.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.victoryhondamorganhill.com/",
+    403,
+    0
+   ],
+   [
+    "https://victoryhondamorganhill.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Victory Honda of San Bruno": {
+  "site": "https://www.victorysanbruno.com",
+  "status": 403,
+  "final": "https://www.victorysanbruno.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.victorysanbruno.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.victorysanbruno.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.victorysanbruno.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.victorysanbruno.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.victorysanbruno.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Victory Toyota of San Bruno": {
+  "site": "https://victorytoyotasanbruno.com",
+  "status": 403,
+  "final": "https://victorytoyotasanbruno.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://victorytoyotasanbruno.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://victorytoyotasanbruno.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.victorytoyotasanbruno.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.victorytoyotasanbruno.com/",
+    403,
+    0
+   ],
+   [
+    "https://victorytoyotasanbruno.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "W. C. Sanderson Ford": {
+  "site": "https://wcsandersonford.com",
+  "status": 200,
+  "final": "https://www.wcsandersonford.com:443/",
+  "len": 499986,
+  "platform": "",
+  "attempts": [
+   [
+    "https://wcsandersonford.com/searchnew.aspx",
+    404,
+    0
+   ],
+   [
+    "https://wcsandersonford.com/",
+    200,
+    499986
+   ]
+  ]
+ },
+ "Walnut Creek Chrysler Jeep Dodge Ram": {
+  "site": "https://www.walnutcreekcjdr.com",
+  "status": 403,
+  "final": "https://www.walnutcreekcjdr.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.walnutcreekcjdr.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.walnutcreekcjdr.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.walnutcreekcjdr.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.walnutcreekcjdr.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.walnutcreekcjdr.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Walnut Creek Ford": {
+  "site": "https://walnutcreekford.com",
+  "status": 403,
+  "final": "https://walnutcreekford.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://walnutcreekford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://walnutcreekford.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.walnutcreekford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.walnutcreekford.com/",
+    403,
+    0
+   ],
+   [
+    "https://walnutcreekford.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Walnut Creek Honda": {
+  "site": "https://www.walnutcreekhonda.com",
+  "status": 403,
+  "final": "https://www.walnutcreekhonda.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://www.walnutcreekhonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.walnutcreekhonda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.walnutcreekhonda.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.walnutcreekhonda.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.walnutcreekhonda.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Watsonville Chrysler Dodge Jeep Ram": {
+  "site": "https://watsonvillecdjr.com",
+  "status": 403,
+  "final": "https://watsonvillecdjr.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://watsonvillecdjr.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://watsonvillecdjr.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.watsonvillecdjr.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.watsonvillecdjr.com/",
+    403,
+    0
+   ],
+   [
+    "https://watsonvillecdjr.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Watsonville Ford": {
+  "site": "https://watsonvilleford.com",
+  "status": 403,
+  "final": "https://watsonvilleford.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://watsonvilleford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://watsonvilleford.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.watsonvilleford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.watsonvilleford.com/",
+    403,
+    0
+   ],
+   [
+    "https://watsonvilleford.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ },
+ "Weatherford BMW": {
+  "site": "https://weatherfordbmw.com",
+  "status": 200,
+  "final": "https://www.weatherfordbmw.com/bmw-berkeley-ca.html",
+  "len": 499990,
+  "platform": "dealeron",
+  "attempts": [
+   [
+    "https://weatherfordbmw.com/searchnew.aspx",
+    200,
+    499990
+   ]
+  ]
+ },
+ "Woodland Ford": {
+  "site": "https://woodlandford.com",
+  "status": 403,
+  "final": "https://woodlandford.com/searchnew.aspx",
+  "len": 0,
+  "platform": "",
+  "attempts": [
+   [
+    "https://woodlandford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://woodlandford.com/",
+    403,
+    0
+   ],
+   [
+    "https://www.woodlandford.com/searchnew.aspx",
+    403,
+    0
+   ],
+   [
+    "https://www.woodlandford.com/",
+    403,
+    0
+   ],
+   [
+    "https://woodlandford.com/new-inventory/index.htm",
+    403,
+    0
+   ]
+  ]
+ }
+}

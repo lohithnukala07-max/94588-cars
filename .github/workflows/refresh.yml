@@ -1,0 +1,133 @@
+name: Refresh cars and publish site
+
+on:
+  schedule:
+    # Every 5 hours, on the hour, UTC. GitHub may start the job a little late.
+    - cron: "0 */5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: refresh-and-pages
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Restore collector state cache
+        uses: actions/cache@v6
+        with:
+          path: |
+            data/cars.db
+            data/cars.db-shm
+            data/cars.db-wal
+            data/dealer_inventory_links.json
+            data/dealer_profiles.json
+            data/subaru_photos.json
+            data/dealer_directory.json
+            data/dealer_link_audit.json
+          key: cars-state-${{ github.run_id }}
+          restore-keys: |
+            cars-state-
+
+      - name: Prepare collector database
+        run: |
+          # No cache yet (first run): start from the committed seed snapshot.
+          if [ ! -f data/cars.db ] && [ -f data/cars.db.gz ]; then
+            gzip -dc data/cars.db.gz > data/cars.db
+          fi
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Run full refresh
+        id: refresh
+        continue-on-error: true
+        run: |
+          start=$(date +%s)
+          python -u -m collector.refresh
+          rc=$?
+          end=$(date +%s)
+          duration=$((end - start))
+          echo "exit_code=$rc" >> "$GITHUB_OUTPUT"
+          echo "duration_seconds=$duration" >> "$GITHUB_OUTPUT"
+          echo "Refresh finished in ${duration}s with exit code ${rc}"
+
+      - name: Write static data files
+        id: publish
+        run: |
+          duration="${{ steps.refresh.outputs.duration_seconds }}"
+          if [ "${{ steps.refresh.outputs.exit_code }}" != "0" ]; then
+            # A crashed run did not reach collector publish; still record the
+            # attempt so the 5-hour job commits a fresh timestamp.
+            checked_at=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+            python -m collector.publish --mode cloud --refresh-seconds "$duration" --checked-at "$checked_at"
+          else
+            python -m collector.publish --mode cloud --refresh-seconds "$duration"
+          fi
+
+      - name: Commit last-checked timestamp
+        if: always() && steps.publish.outcome == 'success'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/meta.json public/data/last_checked.json public/data/last_checked.txt
+          if git diff --cached --quiet; then
+            echo "Timestamp files are unchanged."
+          else
+            git commit -m "chore: last checked $(cat public/data/last_checked.txt)"
+            for attempt in 1 2 3; do
+              if git push origin HEAD:main; then
+                break
+              fi
+              git pull --rebase --autostash origin main || true
+              if [ "$attempt" = "3" ]; then
+                exit 1
+              fi
+            done
+          fi
+
+      - name: Set up GitHub Pages
+        if: always() && steps.publish.outcome == 'success'
+        uses: actions/configure-pages@v6
+
+      - name: Upload site files
+        if: always() && steps.publish.outcome == 'success'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: public
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        if: always() && steps.publish.outcome == 'success'
+        uses: actions/deploy-pages@v5
+
+      - name: Fail job if the refresh failed
+        if: steps.refresh.outputs.exit_code != '0'
+        run: |
+          echo "The refresh step failed with exit code ${{ steps.refresh.outputs.exit_code }}. The last good listings were kept and the timestamp was updated."
+          exit 1

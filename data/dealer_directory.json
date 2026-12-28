@@ -1,0 +1,2048 @@
+{
+  "dealers": {
+    "Albany Subaru": {
+      "full_address": "718 San Pablo Avenue, Albany, CA 94706",
+      "name": "Albany Subaru",
+      "phone": "(510) 528-1244",
+      "street": "718 San Pablo Avenue",
+      "website": "https://www.albanysubaru.com/"
+    },
+    "All Star Ford": {
+      "full_address": "3800 Century Way, Pittsburg, CA 94565",
+      "name": "All Star Ford",
+      "phone": "855-822-8287",
+      "street": "3800 Century Way",
+      "website": "https://allstarford.net/"
+    },
+    "Ammaar's Toyota Vacaville": {
+      "full_address": "500 Orange Dr, Vacaville, CA 95687",
+      "name": "Ammaar's Toyota Vacaville",
+      "phone": "(707) 446-7000",
+      "street": "500 Orange Dr",
+      "website": "https://www.toyotavacaville.com/"
+    },
+    "Anderson Honda": {
+      "full_address": "1766 Embarcadero Rd, Palo Alto, CA 94303",
+      "name": "Anderson Honda",
+      "phone": "(650) 843-6030",
+      "street": "1766 Embarcadero Rd",
+      "website": "http://www.andersonhonda.com/"
+    },
+    "Antioch Chrysler Jeep Dodge Inc": {
+      "full_address": "1810 Auto Center Dr, Antioch, CA 94509",
+      "name": "Antioch Chrysler Jeep Dodge Inc",
+      "phone": "925-204-3721",
+      "street": "1810 Auto Center Dr",
+      "website": "https://www.antiochchryslerjeepdodge.com/"
+    },
+    "Antioch Toyota": {
+      "full_address": "1817 Auto Center Dr, Antioch, CA 94509",
+      "name": "Antioch Toyota",
+      "phone": "(925) 778-4800",
+      "street": "1817 Auto Center Dr",
+      "website": "https://antiochtoyota.com/"
+    },
+    "Auburn Chrysler Dodge Jeep Ram": {
+      "full_address": "1901 Grass Valley Highway, Auburn, CA 95603",
+      "name": "Auburn Chrysler Dodge Jeep Ram",
+      "phone": "530-450-2330",
+      "street": "1901 Grass Valley Highway",
+      "website": "https://auburnjeep.com/"
+    },
+    "Auburn Honda": {
+      "full_address": "1801 Grass Valley Hwy, Auburn, CA 95603",
+      "name": "Auburn Honda",
+      "phone": "(530) 823-7234",
+      "street": "1801 Grass Valley Hwy",
+      "website": "https://www.auburnhonda.com/"
+    },
+    "Auburn Toyota": {
+      "full_address": "800 Nevada Street, Auburn, CA 95603",
+      "name": "Auburn Toyota",
+      "phone": "(530) 885-8484",
+      "street": "800 Nevada Street",
+      "website": "https://www.auburntoyota.com/"
+    },
+    "Audi Burlingame": {
+      "full_address": "1010 Cadillac Way, Burlingame, CA 94010",
+      "name": "Audi Burlingame",
+      "phone": "650-240-1866",
+      "street": "1010 Cadillac Way",
+      "website": "https://audiburlingame.com/"
+    },
+    "Audi Concord": {
+      "full_address": "1300 Concord Ave, Concord, CA 94520",
+      "name": "Audi Concord",
+      "phone": "925-429-6172",
+      "street": "1300 Concord Ave",
+      "website": "https://audiconcord.com/"
+    },
+    "Audi Elk Grove": {
+      "full_address": "9776 W Stockton Blvd, Elk Grove, CA 95757",
+      "name": "Audi Elk Grove",
+      "phone": "800-921-1768",
+      "street": "9776 W Stockton Blvd",
+      "website": "https://audielkgrove.com/"
+    },
+    "Audi Fremont": {
+      "full_address": "43191 Boscell Rd, Fremont, CA 94538",
+      "name": "Audi Fremont",
+      "phone": "510-403-1829",
+      "street": "43191 Boscell Rd",
+      "website": "https://audioffremont.com/"
+    },
+    "Audi Livermore": {
+      "full_address": "3400 Las Positas Rd, Livermore, CA 94551",
+      "name": "Audi Livermore",
+      "phone": "925-243-7690",
+      "street": "3400 Las Positas Rd",
+      "website": "https://livermoreaudi.com/"
+    },
+    "Audi Marin": {
+      "full_address": "700 Francisco Blvd W, San Rafael, CA 94901",
+      "name": "Audi Marin",
+      "phone": "415-358-8731",
+      "street": "700 Francisco Blvd W",
+      "website": "https://audimarin.com/"
+    },
+    "Audi Modesto": {
+      "full_address": "4151 McHenry Ave, Modesto, CA 95356",
+      "name": "Audi Modesto",
+      "phone": "209-353-4511",
+      "street": "4151 McHenry Ave",
+      "website": "https://audimodesto.com/"
+    },
+    "Audi Napa Valley": {
+      "full_address": "2855 Automall Pkwy, Fairfield, CA 94533",
+      "name": "Audi Napa Valley",
+      "phone": "707-344-9726",
+      "street": "2855 Automall Pkwy",
+      "website": "https://audinapavalley.com/"
+    },
+    "Audi Oakland": {
+      "full_address": "7201 Oakport St, Oakland, CA 94621",
+      "name": "Audi Oakland",
+      "phone": "341-222-1835",
+      "street": "7201 Oakport St",
+      "website": "https://audioakland.com/"
+    },
+    "Audi Palo Alto": {
+      "full_address": "1730 Embarcadero Rd, Palo Alto, CA 94303",
+      "name": "Audi Palo Alto",
+      "phone": "650-285-1026",
+      "street": "1730 Embarcadero Rd",
+      "website": "https://audipaloalto.com/"
+    },
+    "Audi Rocklin": {
+      "full_address": "4448 Granite Dr, Rocklin, CA 95677",
+      "name": "Audi Rocklin",
+      "phone": "916-382-0608",
+      "street": "4448 Granite Dr",
+      "website": "https://audirocklin.com/"
+    },
+    "Audi San Francisco": {
+      "full_address": "300 S Van Ness Ave, San Francisco, CA 94103",
+      "name": "Audi San Francisco",
+      "phone": "415-529-4321",
+      "street": "300 S Van Ness Ave",
+      "website": "https://audisanfrancisco.com/"
+    },
+    "Audi San Jose": {
+      "full_address": "3350 Stevens Creek Blvd, San Jose, CA 95117",
+      "name": "Audi San Jose",
+      "phone": "408-290-6812",
+      "street": "3350 Stevens Creek Blvd",
+      "website": "https://audisanjose.com/"
+    },
+    "AutoNation Acura Stevens Creek": {
+      "full_address": "4747 Stevens Creek Bl., Santa Clara, CA 95051",
+      "name": "AutoNation Acura Stevens Creek",
+      "phone": "877-668-2450",
+      "street": "4747 Stevens Creek Bl.",
+      "website": "https://www.autonationacurastevenscreek.com/"
+    },
+    "AutoNation Honda Fremont": {
+      "full_address": "5780 Cushing Parkway, Fremont, CA 94538",
+      "name": "AutoNation Honda Fremont",
+      "phone": "(510) 445-5300",
+      "street": "5780 Cushing Parkway",
+      "website": "https://www.autonationhondafremont.com/"
+    },
+    "AutoNation Honda Roseville": {
+      "full_address": "230 Auto Mall Drive, Roseville, CA 95661",
+      "name": "AutoNation Honda Roseville",
+      "phone": "(916) 783-7733",
+      "street": "230 Auto Mall Drive",
+      "website": "http://www.autonationhondaroseville.com/"
+    },
+    "AutoNation Subaru Roseville": {
+      "full_address": "250 Automall Drive, Roseville, CA 95661",
+      "name": "AutoNation Subaru Roseville",
+      "phone": "(916) 724-2700",
+      "street": "250 Automall Drive",
+      "website": "https://www.autonationsubaruroseville.com/"
+    },
+    "AutoNation Toyota Hayward": {
+      "full_address": "24773 Mission Boulevard, Hayward, CA 94544",
+      "name": "AutoNation Toyota Hayward",
+      "phone": "(510) 224-4854",
+      "street": "24773 Mission Boulevard",
+      "website": "https://autonationtoyotahayward.com/"
+    },
+    "Autobahn Motors": {
+      "full_address": "700 Island Pkwy, Belmont, CA 94002",
+      "name": "Autobahn Motors",
+      "phone": "(844) 896-1944",
+      "street": "700 Island Pkwy",
+      "website": "https://www.autobahnmotors.com/"
+    },
+    "Autonation Chrysler Dodge Jeep Ram Roseville": {
+      "full_address": "200 Automall Dr, Roseville, CA 95661",
+      "name": "Autonation Chrysler Dodge Jeep Ram Roseville",
+      "phone": "916-293-5794",
+      "street": "200 Automall Dr",
+      "website": "https://autonationchryslerdodgejeepramroseville.com/"
+    },
+    "Autoworld": {
+      "full_address": "1370 Auto Center Dr, Petaluma, CA 94952",
+      "name": "Autoworld",
+      "phone": "707-762-2712",
+      "street": "1370 Auto Center Dr",
+      "website": "https://autoworlddodge.com/"
+    },
+    "BMW Concord": {
+      "full_address": "1967 Market St, Concord, CA 94520",
+      "name": "BMW Concord",
+      "phone": "(925) 682-3577",
+      "street": "1967 Market St",
+      "website": "https://bmwconcord.com/"
+    },
+    "BMW of Fremont": {
+      "full_address": "5720 Cushing Pkwy, Fremont, CA 94538",
+      "name": "BMW of Fremont",
+      "phone": "(866) 586-7498",
+      "street": "5720 Cushing Pkwy",
+      "website": "https://bmwoffremont.com/"
+    },
+    "BMW of Mountain View": {
+      "full_address": "150 E El Camino Real, Mountain View, CA 94040",
+      "name": "BMW of Mountain View",
+      "phone": "(844) 633-7299",
+      "street": "150 E El Camino Real",
+      "website": "https://bmwofmountainview.com/"
+    },
+    "BMW of Napa Valley": {
+      "full_address": "2399 Auto Mall Pkwy, Fairfield, CA 94533",
+      "name": "BMW of Napa Valley",
+      "phone": "(707) 402-1500",
+      "street": "2399 Auto Mall Pkwy",
+      "website": "https://bmwofnapavalley.com/"
+    },
+    "BMW of Roseville": {
+      "full_address": "500 Automall Dr, Roseville, CA 95661",
+      "name": "BMW of Roseville",
+      "phone": "(877) 235-8151",
+      "street": "500 Automall Dr",
+      "website": "https://bmwofroseville.com/"
+    },
+    "BMW of San Francisco": {
+      "full_address": "1675 Howard St, San Francisco, CA 94103",
+      "name": "BMW of San Francisco",
+      "phone": "(628) 235-1200",
+      "street": "1675 Howard St",
+      "website": "https://bmwsf.com/"
+    },
+    "BMW of San Rafael": {
+      "full_address": "1599 Francisco Blvd E, San Rafael, CA 94901",
+      "name": "BMW of San Rafael",
+      "phone": "(415) 482-2000",
+      "street": "1599 Francisco Blvd E",
+      "website": "https://bmwofsanrafael.com/"
+    },
+    "Berkeley Honda Autocenter": {
+      "full_address": "2777 Shattuck Ave., Berkeley, CA 94705",
+      "name": "Berkeley Honda Autocenter",
+      "phone": "(925) 890-1992",
+      "street": "2777 Shattuck Ave.",
+      "website": "https://www.berkeleyhonda.com/"
+    },
+    "Big Valley Ford": {
+      "full_address": "3282 Auto Center Cir, Stockton, CA 95212",
+      "name": "Big Valley Ford",
+      "phone": "209-870-4400",
+      "street": "3282 Auto Center Cir",
+      "website": "https://bigvalleyford.biz/"
+    },
+    "Bill Brandt Ford, Inc.": {
+      "full_address": "8100 Brentwood Blvd, Brentwood, CA 94513",
+      "name": "Bill Brandt Ford, Inc.",
+      "phone": "925-578-1003",
+      "street": "8100 Brentwood Blvd",
+      "website": "https://billbrandtford.com/"
+    },
+    "Boardwalk Chrysler Dodge Jeep Ram": {
+      "full_address": "1b Bair Island Road, Redwood City, CA 94063",
+      "name": "Boardwalk Chrysler Dodge Jeep Ram",
+      "phone": "650-249-9833",
+      "street": "1b Bair Island Road",
+      "website": "https://boardwalkchryslerdodgejeepram.com/"
+    },
+    "Cabral Chrysler Jeep Dodge Ram FIAT": {
+      "full_address": "1145 W Yosemite Ave, Manteca, CA 95337",
+      "name": "Cabral Chrysler Jeep Dodge Ram FIAT",
+      "phone": "209-399-3223",
+      "street": "1145 W Yosemite Ave",
+      "website": "https://www.cabralchryslerjeepdodge.com/"
+    },
+    "Capital City Honda": {
+      "full_address": "3630 Fulton Avenue, Sacramento, CA 95821",
+      "name": "Capital City Honda",
+      "phone": "(916) 482-5400",
+      "street": "3630 Fulton Avenue",
+      "website": "https://www.capcityhonda.com/"
+    },
+    "Capitol Ford": {
+      "full_address": "919 Capitol Expressway Auto Mall, San Jose, CA 95136",
+      "name": "Capitol Ford",
+      "phone": "408-265-6000",
+      "street": "919 Capitol Expressway Auto Mall",
+      "website": "https://capitolford.com/"
+    },
+    "Capitol Honda": {
+      "full_address": "745 Capitol Expressway Auto Mall, San Jose, CA 95136",
+      "name": "Capitol Honda",
+      "phone": "(408) 445-4400",
+      "street": "745 Capitol Expressway Auto Mall",
+      "website": "https://www.capitolhonda.com/"
+    },
+    "Capitol Subaru": {
+      "full_address": "920 Capitol Expressway Auto Mall, San Jose, CA 95136",
+      "name": "Capitol Subaru",
+      "phone": "(408) 723-9500",
+      "street": "920 Capitol Expressway Auto Mall",
+      "website": "https://www.capitolsubarusj.com/"
+    },
+    "Capitol Toyota": {
+      "full_address": "775 Capitol Expressway Auto Mall, San Jose, CA 95136",
+      "name": "Capitol Toyota",
+      "phone": "(408) 267-0500",
+      "street": "775 Capitol Expressway Auto Mall",
+      "website": "https://capitoltoyota.com/"
+    },
+    "Cardinaleway Chrysler Dodge Jeep Ram Santa Rosa": {
+      "full_address": "2727 Dowd Dr, Santa Rosa, CA 95407",
+      "name": "Cardinaleway Chrysler Dodge Jeep Ram Santa Rosa",
+      "phone": "707-414-8430",
+      "street": "2727 Dowd Dr",
+      "website": "https://cardinalewaycdjr.com/"
+    },
+    "Carvana Chrysler Dodge Jeep Ram": {
+      "full_address": "3610 Fulton Ave, Sacramento, CA 95821",
+      "name": "Carvana Chrysler Dodge Jeep Ram",
+      "phone": "916-848-7425",
+      "street": "3610 Fulton Ave",
+      "website": "https://carvanacdjrsacramento.com/"
+    },
+    "Central Valley Chrysler Jeep Dodge": {
+      "full_address": "4460 McHenry Ave, Modesto, CA 95356",
+      "name": "Central Valley Chrysler Jeep Dodge",
+      "phone": "209-593-6446",
+      "street": "4460 McHenry Ave",
+      "website": "https://www.centralvalleychryslerjeepdodge.com/"
+    },
+    "Chrysler Dodge Jeep Ram Morgan Hill": {
+      "full_address": "17085 Condit Rd, Morgan Hill, CA 95037",
+      "name": "Chrysler Dodge Jeep Ram Morgan Hill",
+      "phone": "408-987-8858",
+      "street": "17085 Condit Rd",
+      "website": "https://www.morganhill-cdjr.com/"
+    },
+    "City Toyota": {
+      "full_address": "255 San Pedro Rd, Daly City, CA 94014",
+      "name": "City Toyota",
+      "phone": "(650) 755-5500",
+      "street": "255 San Pedro Rd",
+      "website": "https://citytoyota.com/"
+    },
+    "Coliseum Lexus of Oakland": {
+      "full_address": "7273 Oakport St, Oakland, CA 94621",
+      "name": "Coliseum Lexus of Oakland",
+      "phone": "(510) 671-8038",
+      "street": "7273 Oakport St",
+      "website": "https://www.coliseumlexusofoakland.com/"
+    },
+    "Concord Honda": {
+      "full_address": "1461 Concord Ave, Concord, CA 94520",
+      "name": "Concord Honda",
+      "phone": "(925) 825-8000",
+      "street": "1461 Concord Ave",
+      "website": "https://www.concordhonda.com/"
+    },
+    "Concord Toyota": {
+      "full_address": "1090 Concord Ave, Concord, CA 94520",
+      "name": "Concord Toyota",
+      "phone": "(925) 682-7131",
+      "street": "1090 Concord Ave",
+      "website": "https://concordtoyota.com/"
+    },
+    "Cypress Coast Subaru": {
+      "name": "Cypress Coast Subaru",
+      "phone": "(831) 394-8500",
+      "street": "2 Geary Plz",
+      "website": "https://www.cypresscoastsubaru.com/",
+      "full_address": "2 Geary Plz, Seaside, CA 93955",
+      "city": "Seaside",
+      "state": "CA",
+      "zip": "93955"
+    },
+    "Delta Honda": {
+      "full_address": "3850 Century Ct, Pittsburg, CA 94565",
+      "name": "Delta Honda",
+      "phone": "(925) 439-8222",
+      "street": "3850 Century Ct",
+      "website": "https://www.deltahonda.com/"
+    },
+    "Diablo Subaru of Walnut Creek": {
+      "full_address": "2646 North Main Street, Walnut Creek, CA 94597",
+      "name": "Diablo Subaru of Walnut Creek",
+      "phone": "(925) 937-6900",
+      "street": "2646 North Main Street",
+      "website": "https://www.diablosubaru.com/"
+    },
+    "Dirito Brothers Walnut Creek Volkswagen": {
+      "full_address": "2020 N Main St, Walnut Creek, CA 94596",
+      "name": "Dirito Brothers Walnut Creek Volkswagen",
+      "phone": "(925) 934-8224",
+      "street": "2020 N Main St",
+      "website": "https://www.diritovw.com/"
+    },
+    "Downtown Ford of Sacramento": {
+      "full_address": "1535 Howe Ave, Sacramento, CA 95825",
+      "name": "Downtown Ford of Sacramento",
+      "phone": "916-779-5000",
+      "street": "1535 Howe Ave",
+      "website": "https://downtownfordsacramento.com/"
+    },
+    "Downtown Subaru": {
+      "name": "Downtown Subaru",
+      "phone": "(510) 547-4424",
+      "street": "4133 Broadway",
+      "website": "https://www.subaruofoakland.com/",
+      "full_address": "4133 Broadway, Oakland, CA 94611",
+      "city": "Oakland",
+      "state": "CA",
+      "zip": "94611"
+    },
+    "Downtown Toyota of Oakland": {
+      "full_address": "4145 Broadway, Oakland, CA 94611",
+      "name": "Downtown Toyota of Oakland",
+      "phone": "(510) 547-4436",
+      "street": "4145 Broadway",
+      "website": "https://downtowntoyota.com/"
+    },
+    "DuPratt Ford Auburn": {
+      "full_address": "1650 Grass Valley Hwy, Auburn, CA 95603",
+      "name": "DuPratt Ford Auburn",
+      "phone": "530-429-8264",
+      "street": "1650 Grass Valley Hwy",
+      "website": "https://auburnford.net/"
+    },
+    "DuPratt Ford Dixon": {
+      "full_address": "1320 N First St, Dixon, CA 95620",
+      "name": "DuPratt Ford Dixon",
+      "phone": "707-760-7219",
+      "street": "1320 N First St",
+      "website": "https://duprattforddixon.com/"
+    },
+    "Dublin Buick GMC": {
+      "full_address": "4400 John Monego Ct, Dublin, CA 94568",
+      "name": "Dublin Buick GMC",
+      "phone": "925-452-4621",
+      "street": "4400 John Monego Ct",
+      "website": "https://dublinbuickgmc.com/"
+    },
+    "Dublin Cadillac": {
+      "full_address": "4200 John Monego Ct, Dublin, CA 94568",
+      "name": "Dublin Cadillac",
+      "phone": "866-620-6378",
+      "street": "4200 John Monego Ct",
+      "website": "https://www.dublincadillac.com/"
+    },
+    "Dublin Honda": {
+      "name": "Dublin Honda",
+      "phone": "(925) 828-8030",
+      "street": "6300 Dublin Blvd",
+      "website": "https://www.dublinhonda.com/",
+      "full_address": "6300 Dublin Blvd, Dublin, CA 94568",
+      "city": "Dublin",
+      "state": "CA",
+      "zip": "94568"
+    },
+    "Dublin INFINITI": {
+      "full_address": "3800B Kaiser Road, Dublin, CA 94568",
+      "name": "Dublin INFINITI",
+      "phone": "925-230-2289",
+      "street": "3800B Kaiser Road",
+      "website": "https://dublininfiniti.com/"
+    },
+    "Dublin Toyota": {
+      "full_address": "4321 Toyota Drive, Dublin, CA 94568",
+      "name": "Dublin Toyota",
+      "phone": "(925) 829-7700",
+      "street": "4321 Toyota Drive",
+      "website": "https://dublintoyota.com/"
+    },
+    "East Bay BMW": {
+      "full_address": "4350 Rosewood Dr, Pleasanton, CA 94588",
+      "name": "East Bay BMW",
+      "phone": "(844) 361-5467",
+      "street": "4350 Rosewood Dr",
+      "website": "https://eastbaybmw.com/"
+    },
+    "El Cerrito Honda": {
+      "name": "El Cerrito Honda",
+      "phone": "(510) 412-6100",
+      "street": "11755 San Pablo Ave.",
+      "website": "https://www.elcerritohonda.com/",
+      "full_address": "11755 San Pablo Ave., El Cerrito, CA 94530",
+      "city": "El Cerrito",
+      "state": "CA",
+      "zip": "94530"
+    },
+    "El Dorado Honda": {
+      "full_address": "4070 Mother Lode Dr, Shingle Springs, CA 95682",
+      "name": "El Dorado Honda",
+      "phone": "(530) 677-5700",
+      "street": "4070 Mother Lode Dr",
+      "website": "https://www.eldoradohonda.com/"
+    },
+    "Elk Grove Chrysler Dodge Jeep Ram": {
+      "full_address": "8575 Laguna Grove Dr, Elk Grove, CA 95757",
+      "name": "Elk Grove Chrysler Dodge Jeep Ram",
+      "phone": "916-892-0515",
+      "street": "8575 Laguna Grove Dr",
+      "website": "https://www.elkgrovecdjr.com/"
+    },
+    "Elk Grove Ford": {
+      "full_address": "9645 Auto Center Dr, Elk Grove, CA 95757",
+      "name": "Elk Grove Ford",
+      "phone": "279-667-3847",
+      "street": "9645 Auto Center Dr",
+      "website": "https://elkgroveford.com/"
+    },
+    "Elk Grove Honda": {
+      "full_address": "8550 Laguna Grove Dr, Elk Grove, CA 95757",
+      "name": "Elk Grove Honda",
+      "phone": "(866) 982-2076",
+      "street": "8550 Laguna Grove Dr",
+      "website": "https://www.elkgrovehonda.com/"
+    },
+    "Elk Grove Subaru": {
+      "full_address": "8581 Laguna Grove Dr, Elk Grove, CA 95757",
+      "name": "Elk Grove Subaru",
+      "phone": "(916) 509-8500",
+      "street": "8581 Laguna Grove Dr",
+      "website": "https://www.elkgrovesubaru.com/"
+    },
+    "Elk Grove Toyota": {
+      "full_address": "9640 West Stockton Boulevard, Elk Grove, CA 95757",
+      "name": "Elk Grove Toyota",
+      "phone": "(916) 405-8000",
+      "street": "9640 West Stockton Boulevard",
+      "website": "https://elkgrovetoyota.com/"
+    },
+    "Envision Honda of Milpitas": {
+      "full_address": "920 Thompson St, Milpitas, CA 95035",
+      "name": "Envision Honda of Milpitas",
+      "phone": "(408) 324-7400",
+      "street": "920 Thompson St",
+      "website": "https://www.envisionhondaofmilpitas.com/"
+    },
+    "Envision Toyota of Milpitas": {
+      "full_address": "950 Thompson St, Milpitas, CA 95035",
+      "name": "Envision Toyota of Milpitas",
+      "phone": "(408) 479-9610",
+      "street": "950 Thompson St",
+      "website": "https://toyotamilpitas.com/"
+    },
+    "Fairfield Chevrolet": {
+      "name": "Fairfield Chevrolet",
+      "phone": "(707) 416-2265",
+      "street": "2501 Martin Rd",
+      "website": "https://www.fairfieldchevrolet.net/",
+      "full_address": "2501 Martin Rd, Fairfield, CA 94534",
+      "city": "Fairfield",
+      "state": "CA",
+      "zip": "94534"
+    },
+    "Fairfield Subaru": {
+      "name": "Fairfield Subaru",
+      "phone": "(707) 639-9073",
+      "street": "2525 Martin Rd",
+      "website": "https://www.fairfieldsubaru.com/",
+      "full_address": "2525 Martin Rd, Fairfield, CA 94534",
+      "city": "Fairfield",
+      "state": "CA",
+      "zip": "94534"
+    },
+    "Folsom Lake Chrysler Dodge Jeep Ram": {
+      "full_address": "12545 Folsom Blvd, Folsom, CA 95630",
+      "name": "Folsom Lake Chrysler Dodge Jeep Ram",
+      "phone": "916-355-9999",
+      "street": "12545 Folsom Blvd",
+      "website": "https://www.folsomcdjr.com/"
+    },
+    "Folsom Lake Ford, Inc.": {
+      "full_address": "12755 Folsom Blvd, Folsom, CA 95630",
+      "name": "Folsom Lake Ford, Inc.",
+      "phone": "916-353-2010",
+      "street": "12755 Folsom Blvd",
+      "website": "https://folsomlakeford.com/"
+    },
+    "Folsom Lake Honda": {
+      "full_address": "12505 Automall Pkwy, Rancho Cordova, CA 95742",
+      "name": "Folsom Lake Honda",
+      "phone": "(916) 458-0100",
+      "street": "12505 Automall Pkwy",
+      "website": "http://www.folsomlakehonda.com/"
+    },
+    "Folsom Lake Toyota": {
+      "full_address": "12747 Folsom Blvd, Folsom, CA 95630",
+      "name": "Folsom Lake Toyota",
+      "phone": "(916) 355-1500",
+      "street": "12747 Folsom Blvd",
+      "website": "https://folsomlaketoyota.com/"
+    },
+    "Ford Fairfield": {
+      "full_address": "3050 Auto Mall Court, Fairfield, CA 94534",
+      "name": "Ford Fairfield",
+      "phone": "707-421-3300",
+      "street": "3050 Auto Mall Court",
+      "website": "https://fordfairfield.com/"
+    },
+    "Ford of Oakland": {
+      "full_address": "2560 Webster St, Oakland, CA 94612",
+      "name": "Ford of Oakland",
+      "phone": "510-588-1088",
+      "street": "2560 Webster St",
+      "website": "https://fordofoakland.com/"
+    },
+    "Freeman Lexus": {
+      "full_address": "2845 Corby Ave, Santa Rosa, CA 95407",
+      "name": "Freeman Lexus",
+      "phone": "(707) 522-7214",
+      "street": "2845 Corby Ave",
+      "website": "https://freemanlexus.com/"
+    },
+    "Freeman Toyota": {
+      "full_address": "2875 Corby Ave, Santa Rosa, CA 95407",
+      "name": "Freeman Toyota",
+      "phone": "(707) 542-1791",
+      "street": "2875 Corby Ave",
+      "website": "https://freeman-toyota.com/"
+    },
+    "Fremont Buick GMC": {
+      "full_address": "5939 Auto Mall Parkway, Fremont, CA 94538",
+      "name": "Fremont Buick GMC",
+      "phone": "510-270-2972",
+      "street": "5939 Auto Mall Parkway",
+      "website": "https://www.fremontbuickgmc.com/"
+    },
+    "Fremont Chrysler Dodge Jeep Ram": {
+      "full_address": "39639 Balentine Dr, Newark, CA 94560",
+      "name": "Fremont Chrysler Dodge Jeep Ram",
+      "phone": "510-257-9176",
+      "street": "39639 Balentine Dr",
+      "website": "https://fremontcdjr.com/"
+    },
+    "Fremont Ford": {
+      "full_address": "39700 Balentine Dr, Newark, CA 94560",
+      "name": "Fremont Ford",
+      "phone": "341-227-0098",
+      "street": "39700 Balentine Dr",
+      "website": "https://fremontford.com/"
+    },
+    "Fremont Toyota": {
+      "full_address": "5851 Cushing Parkway, Fremont, CA 94538",
+      "name": "Fremont Toyota",
+      "phone": "(510) 252-5100",
+      "street": "5851 Cushing Parkway",
+      "website": "https://fremonttoyota.com/"
+    },
+    "Frontier Ford": {
+      "full_address": "3701 Stevens Creek Blvd, Santa Clara, CA 95051",
+      "name": "Frontier Ford",
+      "phone": "844-877-9039",
+      "street": "3701 Stevens Creek Blvd",
+      "website": "https://frontierford.com/"
+    },
+    "Future Chrysler Dodge Jeep Ram of Concord": {
+      "full_address": "2121 Diamond Blvd, Concord, CA 94520",
+      "name": "Future Chrysler Dodge Jeep Ram of Concord",
+      "phone": "925-430-7418",
+      "street": "2121 Diamond Blvd",
+      "website": "https://futurecdjr.com/"
+    },
+    "Future Chrysler Dodge Jeep Ram of Fairfield": {
+      "full_address": "2595 Auto Mall Pkwy, Fairfield, CA 94533",
+      "name": "Future Chrysler Dodge Jeep Ram of Fairfield",
+      "phone": "707-377-3870",
+      "street": "2595 Auto Mall Pkwy",
+      "website": "https://futurecdjroffairfield.com/"
+    },
+    "Future Ford": {
+      "full_address": "4625 Madison Ave, Sacramento, CA 95841",
+      "name": "Future Ford",
+      "phone": "916-265-0831",
+      "street": "4625 Madison Ave",
+      "website": "https://futurefordofsacramento.com/"
+    },
+    "Future Ford of Concord": {
+      "full_address": "2285 Diamond Blvd, Concord, CA 94520",
+      "name": "Future Ford of Concord",
+      "phone": "925-420-9021",
+      "street": "2285 Diamond Blvd",
+      "website": "https://futurefordofconcord.com/"
+    },
+    "Future Ford of Roseville": {
+      "full_address": "650 Automall Dr, Roseville, CA 95661",
+      "name": "Future Ford of Roseville",
+      "phone": "916-978-1559",
+      "street": "650 Automall Dr",
+      "website": "https://future-ford.com/"
+    },
+    "Future Honda": {
+      "full_address": "6151 Auburn Blvd, Citrus Heights, CA 95621",
+      "name": "Future Honda",
+      "phone": "(916) 546-1842",
+      "street": "6151 Auburn Blvd",
+      "website": "https://www.thefuturehonda.com/"
+    },
+    "Future Lincoln of Concord": {
+      "full_address": "1051 Burnett Ave, Concord, CA 94520",
+      "name": "Future Lincoln of Concord",
+      "phone": "925-420-9327",
+      "street": "1051 Burnett Ave",
+      "website": "https://futurelincolnofconcord.com/"
+    },
+    "Future Lincoln of Roseville": {
+      "full_address": "650 Automall Drive, Roseville, CA 95661",
+      "name": "Future Lincoln of Roseville",
+      "phone": "(888) 475-0026",
+      "street": "650 Automall Drive",
+      "website": "https://futurelincolnofroseville.com/"
+    },
+    "GMC of Vacaville": {
+      "full_address": "350 Orange Dr., Vacaville, CA 95687",
+      "name": "GMC of Vacaville",
+      "phone": "707-471-5474",
+      "street": "350 Orange Dr.",
+      "website": "https://vacavillegmc.com/"
+    },
+    "Genesis of Dublin": {
+      "full_address": "6015 Scarlett Court, Dublin, CA 94568",
+      "name": "Genesis of Dublin",
+      "phone": "925-557-7875",
+      "street": "6015 Scarlett Court",
+      "website": "https://www.dublingenesis.com/"
+    },
+    "Geweke Kia": {
+      "name": "Geweke Kia",
+      "phone": "(530) 634-6161",
+      "street": "1234 Sunsweet Blvd",
+      "website": "https://www.gewekekia.com/",
+      "full_address": "1234 Sunsweet Blvd, Yuba City, CA 95991",
+      "city": "Yuba City",
+      "state": "CA",
+      "zip": "95991"
+    },
+    "Gilroy Chrysler Dodge Jeep Ram": {
+      "full_address": "455 Automall Drive, Gilroy, CA 95020",
+      "name": "Gilroy Chrysler Dodge Jeep Ram",
+      "phone": "408-430-5270",
+      "street": "455 Automall Drive",
+      "website": "https://gilroycdjr.com/"
+    },
+    "Gold Rush Subaru": {
+      "full_address": "670 Grass Valley Hwy, Auburn, CA 95603",
+      "name": "Gold Rush Subaru",
+      "phone": "(530) 885-4019",
+      "street": "670 Grass Valley Hwy",
+      "website": "https://www.goldrushsubaru.com/"
+    },
+    "Greenwood Ford": {
+      "full_address": "300 Gateway Dr, Hollister, CA 95023",
+      "name": "Greenwood Ford",
+      "phone": "831-271-1016",
+      "street": "300 Gateway Dr",
+      "website": "https://teamgreenwoodford.com/"
+    },
+    "Haidlen Ford, Inc.": {
+      "full_address": "1355 East F Street, Oakdale, CA 95361",
+      "name": "Haidlen Ford, Inc.",
+      "phone": "209-322-2741",
+      "street": "1355 East F Street",
+      "website": "https://haidlenford.com/"
+    },
+    "Hanlee's Chrysler Dodge Jeep Ram": {
+      "full_address": "4318 Chiles Rd, Davis, CA 95618",
+      "name": "Hanlee's Chrysler Dodge Jeep Ram",
+      "phone": "530-771-6332",
+      "street": "4318 Chiles Rd",
+      "website": "https://hanleesdavischryslerdodgejeepram.com/"
+    },
+    "Hanlees Chrysler Dodge Jeep Ram of Napa": {
+      "full_address": "473 Soscol Ave, Napa, CA 94559",
+      "name": "Hanlees Chrysler Dodge Jeep Ram of Napa",
+      "phone": "707-346-5546",
+      "street": "473 Soscol Ave",
+      "website": "https://hanleesnapachryslerdodgejeepram.com/"
+    },
+    "Hanlees Fairfield Toyota": {
+      "full_address": "2575 Auto Mall Pkwy, Fairfield, CA 94533",
+      "name": "Hanlees Fairfield Toyota",
+      "phone": "(707) 920-2700",
+      "street": "2575 Auto Mall Pkwy",
+      "website": "https://hanleesfairfieldtoyota.com/"
+    },
+    "Hanlees Hilltop Toyota": {
+      "full_address": "3233 Auto Plaza, Richmond, CA 94806",
+      "name": "Hanlees Hilltop Toyota",
+      "phone": "(510) 243-2020",
+      "street": "3233 Auto Plaza",
+      "website": "https://hanleesrichmondtoyota.com/"
+    },
+    "Hanlees Subaru": {
+      "full_address": "495 Soscol Ave, Napa, CA 94559",
+      "name": "Hanlees Subaru",
+      "phone": "(707) 253-9100",
+      "street": "495 Soscol Ave",
+      "website": "https://www.hanleesnapasubaru.com/"
+    },
+    "Hanlees Toyota": {
+      "full_address": "4202 Chiles Rd, Davis, CA 95616",
+      "name": "Hanlees Toyota",
+      "phone": "(530) 753-3352",
+      "street": "4202 Chiles Rd",
+      "website": "https://hanleesdavistoyota.com/"
+    },
+    "Hansel BMW of Santa Rosa": {
+      "full_address": "2925 Corby Ave, Santa Rosa, CA 95407",
+      "name": "Hansel BMW of Santa Rosa",
+      "phone": "(707) 868-8730",
+      "street": "2925 Corby Ave",
+      "website": "https://hanselbmwofsantarosa.com/"
+    },
+    "Hansel Ford": {
+      "full_address": "3075 Corby Ave, Santa Rosa, CA 95407",
+      "name": "Hansel Ford",
+      "phone": "707-232-0242",
+      "street": "3075 Corby Ave",
+      "website": "https://hanselford.com/"
+    },
+    "Hansel Ford of Napa": {
+      "full_address": "570 Soscol Ave, Napa, CA 94559",
+      "name": "Hansel Ford of Napa",
+      "phone": "707-543-7486",
+      "street": "570 Soscol Ave",
+      "website": "https://hanselfordofnapa.com/"
+    },
+    "Hansel Ford of Petaluma": {
+      "full_address": "1120 Auto Center Dr, Petaluma, CA 94952",
+      "name": "Hansel Ford of Petaluma",
+      "phone": "707-475-3827",
+      "street": "1120 Auto Center Dr",
+      "website": "https://hanselfordofpetaluma.com/"
+    },
+    "Hansel Honda": {
+      "full_address": "1310 Auto Center Dr, Petaluma, CA 94952",
+      "name": "Hansel Honda",
+      "phone": "(707) 769-4000",
+      "street": "1310 Auto Center Dr",
+      "website": "https://www.hanselhonda.com/"
+    },
+    "Hansel Lincoln": {
+      "full_address": "3075 Corby Ave, Santa Rosa, CA 95407",
+      "name": "Hansel Lincoln",
+      "phone": "707-306-6772",
+      "street": "3075 Corby Ave",
+      "website": "https://hansellincoln.com/"
+    },
+    "Hansel Subaru": {
+      "full_address": "2987 Corby Ave, Santa Rosa, CA 95407",
+      "name": "Hansel Subaru",
+      "phone": "(707) 578-4530",
+      "street": "2987 Corby Ave",
+      "website": "https://www.hanselsubaru.com/"
+    },
+    "Hansel Toyota": {
+      "full_address": "1125 Auto Center Dr, Petaluma, CA 94952",
+      "name": "Hansel Toyota",
+      "phone": "(707) 769-2333",
+      "street": "1125 Auto Center Dr",
+      "website": "https://hanseltoyota.com/"
+    },
+    "Hayward Honda": {
+      "name": "Hayward Honda",
+      "phone": "(510) 582-1300",
+      "street": "25715 Mission Blvd",
+      "website": "https://www.haywardhonda.com/",
+      "full_address": "25715 Mission Blvd, Hayward, CA 94544",
+      "city": "Hayward",
+      "state": "CA",
+      "zip": "94544"
+    },
+    "Hayward Nissan": {
+      "full_address": "24644 Mission Blvd, Hayward, CA 94544",
+      "name": "Hayward Nissan",
+      "phone": "(510) 300-8280",
+      "street": "24644 Mission Blvd",
+      "website": "https://www.haywardnissan.com/"
+    },
+    "Healdsburg Chrysler Dodge Jeep Ram": {
+      "full_address": "1405 Healdsburg Ave, Healdsburg, CA 95448",
+      "name": "Healdsburg Chrysler Dodge Jeep Ram",
+      "phone": "707-385-5440",
+      "street": "1405 Healdsburg Ave",
+      "website": "https://www.healdsburgcdjr.com/"
+    },
+    "Heritage Ford": {
+      "full_address": "2100 Sisk Rd, Modesto, CA 95350",
+      "name": "Heritage Ford",
+      "phone": "844-362-1446",
+      "street": "2100 Sisk Rd",
+      "website": "https://heritagefordmodesto.com/"
+    },
+    "Hilltop Chrysler Dodge Jeep Ram": {
+      "full_address": "3291 Auto Plaza Dr, Richmond, CA 94806",
+      "name": "Hilltop Chrysler Dodge Jeep Ram",
+      "phone": "510-243-6100",
+      "street": "3291 Auto Plaza Dr",
+      "website": "https://www.hilltopchryslerjeepdodge.com/"
+    },
+    "Hilltop Ford": {
+      "full_address": "3280 Auto Plaza, Richmond, CA 94806",
+      "name": "Hilltop Ford",
+      "phone": "510-222-4444",
+      "street": "3280 Auto Plaza",
+      "website": "https://hilltopford.com/"
+    },
+    "Hoblit Chrysler Jeep Dodge, Inc.": {
+      "full_address": "333 Main St, Woodland, CA 95695",
+      "name": "Hoblit Chrysler Jeep Dodge, Inc.",
+      "phone": "530-662-4667",
+      "street": "333 Main St",
+      "website": "https://www.hoblitdodge.com/"
+    },
+    "Honda San Carlos": {
+      "full_address": "268 Industrial Road, San Carlos, CA 94070",
+      "name": "Honda San Carlos",
+      "phone": "(650) 226-8449",
+      "street": "268 Industrial Road",
+      "website": "https://www.hondasancarlos.com/"
+    },
+    "Honda of Oakland": {
+      "full_address": "3330 Broadway, Oakland, CA 94611",
+      "name": "Honda of Oakland",
+      "phone": "(510) 761-7680",
+      "street": "3330 Broadway",
+      "website": "https://www.hondaoakland.com/"
+    },
+    "Honda of Serramonte": {
+      "full_address": "485 Serramonte Blvd, Colma, CA 94014",
+      "name": "Honda of Serramonte",
+      "phone": "(650) 758-4800",
+      "street": "485 Serramonte Blvd",
+      "website": "https://www.hondaofserramonte.com/"
+    },
+    "Honda of Stevens Creek": {
+      "full_address": "4590 Stevens Creek Blvd, San Jose, CA 95129",
+      "name": "Honda of Stevens Creek",
+      "phone": "(408) 961-8512",
+      "street": "4590 Stevens Creek Blvd",
+      "website": "https://www.hondaofstevenscreek.com/"
+    },
+    "Honda of Vallejo": {
+      "full_address": "800 Admiral Callaghan Ln., Vallejo, CA 94591",
+      "name": "Honda of Vallejo",
+      "phone": "(707) 551-3200",
+      "street": "800 Admiral Callaghan Ln.",
+      "website": "https://www.hondaofvallejo.com/"
+    },
+    "Hyundai of Gilroy": {
+      "name": "Hyundai of Gilroy",
+      "phone": "(408) 842-0400",
+      "street": "6700 Automall Pkwy",
+      "website": "https://www.hyundaiofgilroy.com/",
+      "full_address": "6700 Automall Pkwy, Gilroy, CA 95020",
+      "city": "Gilroy",
+      "state": "CA",
+      "zip": "95020"
+    },
+    "James Ford Inc": {
+      "full_address": "100 Seymour St, Half Moon Bay, CA 94019",
+      "name": "James Ford Inc",
+      "phone": "888-308-3313",
+      "street": "100 Seymour St",
+      "website": "https://jamesford.com/"
+    },
+    "Jimmy Vasser Toyota": {
+      "full_address": "466 Soscol Avenue, Napa, CA 94559",
+      "name": "Jimmy Vasser Toyota",
+      "phone": "(707) 927-4466",
+      "street": "466 Soscol Avenue",
+      "website": "https://jimmyvassertoyota.com/"
+    },
+    "Kastner Honda": {
+      "full_address": "480 Soscol Avenue, Napa, CA 94559",
+      "name": "Kastner Honda",
+      "phone": "(707) 252-4011",
+      "street": "480 Soscol Avenue",
+      "website": "https://www.kastnerhonda.com/"
+    },
+    "Land Rover San Francisco": {
+      "full_address": "901 Van Ness Ave, San Francisco, CA 94109-6911",
+      "name": "Land Rover San Francisco",
+      "phone": "415-776-7700",
+      "street": "901 Van Ness Ave",
+      "website": "https://www.landroversanfrancisco.com/"
+    },
+    "Lexus Stevens Creek": {
+      "full_address": "3333 Stevens Creek Blvd, San Jose, CA 95117",
+      "name": "Lexus Stevens Creek",
+      "phone": "(408) 878-4112",
+      "street": "3333 Stevens Creek Blvd",
+      "website": "https://lexusstevenscreek.com/"
+    },
+    "Lexus of Concord, LLC": {
+      "full_address": "2001 Market St, Concord, CA 94520",
+      "name": "Lexus of Concord, LLC",
+      "phone": "(925) 520-3134",
+      "street": "2001 Market St",
+      "website": "https://lexusofconcord.com/"
+    },
+    "Lexus of Marin": {
+      "full_address": "513 Francisco Blvd E, San Rafael, CA 94901",
+      "name": "Lexus of Marin",
+      "phone": "(800) 574-7643",
+      "street": "513 Francisco Blvd E",
+      "website": "https://lexusmarin.com/"
+    },
+    "Lexus of Pleasanton": {
+      "full_address": "4345 Rosewood Dr, Pleasanton, CA 94588",
+      "name": "Lexus of Pleasanton",
+      "phone": "(925) 401-3565",
+      "street": "4345 Rosewood Dr",
+      "website": "https://lexusofpleasanton.com/"
+    },
+    "Lexus of Roseville": {
+      "full_address": "300 Automall Dr, Roseville, CA 95661",
+      "name": "Lexus of Roseville",
+      "phone": "(888) 526-7656",
+      "street": "300 Automall Dr",
+      "website": "https://lexusofroseville.com/"
+    },
+    "Lexus of Sacramento": {
+      "full_address": "2600 Fulton Ave, Sacramento, CA 95821",
+      "name": "Lexus of Sacramento",
+      "phone": "(916) 465-6330",
+      "street": "2600 Fulton Ave",
+      "website": "https://lexusofsacramento.com/"
+    },
+    "Lexus of Serramonte": {
+      "full_address": "700 Serramonte Blvd, Colma, CA 94014",
+      "name": "Lexus of Serramonte",
+      "phone": "(877) 200-4494",
+      "street": "700 Serramonte Blvd",
+      "website": "https://lexusserramonte.com/"
+    },
+    "Livermore Ford": {
+      "full_address": "2266 Kitty Hawk Rd, Livermore, CA 94551",
+      "name": "Livermore Ford",
+      "phone": "(925) 533-0105",
+      "street": "2266 Kitty Hawk Rd",
+      "website": "https://www.livermoreford.net/"
+    },
+    "Livermore Honda": {
+      "name": "Livermore Honda",
+      "phone": "(925) 447-1100",
+      "street": "3200 Las Positas Rd",
+      "website": "https://www.livermorehonda.com/",
+      "full_address": "3200 Las Positas Rd, Livermore, CA 94551",
+      "city": "Livermore",
+      "state": "CA",
+      "zip": "94551"
+    },
+    "Livermore Lincoln": {
+      "full_address": "2266 Kitty Hawk Rd, Livermore, CA 94551",
+      "name": "Livermore Lincoln",
+      "phone": "925-315-4844",
+      "street": "2266 Kitty Hawk Rd",
+      "website": "https://livermorelincoln.net/"
+    },
+    "Livermore Subaru": {
+      "full_address": "4236 Las Positas Rd, Livermore, CA 94551",
+      "name": "Livermore Subaru",
+      "phone": "(925) 447-1102",
+      "street": "4236 Las Positas Rd",
+      "website": "https://www.livermoresubaru.com/"
+    },
+    "Livermore Toyota": {
+      "full_address": "6200 Northfront Rd, Livermore, CA 94551",
+      "name": "Livermore Toyota",
+      "phone": "(925) 724-2800",
+      "street": "6200 Northfront Rd",
+      "website": "https://livermoretoyota.com/"
+    },
+    "Lodi Chrysler Dodge Jeep Ram": {
+      "full_address": "1255 S Beckman Rd, Lodi, CA 95240",
+      "name": "Lodi Chrysler Dodge Jeep Ram",
+      "phone": "209-340-6569",
+      "street": "1255 S Beckman Rd",
+      "website": "https://www.lodicdjr.com/"
+    },
+    "Lodi Honda": {
+      "full_address": "1700 S Cherokee Ln, Lodi, CA 95240",
+      "name": "Lodi Honda",
+      "phone": "(209) 340-8635",
+      "street": "1700 S Cherokee Ln",
+      "website": "http://www.lodihonda.com/"
+    },
+    "Lodi Toyota": {
+      "full_address": "1020 S. Beckman Rd, Lodi, CA 95240",
+      "name": "Lodi Toyota",
+      "phone": "(209) 642-4022",
+      "street": "1020 S. Beckman Rd",
+      "website": "https://loditoyota.com/"
+    },
+    "MINI of Berkeley": {
+      "full_address": "735 Ashby Avenue, Berkeley, CA 94710",
+      "name": "MINI of Berkeley",
+      "phone": "833-617-7482",
+      "street": "735 Ashby Avenue",
+      "website": "https://www.miniofberkeley.com/"
+    },
+    "Magnussen's Toyota of Palo Alto": {
+      "full_address": "690 San Antonio Rd, Palo Alto, CA 94306",
+      "name": "Magnussen's Toyota of Palo Alto",
+      "phone": "(650) 494-2100",
+      "street": "690 San Antonio Rd",
+      "website": "https://toyotapaloalto.com/"
+    },
+    "Maita Subaru": {
+      "full_address": "2912 Auburn Blvd, Sacramento, CA 95821",
+      "name": "Maita Subaru",
+      "phone": "(916) 486-8500",
+      "street": "2912 Auburn Blvd",
+      "website": "https://www.maitasubaru.com/"
+    },
+    "Maita's Toyota of Sacramento": {
+      "full_address": "2500 Auburn Blvd, Sacramento, CA 95821",
+      "name": "Maita's Toyota of Sacramento",
+      "phone": "(916) 481-0855",
+      "street": "2500 Auburn Blvd",
+      "website": "https://maitatoyota.com/"
+    },
+    "Manly Honda": {
+      "name": "Manly Honda",
+      "phone": "(707) 535-1184",
+      "street": "2777 Corby Ave",
+      "website": "https://www.manlyhonda.com/",
+      "full_address": "2777 Corby Ave, Santa Rosa, CA 95407",
+      "city": "Santa Rosa",
+      "state": "CA",
+      "zip": "95407"
+    },
+    "Marin County Ford": {
+      "full_address": "6995 Redwood Blvd, Novato, CA 94945",
+      "name": "Marin County Ford",
+      "phone": "415-408-6250",
+      "street": "6995 Redwood Blvd",
+      "website": "https://marincountyford.com/"
+    },
+    "Marin Honda": {
+      "name": "Marin Honda",
+      "phone": "(415) 306-0235",
+      "street": "2 Shoreline Parkway",
+      "website": "https://www.marinhonda.com/",
+      "full_address": "2 Shoreline Parkway, San Rafael, CA 94901",
+      "city": "San Rafael",
+      "state": "CA",
+      "zip": "94901"
+    },
+    "Marin Subaru": {
+      "name": "Marin Subaru",
+      "phone": "(415) 450-6672",
+      "street": "595 Francisco Blvd E",
+      "website": "https://www.marinsubaru.com/",
+      "full_address": "595 Francisco Blvd E, San Rafael, CA 94901",
+      "city": "San Rafael",
+      "state": "CA",
+      "zip": "94901"
+    },
+    "Mazda San Francisco": {
+      "full_address": "280 South Van Ness Ave, San Francisco, CA 94103",
+      "name": "Mazda San Francisco",
+      "phone": "(415) 805-7689",
+      "street": "280 South Van Ness Ave",
+      "website": "https://www.mazdasanfrancisco.com/"
+    },
+    "McAuley Lincoln": {
+      "full_address": "744 W Main St, Merced, CA 95340",
+      "name": "McAuley Lincoln",
+      "phone": "(209) 722-2777",
+      "street": "744 W Main St",
+      "website": "https://mcauleylincoln.com/"
+    },
+    "Merced Toyota": {
+      "full_address": "1400 Auto Center Dr, Merced, CA 95340",
+      "name": "Merced Toyota",
+      "phone": "(209) 725-9000",
+      "street": "1400 Auto Center Dr",
+      "website": "https://mercedtoyota.com/"
+    },
+    "Mercedes-Benz of El Dorado Hills": {
+      "full_address": "1000 Mercedes Lane, El Dorado Hills, CA 95762",
+      "name": "Mercedes-Benz of El Dorado Hills",
+      "phone": "916-741-4258",
+      "street": "1000 Mercedes Lane",
+      "website": "https://mbofedh.com/"
+    },
+    "Mercedes-Benz of Fairfield": {
+      "full_address": "2950 Auto Mall Pkwy, Fairfield, CA 94533",
+      "name": "Mercedes-Benz of Fairfield",
+      "phone": "(707) 430-0101",
+      "street": "2950 Auto Mall Pkwy",
+      "website": "https://mercedesfairfield.com/"
+    },
+    "Mercedes-Benz of Fremont": {
+      "full_address": "5760 Cushing Pkwy, Fremont, CA 94538",
+      "name": "Mercedes-Benz of Fremont",
+      "phone": "510-270-2033",
+      "street": "5760 Cushing Pkwy",
+      "website": "https://mboffremont.com/"
+    },
+    "Mercedes-Benz of Marin": {
+      "full_address": "540 Francisco Blvd W, San Rafael, CA 94901",
+      "name": "Mercedes-Benz of Marin",
+      "phone": "415-454-0582",
+      "street": "540 Francisco Blvd W",
+      "website": "https://mbofmarin.com/"
+    },
+    "Mercedes-Benz of Modesto": {
+      "full_address": "3900 McHenry Ave, Modesto, CA 95356",
+      "name": "Mercedes-Benz of Modesto",
+      "phone": "209-899-1080",
+      "street": "3900 McHenry Ave",
+      "website": "https://mbofmodesto.com/"
+    },
+    "Mercedes-Benz of Oakland": {
+      "full_address": "3093-A Broadway, Oakland, CA 94611",
+      "name": "Mercedes-Benz of Oakland",
+      "phone": "510-832-6030",
+      "street": "3093-A Broadway",
+      "website": "https://oaklandbenz.com/"
+    },
+    "Mercedes-Benz of Palo Alto": {
+      "full_address": "1700 Embarcadero Road, Palo Alto, CA 94303",
+      "name": "Mercedes-Benz of Palo Alto",
+      "phone": "650-461-9595",
+      "street": "1700 Embarcadero Road",
+      "website": "https://mercedesbenzpaloalto.com/"
+    },
+    "Mercedes-Benz of Pleasanton": {
+      "full_address": "5885 Owens Dr, Pleasanton, CA 94588",
+      "name": "Mercedes-Benz of Pleasanton",
+      "phone": "925-463-2525",
+      "street": "5885 Owens Dr",
+      "website": "https://mbofpleasanton.com/"
+    },
+    "Mercedes-Benz of Rocklin": {
+      "full_address": "4747 Granite Dr, Rocklin, CA 95677",
+      "name": "Mercedes-Benz of Rocklin",
+      "phone": "916-741-4238",
+      "street": "4747 Granite Dr",
+      "website": "https://mbofrocklin.com/"
+    },
+    "Mercedes-Benz of Sacramento": {
+      "full_address": "1810 Howe Ave, Sacramento, CA 95825",
+      "name": "Mercedes-Benz of Sacramento",
+      "phone": "916-741-4219",
+      "street": "1810 Howe Ave",
+      "website": "https://mbsacramento.com/"
+    },
+    "Mercedes-Benz of San Francisco": {
+      "full_address": "2233 Gellert Blvd, South San Francisco, CA 94080",
+      "name": "Mercedes-Benz of San Francisco",
+      "phone": "415-673-2000",
+      "street": "2233 Gellert Blvd",
+      "website": "https://sfbenz.com/"
+    },
+    "Mercedes-Benz of San Jose": {
+      "full_address": "3000 East Capitol Expressway, San Jose, CA 95148",
+      "name": "Mercedes-Benz of San Jose",
+      "phone": "844-755-1707",
+      "street": "3000 East Capitol Expressway",
+      "website": "https://mbsanjose.com/"
+    },
+    "Mercedes-Benz of Santa Rosa": {
+      "full_address": "2885 Corby Ave, Santa Rosa, CA 95407",
+      "name": "Mercedes-Benz of Santa Rosa",
+      "phone": "707-542-4811",
+      "street": "2885 Corby Ave",
+      "website": "https://mbofsantarosa.com/"
+    },
+    "Mercedes-Benz of Stevens Creek": {
+      "full_address": "4500 Stevens Creek Blvd, San Jose, CA 95129",
+      "name": "Mercedes-Benz of Stevens Creek",
+      "phone": "866-840-5386",
+      "street": "4500 Stevens Creek Blvd",
+      "website": "https://www.mbofstevenscreek.com/"
+    },
+    "Mercedes-Benz of Stockton": {
+      "full_address": "10777 Trinity Pkwy, Stockton, CA 95219",
+      "name": "Mercedes-Benz of Stockton",
+      "phone": "209-554-5974",
+      "street": "10777 Trinity Pkwy",
+      "website": "https://mbofstockton.com/"
+    },
+    "Mercedes-Benz of Walnut Creek": {
+      "full_address": "1301 Parkside Dr, Walnut Creek, CA 94596",
+      "name": "Mercedes-Benz of Walnut Creek",
+      "phone": "(855) 290-3954",
+      "street": "1301 Parkside Dr",
+      "website": "https://www.mbofwalnutcreek.com/"
+    },
+    "Mission Valley Ford Truck Sls": {
+      "full_address": "780 East Brokaw Rd, San Jose, CA 95112",
+      "name": "Mission Valley Ford Truck Sls",
+      "phone": "669-280-7873",
+      "street": "780 East Brokaw Rd",
+      "website": "https://www.missionvalleyford.com/"
+    },
+    "Mistlin Honda": {
+      "name": "Mistlin Honda",
+      "phone": "(209) 549-5000",
+      "street": "4754 McHenry Ave",
+      "website": "https://www.mistlinhonda.com/",
+      "full_address": "4754 McHenry Ave, Modesto, CA 95356",
+      "city": "Modesto",
+      "state": "CA",
+      "zip": "95356"
+    },
+    "Modesto Subaru": {
+      "full_address": "4360 McHenry Ave, Modesto, CA 95356",
+      "name": "Modesto Subaru",
+      "phone": "(209) 846-8500",
+      "street": "4360 McHenry Ave",
+      "website": "https://www.modestosubaru.com/"
+    },
+    "Modesto Toyota": {
+      "full_address": "4513 McHenry Ave, Modesto, CA 95356",
+      "name": "Modesto Toyota",
+      "phone": "(209) 529-2933",
+      "street": "4513 McHenry Ave",
+      "website": "https://modestotoyota.com/"
+    },
+    "Niello Audi": {
+      "full_address": "2350 Auburn Blvd, Sacramento, CA 95821",
+      "name": "Niello Audi",
+      "phone": "279-895-6385",
+      "street": "2350 Auburn Blvd",
+      "website": "https://nielloaudi.com/"
+    },
+    "Niello BMW Sacramento": {
+      "full_address": "2020 Fulton Ave, Sacramento, CA 95825",
+      "name": "Niello BMW Sacramento",
+      "phone": "(916) 486-1011",
+      "street": "2020 Fulton Ave",
+      "website": "https://bmw.niello.com/"
+    },
+    "Niello BMW of Elk Grove": {
+      "full_address": "8580 Laguna Grove Dr, Elk Grove, CA 95757",
+      "name": "Niello BMW of Elk Grove",
+      "phone": "(916) 687-9000",
+      "street": "8580 Laguna Grove Dr",
+      "website": "https://elkgrove.niello.com/"
+    },
+    "Normandin Chrysler Dodge Jeep Ram FIAT": {
+      "full_address": "900 Capitol Expressway Auto Mall, San Jose, CA 95136",
+      "name": "Normandin Chrysler Dodge Jeep Ram FIAT",
+      "phone": "408-528-2848",
+      "street": "900 Capitol Expressway Auto Mall",
+      "website": "https://www.normandinchryslerjeep.net/"
+    },
+    "North Bay Ford": {
+      "full_address": "1999 Soquel Ave, Santa Cruz, CA 95062",
+      "name": "North Bay Ford",
+      "phone": "831-226-8300",
+      "street": "1999 Soquel Ave",
+      "website": "https://northbayford.com/"
+    },
+    "Novato Toyota": {
+      "full_address": "115 Vintage Way, Novato, CA 94945",
+      "name": "Novato Toyota",
+      "phone": "(415) 897-3191",
+      "street": "115 Vintage Way",
+      "website": "https://www.novatotoyota.com/"
+    },
+    "Oakland Acura": {
+      "full_address": "6701 Oakport St., Oakland, CA 94621",
+      "name": "Oakland Acura",
+      "phone": "510-444-8383",
+      "street": "6701 Oakport St.",
+      "website": "https://oaklandacura.com/"
+    },
+    "Ocean Honda": {
+      "full_address": "3801 Soquel Dr, Soquel, CA 95073",
+      "name": "Ocean Honda",
+      "phone": "(831) 464-1500",
+      "street": "3801 Soquel Dr",
+      "website": "https://www.oceanhondasantacruz.com/"
+    },
+    "Ocean Honda of Burlingame": {
+      "full_address": "200 California Dr, Burlingame, CA 94010",
+      "name": "Ocean Honda of Burlingame",
+      "phone": "(650) 579-6800",
+      "street": "200 California Dr",
+      "website": "https://oceanhondaburlingame.com/"
+    },
+    "One Toyota of Oakland": {
+      "full_address": "8181 Oakport St, Oakland, CA 94621",
+      "name": "One Toyota of Oakland",
+      "phone": "(510) 569-1111",
+      "street": "8181 Oakport St",
+      "website": "https://onetoyota.com/"
+    },
+    "Peter Pan BMW": {
+      "full_address": "2695 S El Camino Real, San Mateo, CA 94403",
+      "name": "Peter Pan BMW",
+      "phone": "(650) 410-8502",
+      "street": "2695 S El Camino Real",
+      "website": "https://peterpanbmw.com/"
+    },
+    "Phil Waterford's Manteca Ford": {
+      "full_address": "555 North Main St, Manteca, CA 95336",
+      "name": "Phil Waterford's Manteca Ford",
+      "phone": "209-239-3561",
+      "street": "555 North Main St",
+      "website": "https://mantecafm.com/"
+    },
+    "Porsche Burlingame": {
+      "full_address": "1010 Cadillac Way, Burlingame, CA 94010",
+      "name": "Porsche Burlingame",
+      "phone": "(650) 348-0111",
+      "street": "1010 Cadillac Way",
+      "website": "https://burlingame.porsche.com/"
+    },
+    "Porsche Fremont": {
+      "full_address": "5740 Cushing Parkway, Fremont, CA 94538",
+      "name": "Porsche Fremont",
+      "phone": "(510) 550-5784",
+      "street": "5740 Cushing Parkway",
+      "website": "https://porschefremont.com/"
+    },
+    "Porsche Livermore": {
+      "full_address": "3100 Las Positas Road, Livermore, CA 94551",
+      "name": "Porsche Livermore",
+      "phone": "(925) 447-6400",
+      "street": "3100 Las Positas Road",
+      "website": "https://porscheoflivermore.com/"
+    },
+    "Porsche Marin": {
+      "full_address": "900 Redwood Hwy Frontage Rd, Mill Valley, CA 94941",
+      "name": "Porsche Marin",
+      "phone": "415-578-3622",
+      "street": "900 Redwood Hwy Frontage Rd",
+      "website": "https://porschemarin.com/"
+    },
+    "Porsche Redwood City": {
+      "full_address": "3636 Haven Avenue, Redwood City, CA 94063",
+      "name": "Porsche Redwood City",
+      "phone": "(650) 701-9200",
+      "street": "3636 Haven Avenue",
+      "website": "https://porscheredwoodcity.com/"
+    },
+    "Porsche Rocklin": {
+      "full_address": "4525 Granite Drive, Rocklin, CA 95677",
+      "name": "Porsche Rocklin",
+      "phone": "(916) 625-8300",
+      "street": "4525 Granite Drive",
+      "website": "https://porscherocklin.com/"
+    },
+    "Porsche Sacramento": {
+      "full_address": "2200 Auburn Blvd, Sacramento, CA 95821",
+      "name": "Porsche Sacramento",
+      "phone": "(916) 971-2100",
+      "street": "2200 Auburn Blvd",
+      "website": "https://sacramento.porsche.com/"
+    },
+    "Porsche San Francisco": {
+      "full_address": "500 8th Street, San Francisco, CA 94103",
+      "name": "Porsche San Francisco",
+      "phone": "(415) 687-4973",
+      "street": "500 8th Street",
+      "website": "https://porschesanfrancisco.com/"
+    },
+    "Porsche Stevens Creek": {
+      "full_address": "4155 Stevens Creek Blvd, Santa Clara, CA 95051",
+      "name": "Porsche Stevens Creek",
+      "phone": "(855) 399-5694",
+      "street": "4155 Stevens Creek Blvd",
+      "website": "https://stevenscreek.porsche.com/en"
+    },
+    "Porsche Walnut Creek": {
+      "full_address": "2555 N Main St, Walnut Creek, CA 94597",
+      "name": "Porsche Walnut Creek",
+      "phone": "925-532-0016",
+      "street": "2555 N Main St",
+      "website": "https://porschewalnutcreek.com/"
+    },
+    "Premier Subaru of Fremont": {
+      "full_address": "5601 Cushing Parkway, Fremont, CA 94538",
+      "name": "Premier Subaru of Fremont",
+      "phone": "(510) 319-5500",
+      "street": "5601 Cushing Parkway",
+      "website": "https://www.premiersubaruoffremont.com/"
+    },
+    "Price Ford of Turlock": {
+      "full_address": "5200 N Golden State Blvd, Turlock, CA 95382",
+      "name": "Price Ford of Turlock",
+      "phone": "209-669-5200",
+      "street": "5200 N Golden State Blvd",
+      "website": "https://pricefordofturlock.com/"
+    },
+    "Price Honda of Turlock": {
+      "name": "Price Honda of Turlock",
+      "phone": "(209) 669-5220",
+      "street": "5220 N. Golden State Blvd",
+      "website": "https://www.pricehondaofturlock.com/",
+      "full_address": "5220 N. Golden State Blvd, Turlock, CA 95382",
+      "city": "Turlock",
+      "state": "CA",
+      "zip": "95382"
+    },
+    "Putnam Chrysler Jeep Dodge": {
+      "full_address": "3 California Dr, Burlingame, CA 94010",
+      "name": "Putnam Chrysler Jeep Dodge",
+      "phone": "650-558-5612",
+      "street": "3 California Dr",
+      "website": "https://putnam-dodge-chrysler-jeep.com/"
+    },
+    "Putnam Ford": {
+      "full_address": "101 California Dr, Burlingame, CA 94010",
+      "name": "Putnam Ford",
+      "phone": "650-931-3123",
+      "street": "101 California Dr",
+      "website": "https://putnamfordburlingame.com/"
+    },
+    "Putnam Lexus": {
+      "full_address": "390 Convention Way, Redwood City, CA 94063",
+      "name": "Putnam Lexus",
+      "phone": "(650) 363-8500",
+      "street": "390 Convention Way",
+      "website": "https://putnamlexus.com/"
+    },
+    "Putnam Mazda": {
+      "full_address": "65 California Drive, Burlingame, CA 94010",
+      "name": "Putnam Mazda",
+      "phone": "(650) 558-5685",
+      "street": "65 California Drive",
+      "website": "https://www.putnammazda.com/"
+    },
+    "Putnam Subaru": {
+      "full_address": "85 California Dr, Burlingame, CA 94010",
+      "name": "Putnam Subaru",
+      "phone": "(650) 558-5610",
+      "street": "85 California Dr",
+      "website": "https://www.putnamsubaruofburlingame.com/"
+    },
+    "Putnam Toyota": {
+      "full_address": "50 California Dr, Burlingame, CA 94010",
+      "name": "Putnam Toyota",
+      "phone": "(650) 340-6900",
+      "street": "50 California Dr",
+      "website": "https://putnamtoyota.com/"
+    },
+    "Razzari Dodge Chrysler Jeep": {
+      "full_address": "1605 Auto Center Dr, Merced, CA 95340",
+      "name": "Razzari Dodge Chrysler Jeep",
+      "phone": "209-257-8974",
+      "street": "1605 Auto Center Dr",
+      "website": "https://razzaridodgechrysler.com/"
+    },
+    "Razzari Ford": {
+      "full_address": "1234 Auto Center Dr, Merced, CA 95340",
+      "name": "Razzari Ford",
+      "phone": "209-437-7998",
+      "street": "1234 Auto Center Dr",
+      "website": "https://fordrazzari.com/"
+    },
+    "Rio Vista Dodge Chrysler Jeep Inc": {
+      "full_address": "1006 State Highway 12, Rio Vista, CA 94571",
+      "name": "Rio Vista Dodge Chrysler Jeep Inc",
+      "phone": "707-205-4088",
+      "street": "1006 State Highway 12",
+      "website": "https://riovistadodgechryslerjeep.com/"
+    },
+    "Rio Vista Ford, Inc.": {
+      "full_address": "1010 Highway 12, Rio Vista, CA 94571",
+      "name": "Rio Vista Ford, Inc.",
+      "phone": "707-374-6411",
+      "street": "1010 Highway 12",
+      "website": "https://riovistaford.com/"
+    },
+    "Roseville Toyota": {
+      "full_address": "700 Automall Dr, Roseville, CA 95661",
+      "name": "Roseville Toyota",
+      "phone": "(916) 527-6300",
+      "street": "700 Automall Dr",
+      "website": "https://www.rosevilletoyota.com/"
+    },
+    "Sager Ford": {
+      "full_address": "21 S Main St, Saint Helena, CA 94574",
+      "name": "Sager Ford",
+      "phone": "707-963-2771",
+      "street": "21 S Main St",
+      "website": "https://sagerford.com/"
+    },
+    "San Francisco Honda": {
+      "full_address": "1395 Van Ness Ave, San Francisco, CA 94109",
+      "name": "San Francisco Honda",
+      "phone": "(415) 441-2000",
+      "street": "1395 Van Ness Ave",
+      "website": "https://www.sfhonda.com/"
+    },
+    "San Francisco Toyota": {
+      "full_address": "3800 Geary Blvd, San Francisco, CA 94118",
+      "name": "San Francisco Toyota",
+      "phone": "(415) 750-8300",
+      "street": "3800 Geary Blvd",
+      "website": "https://www.sftoyota.com/"
+    },
+    "San Jose Mitsubishi": {
+      "name": "San Jose Mitsubishi",
+      "phone": "(408) 581-0081",
+      "street": "3396 Stevens Creek Blvd",
+      "website": "https://www.sanjosemitsubishi.com/",
+      "full_address": "3396 Stevens Creek Blvd, San Jose, CA 95117",
+      "city": "San Jose",
+      "state": "CA",
+      "zip": "95117"
+    },
+    "San Leandro Chrysler Dodge Jeep Ram": {
+      "full_address": "1444 Marina Blvd, San Leandro, CA 94577",
+      "name": "San Leandro Chrysler Dodge Jeep Ram",
+      "phone": "510-694-2388",
+      "street": "1444 Marina Blvd",
+      "website": "https://www.sanleandrocdjr.com/"
+    },
+    "San Leandro Honda": {
+      "full_address": "1302 Marina Blvd, San Leandro, CA 94577",
+      "name": "San Leandro Honda",
+      "phone": "(510) 347-5141",
+      "street": "1302 Marina Blvd",
+      "website": "https://www.sanleandrohonda.com/"
+    },
+    "San Leandro Mitsubishi": {
+      "name": "San Leandro Mitsubishi",
+      "phone": "(510) 999-5999",
+      "street": "1066 Marina Blvd",
+      "website": "https://www.sanleandromitsubishi.com/",
+      "full_address": "1066 Marina Blvd, San Leandro, CA 94577",
+      "city": "San Leandro",
+      "state": "CA",
+      "zip": "94577"
+    },
+    "Santa Cruz Subaru": {
+      "full_address": "4100 Auto Plaza Dr, Capitola, CA 95010",
+      "name": "Santa Cruz Subaru",
+      "phone": "(831) 420-1500",
+      "street": "4100 Auto Plaza Dr",
+      "website": "https://www.santacruzsubaru.com/"
+    },
+    "Santa Cruz Toyota": {
+      "full_address": "4200 Auto Plaza Dr, Capitola, CA 95010",
+      "name": "Santa Cruz Toyota",
+      "phone": "(831) 462-4200",
+      "street": "4200 Auto Plaza Dr",
+      "website": "https://santacruztoyota.com/"
+    },
+    "Serramonte Ford": {
+      "full_address": "999 Serramonte Blvd, Colma, CA 94014",
+      "name": "Serramonte Ford",
+      "phone": "844-869-7236",
+      "street": "999 Serramonte Blvd",
+      "website": "https://serramonteford.com/"
+    },
+    "Serramonte Subaru": {
+      "full_address": "707 Serramonte Blvd, Colma, CA 94014",
+      "name": "Serramonte Subaru",
+      "phone": "(650) 550-3700",
+      "street": "707 Serramonte Blvd",
+      "website": "https://www.serramontesubaru.com/"
+    },
+    "Shingle Springs Subaru": {
+      "full_address": "4045 Wild Chaparral Dr, Shingle Springs, CA 95682",
+      "name": "Shingle Springs Subaru",
+      "phone": "(530) 677-8771",
+      "street": "4045 Wild Chaparral Dr",
+      "website": "https://www.shinglespringssubaru.com/"
+    },
+    "Shottenkirk Honda of Davis": {
+      "name": "Shottenkirk Honda of Davis",
+      "phone": "(530) 758-8770",
+      "street": "4343 Chiles Rd",
+      "website": "http://www.shottenkirkdavishonda.com/",
+      "full_address": "4343 Chiles Rd, Davis, CA 95618",
+      "city": "Davis",
+      "state": "CA",
+      "zip": "95618"
+    },
+    "Smothers European Volvo Cars": {
+      "full_address": "2881 Corby Ave., Santa Rosa, CA 95407",
+      "name": "Smothers European Volvo Cars",
+      "phone": "707-542-4810",
+      "street": "2881 Corby Ave.",
+      "website": "https://www.smotherseuropeanvolvocars.com/"
+    },
+    "Sonora Ford": {
+      "full_address": "13254 Mono Way, Sonora, CA 95370",
+      "name": "Sonora Ford",
+      "phone": "209-528-0310",
+      "street": "13254 Mono Way",
+      "website": "https://mysonoraford.com/"
+    },
+    "Steve Hopkins Honda": {
+      "name": "Steve Hopkins Honda",
+      "phone": "(707) 427-1000",
+      "street": "2499 Auto Mall Pkwy",
+      "website": "https://www.stevehopkinshonda.com/",
+      "full_address": "2499 Auto Mall Pkwy, Fairfield, CA 94533",
+      "city": "Fairfield",
+      "state": "CA",
+      "zip": "94533"
+    },
+    "Stevens Creek BMW": {
+      "full_address": "4343 Stevens Creek Blvd, Santa Clara, CA 95051",
+      "name": "Stevens Creek BMW",
+      "phone": "(408) 878-1391",
+      "street": "4343 Stevens Creek Blvd",
+      "website": "https://stevenscreekbmw.com/"
+    },
+    "Stevens Creek Chrysler Jeep Dodge": {
+      "full_address": "4100 Stevens Creek Blvd, San Jose, CA 95129",
+      "name": "Stevens Creek Chrysler Jeep Dodge",
+      "phone": "408-673-9035",
+      "street": "4100 Stevens Creek Blvd",
+      "website": "https://www.stevenscreekcjd.com/"
+    },
+    "Stevens Creek Lincoln": {
+      "full_address": "3155 Stevens Creek Blvd, San Jose, CA 95117",
+      "name": "Stevens Creek Lincoln",
+      "phone": "408-668-3674",
+      "street": "3155 Stevens Creek Blvd",
+      "website": "https://sclincoln.com/"
+    },
+    "Stevens Creek Subaru": {
+      "name": "Stevens Creek Subaru",
+      "phone": "(408) 984-2001",
+      "street": "3225 Stevens Creek Blvd",
+      "website": "https://www.stevenscreeksubaru.com/",
+      "full_address": "3225 Stevens Creek Blvd, Santa Clara, CA 95117",
+      "city": "Santa Clara",
+      "state": "CA",
+      "zip": "95117"
+    },
+    "Stevens Creek Toyota": {
+      "full_address": "4202 Stevens Creek Blvd, San Jose, CA 95129",
+      "name": "Stevens Creek Toyota",
+      "phone": "(408) 984-1234",
+      "street": "4202 Stevens Creek Blvd",
+      "website": "https://stevenscreektoyota.com/"
+    },
+    "Stewart Chrysler Dodge Jeep Ram": {
+      "full_address": "800 Serramonte Blvd, Colma, CA 94014",
+      "name": "Stewart Chrysler Dodge Jeep Ram",
+      "phone": "650-994-9800",
+      "street": "800 Serramonte Blvd",
+      "website": "https://stewartchryslerdodgejeepram.com/"
+    },
+    "Stockton Dodge Chrysler Jeep Ram": {
+      "full_address": "3333 Auto Center Cir, Stockton, CA 95212",
+      "name": "Stockton Dodge Chrysler Jeep Ram",
+      "phone": "209-227-1954",
+      "street": "3333 Auto Center Cir",
+      "website": "https://stocktondodgecorporation.com/"
+    },
+    "Stockton Honda": {
+      "full_address": "2002 E Hammer Lane, Stockton, CA 95210",
+      "name": "Stockton Honda",
+      "phone": "(209) 320-6700",
+      "street": "2002 E Hammer Lane",
+      "website": "http://www.stocktonhonda.com/"
+    },
+    "Stoneridge Chrysler Jeep Dodge of Dublin": {
+      "full_address": "2700 Stoneridge Dr, Pleasanton, CA 94588",
+      "name": "Stoneridge Chrysler Jeep Dodge of Dublin",
+      "phone": "925-479-9090",
+      "street": "2700 Stoneridge Dr",
+      "website": "https://www.stoneridgechryslerjeepdodgeofdublin.com/"
+    },
+    "Subaru of Hayward": {
+      "name": "Subaru of Hayward",
+      "phone": "(510) 826-0000",
+      "street": "25000 Mission Blvd",
+      "website": "https://subaruofhayward.com/",
+      "full_address": "25000 Mission Blvd, Hayward, CA 94544",
+      "city": "Hayward",
+      "state": "CA",
+      "zip": "94544"
+    },
+    "Subaru of Sonora": {
+      "full_address": "13411 Mono Way, Sonora, CA 95370",
+      "name": "Subaru of Sonora",
+      "phone": "(209) 532-5926",
+      "street": "13411 Mono Way",
+      "website": "https://www.subaruofsonora.com/"
+    },
+    "Sunnyvale Chrysler Dodge Jeep Ram": {
+      "full_address": "1176 W El Camino Real, Sunnyvale, CA 94087",
+      "name": "Sunnyvale Chrysler Dodge Jeep Ram",
+      "phone": "408-328-1900",
+      "street": "1176 W El Camino Real",
+      "website": "https://www.sunnyvalecdjr.com/"
+    },
+    "Sunnyvale Ford": {
+      "full_address": "650 East El Camino Real, Sunnyvale, CA 94087",
+      "name": "Sunnyvale Ford",
+      "phone": "855-399-5600",
+      "street": "650 East El Camino Real",
+      "website": "https://sunnyvaleford.com/"
+    },
+    "Sunnyvale Honda": {
+      "full_address": "1048 W El Camino Real, Sunnyvale, CA 94087",
+      "name": "Sunnyvale Honda",
+      "phone": "(408) 720-1999",
+      "street": "1048 W El Camino Real",
+      "website": "https://www.sunnyvalehonda.com/"
+    },
+    "Swickard Toyota 101": {
+      "full_address": "386 Convention Way, Redwood City, CA 94063",
+      "name": "Swickard Toyota 101",
+      "phone": "(650) 365-5000",
+      "street": "386 Convention Way",
+      "website": "https://swickardtoyota101.com/"
+    },
+    "The Ford Store Morgan Hill": {
+      "full_address": "17045 Condit Rd, Morgan Hill, CA 95037",
+      "name": "The Ford Store Morgan Hill",
+      "phone": "408-659-8315",
+      "street": "17045 Condit Rd",
+      "website": "https://fordstoremorganhill.com/"
+    },
+    "The Ford Store San Leandro": {
+      "full_address": "467 Marina Blvd, San Leandro, CA 94577",
+      "name": "The Ford Store San Leandro",
+      "phone": "510-405-6873",
+      "street": "467 Marina Blvd",
+      "website": "https://www.fordsanleandro.com/"
+    },
+    "Thompson's Toyota of Placerville": {
+      "full_address": "140 Forni Rd, Placerville, CA 95667",
+      "name": "Thompson's Toyota of Placerville",
+      "phone": "(530) 622-6232",
+      "street": "140 Forni Rd",
+      "website": "https://thompsonstoyota.com/"
+    },
+    "Thompsons Chrysler Dodge Jeep Ram": {
+      "full_address": "126 Forni Rd, Placerville, CA 95667",
+      "name": "Thompsons Chrysler Dodge Jeep Ram",
+      "phone": "530-317-3512",
+      "street": "126 Forni Rd",
+      "website": "https://thompsonschryslerdodgejeepram.com/"
+    },
+    "Towne Ford Sales": {
+      "full_address": "1-A Bair Island Rd, Redwood City, CA 94063",
+      "name": "Towne Ford Sales",
+      "phone": "650-366-5747",
+      "street": "1-A Bair Island Rd",
+      "website": "https://www.towneford.com/"
+    },
+    "Toyota Marin": {
+      "full_address": "445 Francisco Blvd E, San Rafael, CA 94901",
+      "name": "Toyota Marin",
+      "phone": "(415) 524-7770",
+      "street": "445 Francisco Blvd E",
+      "website": "https://toyotamarin.com/"
+    },
+    "Toyota Sunnyvale": {
+      "full_address": "898 W El Camino Real, Sunnyvale, CA 94087",
+      "name": "Toyota Sunnyvale",
+      "phone": "(408) 245-6640",
+      "street": "898 W El Camino Real",
+      "website": "https://toyotasunnyvale.com/"
+    },
+    "Toyota Town": {
+      "full_address": "2150 E Hammer Lane, Stockton, CA 95210",
+      "name": "Toyota Town",
+      "phone": "(209) 473-2513",
+      "street": "2150 E Hammer Lane",
+      "website": "https://toyotaofstockton.com/"
+    },
+    "Toyota of Berkeley": {
+      "full_address": "2400 Shattuck Ave, Berkeley, CA 94704",
+      "name": "Toyota of Berkeley",
+      "phone": "(510) 845-2530",
+      "street": "2400 Shattuck Ave",
+      "website": "https://toyotaofberkeley.com/"
+    },
+    "Toyota of Vallejo": {
+      "full_address": "201 Auto Mall Columbus Parkway, Vallejo, CA 94591",
+      "name": "Toyota of Vallejo",
+      "phone": "(707) 552-4545",
+      "street": "201 Auto Mall Columbus Parkway",
+      "website": "https://toyotavallejo.com/"
+    },
+    "Tracy Chrysler Dodge Jeep Ram": {
+      "full_address": "3460 Naglee Rd, Tracy, CA 95304",
+      "name": "Tracy Chrysler Dodge Jeep Ram",
+      "phone": "209-885-8730",
+      "street": "3460 Naglee Rd",
+      "website": "https://www.tracycdjr.com/"
+    },
+    "Tracy Ford": {
+      "full_address": "3500 Auto Plaza Way, Tracy, CA 95304",
+      "name": "Tracy Ford",
+      "phone": "855-824-6628",
+      "street": "3500 Auto Plaza Way",
+      "website": "https://tracyford.com/"
+    },
+    "Tracy Honda": {
+      "full_address": "3450 Auto Plaza Way, Tracy, CA 95304",
+      "name": "Tracy Honda",
+      "phone": "(209) 832-1400",
+      "street": "3450 Auto Plaza Way",
+      "website": "https://tracyhonda.com/"
+    },
+    "Tracy Toyota": {
+      "full_address": "2895 Naglee Rd, Tracy, CA 95304",
+      "name": "Tracy Toyota",
+      "phone": "(209) 834-1111",
+      "street": "2895 Naglee Rd",
+      "website": "https://tracytoyota.com/"
+    },
+    "Turlock Chrysler Dodge Jeep Ram": {
+      "full_address": "1600 Auto Mall Dr, Turlock, CA 95380",
+      "name": "Turlock Chrysler Dodge Jeep Ram",
+      "phone": "209-638-7744",
+      "street": "1600 Auto Mall Dr",
+      "website": "https://www.turlockchryslerdodgejeepram.com/"
+    },
+    "Vacaville Honda": {
+      "full_address": "751 Orange Dr, Vacaville, CA 95687",
+      "name": "Vacaville Honda",
+      "phone": "(707) 449-5900",
+      "street": "751 Orange Dr",
+      "website": "https://www.vacavillehonda.com/"
+    },
+    "Vallejo Chrysler Dodge Jeep Ram": {
+      "full_address": "4325 Sonoma Blvd, Vallejo, CA 94589",
+      "name": "Vallejo Chrysler Dodge Jeep Ram",
+      "phone": "707-682-0924",
+      "street": "4325 Sonoma Blvd",
+      "website": "https://www.vallejochryslerdodgejeepram.com/"
+    },
+    "Valley BMW": {
+      "full_address": "4725 McHenry Ave, Modesto, CA 95356",
+      "name": "Valley BMW",
+      "phone": "(209) 259-6467",
+      "street": "4725 McHenry Ave",
+      "website": "https://valley-bmw.com/"
+    },
+    "Valley Lexus": {
+      "full_address": "4701 McHenry Ave, Modesto, CA 95356",
+      "name": "Valley Lexus",
+      "phone": "(209) 661-7506",
+      "street": "4701 McHenry Ave",
+      "website": "https://valleylexus.com/"
+    },
+    "Victory Honda of Morgan Hill": {
+      "full_address": "17100 Laurel Rd, Morgan Hill, CA 95037",
+      "name": "Victory Honda of Morgan Hill",
+      "phone": "(408) 500-3000",
+      "street": "17100 Laurel Rd",
+      "website": "https://victoryhondamorganhill.com/"
+    },
+    "Victory Honda of San Bruno": {
+      "full_address": "345 El Camino Real, San Bruno, CA 94066",
+      "name": "Victory Honda of San Bruno",
+      "phone": "(650) 873-0800",
+      "street": "345 El Camino Real",
+      "website": "https://www.victorysanbruno.com/"
+    },
+    "Victory Toyota of San Bruno": {
+      "full_address": "222 San Bruno Ave E, San Bruno, CA 94066",
+      "name": "Victory Toyota of San Bruno",
+      "phone": "(650) 635-1000",
+      "street": "222 San Bruno Ave E",
+      "website": "https://victorytoyotasanbruno.com/"
+    },
+    "W. C. Sanderson Ford": {
+      "full_address": "453 Healdsburg Ave, Healdsburg, CA 95448",
+      "name": "W. C. Sanderson Ford",
+      "phone": "707-723-0041",
+      "street": "453 Healdsburg Ave",
+      "website": "https://wcsandersonford.com/"
+    },
+    "Walnut Creek Chrysler Jeep Dodge Ram": {
+      "full_address": "2404 N Main St, Walnut Creek, CA 94596",
+      "name": "Walnut Creek Chrysler Jeep Dodge Ram",
+      "phone": "925-937-5060",
+      "street": "2404 N Main St",
+      "website": "https://www.walnutcreekcjdr.com/"
+    },
+    "Walnut Creek Ford": {
+      "full_address": "1800 North Main St, Walnut Creek, CA 94596",
+      "name": "Walnut Creek Ford",
+      "phone": "925-932-2900",
+      "street": "1800 North Main St",
+      "website": "https://walnutcreekford.com/"
+    },
+    "Walnut Creek Honda": {
+      "full_address": "1707 N. Main St, Walnut Creek, CA 94596",
+      "name": "Walnut Creek Honda",
+      "phone": "(925) 934-0530",
+      "street": "1707 N. Main St",
+      "website": "https://www.walnutcreekhonda.com/"
+    },
+    "Watsonville Chrysler Dodge Jeep Ram": {
+      "full_address": "555 Auto Center Drive, Watsonville, CA 95076",
+      "name": "Watsonville Chrysler Dodge Jeep Ram",
+      "phone": "831-750-3431",
+      "street": "555 Auto Center Drive",
+      "website": "https://watsonvillecdjr.com/"
+    },
+    "Watsonville Ford": {
+      "full_address": "550 Auto Center Dr, Watsonville, CA 95076",
+      "name": "Watsonville Ford",
+      "phone": "831-539-4015",
+      "street": "550 Auto Center Dr",
+      "website": "https://watsonvilleford.com/"
+    },
+    "Weatherford BMW": {
+      "full_address": "735 Ashby Ave, Berkeley, CA 94710",
+      "name": "Weatherford BMW",
+      "phone": "(510) 495-0810",
+      "street": "735 Ashby Ave",
+      "website": "https://weatherfordbmw.com/"
+    },
+    "Woodland Ford": {
+      "full_address": "524 Quality Circle, Woodland, CA 95776",
+      "name": "Woodland Ford",
+      "phone": "530-490-2782",
+      "street": "524 Quality Circle",
+      "website": "https://woodlandford.com/"
+    }
+  }
+}

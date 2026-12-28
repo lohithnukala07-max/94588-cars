@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f3efe5">
+  <meta name="description" content="94588 Cars — new cars from named showrooms within 100 miles of Pleasanton, California, with lowest-price matching and a price-history watchlist.">
+  <title>94588 Cars — New cars from showrooms near Pleasanton. One place.</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2312202a'/%3E%3Crect x='12' y='22' width='40' height='22' rx='5' fill='%23d8ff3e'/%3E%3Ctext x='32' y='38' text-anchor='middle' font-family='Arial,sans-serif' font-weight='800' font-size='13' fill='%2312202a'%3E94588%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#resultsTop">Skip to car listings</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#all" data-action="go-view" data-view="all" aria-label="94588 Cars — home">
+        <span class="brand-plate" aria-hidden="true">
+          <span class="brand-plate-top">CALIFORNIA</span>
+          <span class="brand-plate-zip">94588</span>
+        </span>
+        <span class="brand-word">Cars<span class="brand-dot">.</span></span>
+      </a>
+
+      <nav class="nav-tabs" aria-label="Main views">
+        <button type="button" class="nav-tab" data-action="go-view" data-view="all" aria-current="page">New cars</button>
+        <button type="button" class="nav-tab" data-action="go-view" data-view="best">Best price</button>
+        <button type="button" class="nav-tab" data-action="go-view" data-view="watchlist">Watchlist <span class="tab-badge" id="watchTabCount" hidden>0</span></button>
+        <button type="button" class="nav-tab" data-action="go-view" data-view="sources">Data sources</button>
+      </nav>
+
+      <div class="header-status">
+        <div class="freshness" aria-live="polite">
+          <strong id="updatedMain">Loading listings…</strong>
+          <span id="updatedSub">Connecting to local data</span>
+        </div>
+        <button type="button" class="refresh-btn" id="refreshBtn" title="Fetch fresh listings from every data source" aria-label="Refresh listings">
+          <span class="refresh-spinner" id="refreshSpinner" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
+          </span>
+          <span id="refreshLabel">Refresh</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="error-banner" id="errorBanner" role="alert" hidden>
+    <div class="error-banner-inner">
+      <span class="error-banner-dot" aria-hidden="true"></span>
+      <p id="errorBannerText"></p>
+      <button type="button" class="btn btn-sm btn-ghost" data-action="retry-load">Try again</button>
+      <button type="button" class="icon-btn" data-action="dismiss-error" aria-label="Dismiss error">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero + live stats -->
+    <section id="heroSection" aria-labelledby="heroTitle">
+      <div class="hero-wrap">
+        <div class="hero">
+          <div class="hero-copy">
+            <p class="hero-eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Pleasanton, CA · ZIP 94588 · 100-mile radius</p>
+            <h1 id="heroTitle">New cars near Pleasanton.<br><em>One place.</em></h1>
+            <p class="hero-sub">See what nearby showrooms are asking for new cars, compare the same car across dealers, and keep the lowest price in view. Full details on each card. No made-up listings.</p>
+            <ul class="hero-pills" aria-label="Highlights">
+              <li>New cars only</li>
+              <li>Named showrooms only</li>
+              <li>Lowest price shown</li>
+            </ul>
+          </div>
+
+          <div class="hero-visual" aria-hidden="true">
+            <div class="radar">
+              <span class="radar-ring ring-1"></span>
+              <span class="radar-ring ring-2"></span>
+              <span class="radar-ring ring-3"></span>
+              <span class="radar-spoke spoke-v"></span>
+              <span class="radar-spoke spoke-h"></span>
+              <span class="radar-blip blip-1"></span>
+              <span class="radar-blip blip-2"></span>
+              <span class="radar-blip blip-3"></span>
+              <span class="radar-blip blip-4"></span>
+              <span class="radar-blip blip-5"></span>
+              <span class="radar-corner corner-n">N</span>
+              <span class="radar-corner corner-e">E</span>
+              <span class="radar-corner corner-s">S</span>
+              <span class="radar-corner corner-w">W</span>
+              <div class="radar-center">
+                <span class="radar-center-kicker">ZIP</span>
+                <strong>94588</strong>
+                <span class="radar-center-place">Pleasanton</span>
+              </div>
+              <span class="radar-range">100 mi radius</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="stats" aria-label="Live listing totals">
+          <div class="stat">
+            <span class="stat-value" id="statCars">—</span>
+            <span class="stat-label">New cars in range</span>
+            <span class="stat-note">From showrooms inside 100 miles of 94588</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value" id="statDealers">—</span>
+            <span class="stat-label">Showrooms</span>
+            <span class="stat-note">Named new-car dealerships</span>
+          </div>
+          <div class="stat stat-accent">
+            <span class="stat-value" id="statMatches">—</span>
+            <span class="stat-label">Same-car matches</span>
+            <span class="stat-note">Listed at more than one showroom</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value stat-price" id="statCheapest">—</span>
+            <span class="stat-label">Lowest new-car price</span>
+            <span class="stat-note">Cheapest new car in the current pull</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Browse: All cars + Best price share filters -->
+    <section id="browseSection" class="view-section" aria-label="Browse cars">
+      <div class="workspace">
+        <div class="filters-overlay" id="filtersOverlay" aria-hidden="true"></div>
+
+        <aside class="filters-panel" id="filtersPanel" aria-label="Filter cars">
+          <div class="filters-drawer-head">
+            <div>
+              <span class="panel-kicker">Refine</span>
+              <h3>Filters</h3>
+            </div>
+            <button type="button" class="icon-btn filters-close" id="filtersClose" aria-label="Close filters">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+            </button>
+          </div>
+
+          <form id="filtersForm" novalidate autocomplete="off">
+            <div class="filter-group brand-filter-group" role="group" aria-labelledby="brandLabel">
+              <div class="brand-head-row">
+                <span class="filter-legend" id="brandLabel">Brands</span>
+                <span class="brand-summary" id="brandSummary"></span>
+              </div>
+              <p class="brand-hint">Popular affordable brands are checked by default. Check or uncheck any brand.</p>
+              <div class="brand-actions">
+                <button type="button" class="brand-quick-btn" data-action="brands-default">Popular 11</button>
+                <button type="button" class="brand-quick-btn" data-action="brands-all">All brands</button>
+                <button type="button" class="brand-quick-btn" data-action="brands-none">Clear</button>
+              </div>
+              <div class="brand-options" id="brandOptions"></div>
+            </div>
+
+            <div class="filter-group">
+              <span class="filter-legend" id="yearLabel">Model year</span>
+              <div class="range-pair" role="group" aria-labelledby="yearLabel">
+                <label class="sr-only" for="filter-year-min">Minimum year</label>
+                <input id="filter-year-min" type="number" inputmode="numeric" min="2024" max="2027" step="1" placeholder="2024" value="2024">
+                <span class="range-dash" aria-hidden="true">–</span>
+                <label class="sr-only" for="filter-year-max">Maximum year</label>
+                <input id="filter-year-max" type="number" inputmode="numeric" min="2024" max="2027" step="1" placeholder="2027" value="2027">
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <span class="filter-legend" id="priceLabel">Price</span>
+              <div class="range-pair" role="group" aria-labelledby="priceLabel">
+                <label class="sr-only" for="filter-price-min">Minimum price</label>
+                <div class="input-money"><span aria-hidden="true">$</span><input id="filter-price-min" type="number" inputmode="numeric" min="0" step="500" placeholder="Min"></div>
+                <span class="range-dash" aria-hidden="true">–</span>
+                <label class="sr-only" for="filter-price-max">Maximum price</label>
+                <div class="input-money"><span aria-hidden="true">$</span><input id="filter-price-max" type="number" inputmode="numeric" min="0" step="500" placeholder="Max"></div>
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <label for="filter-body">Body type</label>
+              <div class="select-wrap">
+                <select id="filter-body"><option value="">All body types</option></select>
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <label for="filter-fuel">Fuel</label>
+              <div class="select-wrap">
+                <select id="filter-fuel"><option value="">All fuel types</option></select>
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <label for="filter-drivetrain">Drivetrain</label>
+              <div class="select-wrap">
+                <select id="filter-drivetrain"><option value="">All drivetrains</option></select>
+              </div>
+            </div>
+
+            <button type="button" class="more-filters-toggle" id="moreFiltersToggle" aria-expanded="false" aria-controls="moreFilters">
+              <span id="moreFiltersLabel">More filters</span>
+              <span class="more-filters-chevron" aria-hidden="true">⌄</span>
+            </button>
+
+            <div class="more-filters" id="moreFilters" hidden>
+              <div class="filter-group">
+                <label for="filter-make">Make</label>
+                <div class="select-wrap">
+                  <select id="filter-make"><option value="">All makes</option></select>
+                </div>
+              </div>
+
+              <div class="filter-group">
+                <label for="filter-model">Model</label>
+                <div class="select-wrap">
+                  <select id="filter-model" disabled><option value="">Choose a make first</option></select>
+                </div>
+              </div>
+
+              <div class="filter-group">
+                <span class="filter-legend" id="mileageLabel">Mileage</span>
+                <div class="range-pair" role="group" aria-labelledby="mileageLabel">
+                  <label class="sr-only" for="filter-mileage-min">Minimum mileage</label>
+                  <input id="filter-mileage-min" type="number" inputmode="numeric" min="0" step="1000" placeholder="Min mi">
+                  <span class="range-dash" aria-hidden="true">–</span>
+                  <label class="sr-only" for="filter-mileage-max">Maximum mileage</label>
+                  <input id="filter-mileage-max" type="number" inputmode="numeric" min="0" step="1000" placeholder="Max mi">
+                </div>
+              </div>
+
+              <div class="filter-group">
+                <label for="filter-dealer">Showroom</label>
+                <div class="select-wrap">
+                  <select id="filter-dealer"><option value="">All showrooms</option></select>
+                </div>
+              </div>
+
+              <div class="filter-group">
+                <div class="label-row">
+                  <label for="filter-distance">Distance from 94588</label>
+                  <output id="distanceOut" for="filter-distance">100 mi</output>
+                </div>
+                <input id="filter-distance" class="range-slider" type="range" min="5" max="100" step="5" value="100">
+                <div class="range-scale" aria-hidden="true"><span>5 mi</span><span>100 mi</span></div>
+              </div>
+            </div>
+
+            <div class="filter-actions">
+              <button type="button" class="btn btn-ghost" id="resetFilters">Reset all filters</button>
+              <button type="button" class="btn btn-primary filters-apply" id="filtersApply">Show cars</button>
+            </div>
+          </form>
+        </aside>
+
+        <div class="results-main" id="resultsTop" tabindex="-1">
+          <div class="results-head">
+            <div>
+              <span class="section-kicker" id="viewKicker">Browse all new cars</span>
+              <h2 id="viewTitle">New cars near 94588</h2>
+              <p id="viewDesc">Every new car from named showrooms inside 100 miles, with duplicate cars merged to the lowest price.</p>
+            </div>
+          </div>
+
+          <div class="results-toolbar">
+            <label class="search-box" for="searchInput">
+              <span class="search-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg>
+              </span>
+              <input id="searchInput" type="search" placeholder="Search make, model, showroom, VIN…" autocomplete="off" spellcheck="false" aria-label="Search new cars">
+              <button type="button" class="search-clear" id="searchClear" aria-label="Clear search" hidden>
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+              </button>
+            </label>
+
+            <button type="button" class="btn btn-ghost mobile-filter-btn" id="openFilters" aria-controls="filtersPanel" aria-expanded="false">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>
+              Filters
+              <span class="filter-count" id="filterCountBadge" hidden>0</span>
+            </button>
+
+            <div class="sort-wrap" id="sortWrap">
+              <label for="sortSelect">Sort</label>
+              <div class="select-wrap">
+                <select id="sortSelect">
+                  <option value="price_asc">Price: low to high</option>
+                  <option value="price_desc">Price: high to low</option>
+                  <option value="mileage_asc">Mileage: low to high</option>
+                  <option value="year_desc">Year: newest first</option>
+                  <option value="distance_asc">Distance: nearest first</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="fixed-sort" id="fixedSort" hidden>
+              <span>Ranked by</span>
+              <strong>Lowest price first</strong>
+            </div>
+          </div>
+
+          <div class="best-note" id="bestNote" hidden>
+            <span class="best-note-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M17 7.5c0-1.7-2.2-3-5-3s-5 1.3-5 3 1.6 2.5 5 3.2 5 1.6 5 3.3-2.2 3-5 3-5-1.3-5-3"/></svg>
+            </span>
+            <div>
+              <strong>Best price, ranked.</strong> The cheapest new-car asking prices under your filters come first. When the same car is listed at several showrooms, it appears once at its lowest price and the other showrooms sit underneath.
+            </div>
+          </div>
+
+          <div class="active-chips" id="activeChips" aria-label="Active filters"></div>
+
+          <div class="results-meta">
+            <span id="resultsCount">Loading cars…</span>
+            <span class="results-meta-note" id="resultsFootnote"></span>
+          </div>
+
+          <div id="browseContent" aria-live="polite"></div>
+          <nav class="pagination" id="pagination" aria-label="Listing pages" hidden></nav>
+        </div>
+      </div>
+    </section>
+
+    <!-- Watchlist -->
+    <section id="watchView" class="view-section standalone-view" hidden aria-labelledby="watchTitle">
+      <div class="standalone-head">
+        <span class="section-kicker">Track the cheapest</span>
+        <h2 id="watchTitle">Your watchlist</h2>
+        <p>Save new cars you care about. Every refresh saves a new price snapshot, so you can see if a car went down or up.</p>
+      </div>
+      <div id="watchList" class="watch-list" aria-live="polite"></div>
+    </section>
+
+    <!-- Data sources -->
+    <section id="sourcesView" class="view-section standalone-view" hidden aria-labelledby="sourcesTitle">
+      <div class="standalone-head">
+        <span class="section-kicker">Transparency</span>
+        <h2 id="sourcesTitle">Where these cars come from.</h2>
+        <p>94588 Cars pulls directly from public listing sources and dealer inventory feeds. Nothing here is made up. Each source below says what is included, what is blocked, and how fresh its data is.</p>
+      </div>
+      <div id="sourcesContent" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <div class="footer-brand">
+        <span class="footer-plate" aria-hidden="true">94588</span>
+        <div>
+          <strong>94588 Cars</strong>
+          <span>New cars from showrooms near Pleasanton. One place.</span>
+        </div>
+      </div>
+      <p class="footer-note">Prices are showroom asking prices for new cars before taxes and fees. Cars can sell between refreshes. Distance is straight-line miles from the center of ZIP 94588.</p>
+      <button type="button" class="footer-link" data-action="go-view" data-view="sources">How the data works →</button>
+    </div>
+  </footer>
+
+  <!-- Car details modal -->
+  <div class="modal-overlay" id="modalOverlay" hidden>
+    <div class="modal" id="carModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" tabindex="-1">
+      <button type="button" class="modal-x icon-btn" id="modalClose" data-action="close-modal" aria-label="Close car details">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <div class="toast-stack" id="toastStack" aria-live="polite" aria-atomic="false"></div>
+</body>
+</html>

@@ -1,0 +1,12 @@
+# Large local database and generated data (rebuilt by the local server and the cloud job)
+data/cars.db
+data/cars.db-*
+public/data/cars.json
+public/data/*.tmp
+
+# Tools and local state
+.freebuff/
+.preview/
+__pycache__/
+*.pyc
+.DS_Store

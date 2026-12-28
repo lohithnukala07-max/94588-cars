@@ -1,0 +1,534 @@
+{
+ "albany-subaru|albany|94706": {
+  "checked_at": "2026-12-27T22:52:58Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.albanysubaru.com/"
+ },
+ "anderson-honda|palo-alto|94303": {
+  "checked_at": "2026-12-27T22:52:55Z",
+  "http": 200,
+  "status": "no_data",
+  "website": "http://www.andersonhonda.com/"
+ },
+ "auburn-honda|auburn|95603": {
+  "checked_at": "2026-12-27T22:52:56Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.auburnhonda.com/"
+ },
+ "autonation-honda-fremont|fremont|94538": {
+  "checked_at": "2026-12-27T22:52:54Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.autonationhondafremont.com/"
+ },
+ "autonation-honda-roseville|roseville|95661": {
+  "checked_at": "2026-12-27T22:52:56Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "http://www.autonationhondaroseville.com/"
+ },
+ "autonation-subaru-roseville|roseville|95661": {
+  "checked_at": "2026-12-27T22:52:58Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.autonationsubaruroseville.com/"
+ },
+ "berkeley-honda-autocenter|berkeley|94705": {
+  "checked_at": "2026-12-27T22:52:55Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.berkeleyhonda.com/"
+ },
+ "capital-city-honda|sacramento|95821": {
+  "checked_at": "2026-12-27T22:52:56Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.capcityhonda.com/"
+ },
+ "capitol-honda|san-jose|95136": {
+  "checked_at": "2026-12-27T22:52:55Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.capitolhonda.com/"
+ },
+ "capitol-subaru|san-jose|95136": {
+  "checked_at": "2026-12-27T22:52:58Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.capitolsubarusj.com/"
+ },
+ "concord-honda|concord|94520": {
+  "checked_at": "2026-12-27T22:52:55Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.concordhonda.com/"
+ },
+ "cypress-coast-subaru|seaside|93955": {
+  "address": "2 Geary Plz",
+  "checked_at": "2026-12-27T22:52:58Z",
+  "http": 200,
+  "ld_name": "Cypress Coast Subaru",
+  "phone": "(831) 394-8500",
+  "status": "ok",
+  "website": "https://www.cypresscoastsubaru.com/"
+ },
+ "delta-honda|pittsburg|94565": {
+  "checked_at": "2026-12-27T22:52:55Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.deltahonda.com/"
+ },
+ "diablo-subaru-of-walnut-creek|walnut-creek|94597": {
+  "checked_at": "2026-12-27T22:52:56Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.diablosubaru.com/"
+ },
+ "dirito-brothers-walnut-creek-volkswagen|walnut-creek|94596": {
+  "checked_at": "2026-12-27T22:52:58Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.diritovw.com/"
+ },
+ "downtown-subaru|oakland|94611": {
+  "address": "4133 Broadway",
+  "checked_at": "2026-12-27T22:52:54Z",
+  "http": 200,
+  "ld_name": "Downtown Subaru of Oakland",
+  "phone": "(925) 364-5424",
+  "status": "ok",
+  "website": "https://www.subaruofoakland.com/"
+ },
+ "dublin-honda|dublin|94568": {
+  "address": "6300 Dublin Blvd",
+  "checked_at": "2026-12-27T22:52:54Z",
+  "http": 200,
+  "ld_name": "Dublin Honda",
+  "phone": "(925) 828-8030",
+  "status": "ok",
+  "website": "https://www.dublinhonda.com/"
+ },
+ "el-cerrito-honda|el-cerrito|94530": {
+  "address": "11755 San Pablo Ave.",
+  "checked_at": "2026-12-27T22:52:55Z",
+  "http": 200,
+  "ld_name": "El Cerrito Honda",
+  "phone": "(510) 939-2565",
+  "status": "ok",
+  "website": "https://www.elcerritohonda.com/"
+ },
+ "el-dorado-honda|shingle-springs|95682": {
+  "checked_at": "2026-12-27T22:52:58Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.eldoradohonda.com/"
+ },
+ "elk-grove-honda|elk-grove|95757": {
+  "checked_at": "2026-12-27T22:52:58Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.elkgrovehonda.com/"
+ },
+ "elk-grove-subaru|elk-grove|95757": {
+  "checked_at": "2026-12-27T22:52:54Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.elkgrovesubaru.com/"
+ },
+ "envision-honda-of-milpitas|milpitas|95035": {
+  "checked_at": "2026-12-27T22:52:58Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.envisionhondaofmilpitas.com/"
+ },
+ "fairfield-chevrolet|fairfield|94534": {
+  "address": "2501 Martin Rd",
+  "checked_at": "2026-12-27T22:52:58Z",
+  "http": 200,
+  "ld_name": "Fairfield Chevrolet",
+  "phone": "(707) 416-2265",
+  "status": "ok",
+  "website": "https://www.fairfieldchevrolet.net/"
+ },
+ "fairfield-subaru|fairfield|94534": {
+  "address": "2525 Martin Rd",
+  "checked_at": "2026-12-27T22:52:57Z",
+  "http": 200,
+  "ld_name": "Fairfield Subaru",
+  "phone": "(707) 639-9073",
+  "status": "ok",
+  "website": "https://www.fairfieldsubaru.com/"
+ },
+ "folsom-lake-honda|rancho-cordova|95742": {
+  "checked_at": "2026-12-27T22:52:56Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "http://www.folsomlakehonda.com/"
+ },
+ "future-honda|citrus-heights|95621": {
+  "checked_at": "2026-12-27T22:52:56Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.thefuturehonda.com/"
+ },
+ "geweke-kia|yuba-city|95991": {
+  "address": "1234 Sunsweet Blvd",
+  "checked_at": "2026-12-27T22:52:58Z",
+  "http": 200,
+  "ld_name": "Geweke Kia",
+  "phone": "(530) 634-6161",
+  "status": "ok",
+  "website": "https://www.gewekekia.com/"
+ },
+ "gold-rush-subaru|auburn|95603": {
+  "checked_at": "2026-12-27T22:52:57Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.goldrushsubaru.com/"
+ },
+ "hanlees-subaru|napa|94559": {
+  "checked_at": "2026-12-27T22:52:57Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.hanleesnapasubaru.com/"
+ },
+ "hansel-honda|petaluma|94952": {
+  "checked_at": "2026-12-27T22:52:59Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.hanselhonda.com/"
+ },
+ "hansel-subaru|santa-rosa|95407": {
+  "checked_at": "2026-12-27T22:52:57Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.hanselsubaru.com/"
+ },
+ "hayward-honda|hayward|94544": {
+  "address": "25715 Mission Blvd",
+  "checked_at": "2026-12-27T22:52:55Z",
+  "http": 200,
+  "ld_name": "Hayward Honda",
+  "phone": "(855) 324-8694",
+  "status": "ok",
+  "website": "https://www.haywardhonda.com/"
+ },
+ "hayward-nissan|hayward|94544": {
+  "checked_at": "2026-12-27T22:52:58Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.haywardnissan.com/"
+ },
+ "honda-of-oakland|oakland|94611": {
+  "checked_at": "2026-12-27T22:52:55Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.hondaoakland.com/"
+ },
+ "honda-of-serramonte|colma|94014": {
+  "checked_at": "2026-12-27T22:52:55Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.hondaofserramonte.com/"
+ },
+ "honda-of-stevens-creek|san-jose|95129": {
+  "checked_at": "2026-12-27T22:52:55Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.hondaofstevenscreek.com/"
+ },
+ "honda-of-vallejo|vallejo|94591": {
+  "checked_at": "2026-12-27T22:52:57Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.hondaofvallejo.com/"
+ },
+ "honda-san-carlos|san-carlos|94070": {
+  "checked_at": "2026-12-27T22:52:58Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.hondasancarlos.com/"
+ },
+ "hyundai-of-gilroy|gilroy|95020": {
+  "address": "6700 Automall Pkwy",
+  "checked_at": "2026-12-27T22:55:58Z",
+  "http": 200,
+  "ld_name": "Hyundai of Gilroy",
+  "phone": "(408) 842-0400",
+  "status": "ok",
+  "website": "https://www.hyundaiofgilroy.com/"
+ },
+ "kastner-honda|napa|94559": {
+  "checked_at": "2026-12-27T22:52:56Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.kastnerhonda.com/"
+ },
+ "livermore-ford|livermore|94551": {
+  "address": "2266 Kitty Hawk Rd",
+  "checked_at": "2026-12-27T22:52:58Z",
+  "http": 200,
+  "ld_name": "Livermore Ford",
+  "phone": "(925) 533-0105",
+  "status": "ok",
+  "website": "https://www.livermoreford.net/"
+ },
+ "livermore-honda|livermore|94551": {
+  "address": "3200 Las Positas Rd",
+  "checked_at": "2026-12-27T22:52:58Z",
+  "http": 200,
+  "ld_name": "Livermore Honda",
+  "phone": "(925) 273-9720",
+  "status": "ok",
+  "website": "https://www.livermorehonda.com/"
+ },
+ "livermore-subaru|livermore|94551": {
+  "checked_at": "2026-12-27T22:52:57Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.livermoresubaru.com/"
+ },
+ "lodi-honda|lodi|95240": {
+  "checked_at": "2026-12-27T22:52:58Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "http://www.lodihonda.com/"
+ },
+ "maita-subaru|sacramento|95821": {
+  "checked_at": "2026-12-27T22:52:57Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.maitasubaru.com/"
+ },
+ "manly-honda|santa-rosa|95407": {
+  "address": "2777 Corby Ave",
+  "checked_at": "2026-12-27T22:52:58Z",
+  "http": 200,
+  "ld_name": "Manly Honda",
+  "phone": "(707) 542-5377",
+  "status": "ok",
+  "website": "https://www.manlyhonda.com/"
+ },
+ "marin-honda|san-rafael|94901": {
+  "address": "2 Shoreline Parkway",
+  "checked_at": "2026-12-27T22:52:56Z",
+  "http": 200,
+  "ld_name": "Marin Honda",
+  "phone": "(628) 245-0201",
+  "status": "ok",
+  "website": "https://www.marinhonda.com/"
+ },
+ "marin-subaru|san-rafael|94901": {
+  "address": "595 Francisco Blvd E",
+  "checked_at": "2026-12-27T22:52:57Z",
+  "http": 200,
+  "ld_name": "Marin Subaru",
+  "phone": "(415) 454-9240",
+  "status": "ok",
+  "website": "https://www.marinsubaru.com/"
+ },
+ "mazda-san-francisco|san-francisco|94103": {
+  "checked_at": "2026-12-27T22:55:58Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.mazdasanfrancisco.com/"
+ },
+ "mistlin-honda|modesto|95356": {
+  "address": "4754 McHenry Ave",
+  "checked_at": "2026-12-27T22:52:56Z",
+  "http": 200,
+  "ld_name": "Mistlin Honda",
+  "phone": "(209) 549-5000",
+  "status": "ok",
+  "website": "https://www.mistlinhonda.com/"
+ },
+ "modesto-subaru|modesto|95356": {
+  "checked_at": "2026-12-27T22:52:54Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.modestosubaru.com/"
+ },
+ "novato-toyota|novato|94945": {
+  "address": "115 Vintage Way",
+  "checked_at": "2026-12-27T22:52:54Z",
+  "http": 200,
+  "ld_name": "Novato Toyota",
+  "phone": "(415) 897-3191",
+  "status": "ok",
+  "website": "https://www.novatotoyota.com/"
+ },
+ "ocean-honda-of-burlingame|burlingame|94010": {
+  "checked_at": "2026-12-27T22:52:55Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://oceanhondaburlingame.com/"
+ },
+ "ocean-honda|soquel|95073": {
+  "checked_at": "2026-12-27T22:52:56Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.oceanhondasantacruz.com/"
+ },
+ "premier-subaru-of-fremont|fremont|94538": {
+  "checked_at": "2026-12-27T22:52:58Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.premiersubaruoffremont.com/"
+ },
+ "price-honda-of-turlock|turlock|95382": {
+  "address": "5220 N. Golden State Blvd",
+  "checked_at": "2026-12-27T22:52:56Z",
+  "http": 200,
+  "ld_name": "Price Honda of Turlock",
+  "phone": "(209) 669-5220",
+  "status": "ok",
+  "website": "https://www.pricehondaofturlock.com/"
+ },
+ "putnam-mazda|burlingame|94010": {
+  "checked_at": "2026-12-27T22:55:58Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.putnammazda.com/"
+ },
+ "putnam-subaru|burlingame|94010": {
+  "checked_at": "2026-12-27T22:52:56Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.putnamsubaruofburlingame.com/"
+ },
+ "san-francisco-honda|san-francisco|94109": {
+  "checked_at": "2026-12-27T22:52:55Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.sfhonda.com/"
+ },
+ "san-jose-mitsubishi|san-jose|95117": {
+  "address": "3396 Stevens Creek Blvd",
+  "checked_at": "2026-12-27T22:52:55Z",
+  "http": 200,
+  "ld_name": "San Jose Mitsubishi",
+  "phone": "(408) 581-0081",
+  "status": "ok",
+  "website": "https://www.sanjosemitsubishi.com/"
+ },
+ "san-leandro-honda|san-leandro|94577": {
+  "checked_at": "2026-12-27T22:52:55Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.sanleandrohonda.com/"
+ },
+ "san-leandro-mitsubishi|san-leandro|94577": {
+  "address": "1066 Marina Blvd",
+  "checked_at": "2026-12-27T22:55:58Z",
+  "http": 200,
+  "ld_name": "San Leandro Mitsubishi",
+  "phone": "(510) 999-5999",
+  "status": "ok",
+  "website": "https://www.sanleandromitsubishi.com/"
+ },
+ "santa-cruz-subaru|capitola|95010": {
+  "checked_at": "2026-12-27T22:52:57Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.santacruzsubaru.com/"
+ },
+ "serramonte-subaru|colma|94014": {
+  "checked_at": "2026-12-27T22:52:57Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.serramontesubaru.com/"
+ },
+ "shingle-springs-subaru|shingle-springs|95682": {
+  "checked_at": "2026-12-27T22:52:57Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.shinglespringssubaru.com/"
+ },
+ "shottenkirk-honda-of-davis|davis|95618": {
+  "address": "4343 Chiles Rd",
+  "checked_at": "2026-12-27T22:52:59Z",
+  "http": 200,
+  "ld_name": "Shottenkirk Honda of Davis",
+  "phone": "(530) 250-3602",
+  "status": "ok",
+  "website": "http://www.shottenkirkdavishonda.com/"
+ },
+ "steve-hopkins-honda|fairfield|94533": {
+  "address": "2499 Auto Mall Pkwy",
+  "checked_at": "2026-12-27T22:52:56Z",
+  "http": 200,
+  "ld_name": "Steve Hopkins Honda",
+  "phone": "(707) 427-1000",
+  "status": "ok",
+  "website": "https://www.stevehopkinshonda.com/"
+ },
+ "stevens-creek-subaru|santa-clara|95117": {
+  "address": "3225 Stevens Creek Blvd",
+  "checked_at": "2026-12-27T22:52:57Z",
+  "http": 200,
+  "ld_name": "Stevens Creek Subaru",
+  "phone": "(833) 990-4551",
+  "status": "ok",
+  "website": "https://www.stevenscreeksubaru.com/"
+ },
+ "stockton-honda|stockton|95210": {
+  "checked_at": "2026-12-27T22:52:56Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "http://www.stocktonhonda.com/"
+ },
+ "subaru-of-hayward|hayward|94544": {
+  "address": "25000 Mission Blvd",
+  "checked_at": "2026-12-27T22:52:57Z",
+  "http": 200,
+  "ld_name": "Subaru of Hayward",
+  "phone": "(510) 826-0000",
+  "status": "ok",
+  "website": "https://subaruofhayward.com/"
+ },
+ "subaru-of-sonora|sonora|95370": {
+  "checked_at": "2026-12-27T22:52:57Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.subaruofsonora.com/"
+ },
+ "sunnyvale-honda|sunnyvale|94087": {
+  "checked_at": "2026-12-27T22:52:55Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.sunnyvalehonda.com/"
+ },
+ "tracy-honda|tracy|95304": {
+  "checked_at": "2026-12-27T22:52:55Z",
+  "error": "HTTP 308",
+  "http": 308,
+  "status": "error",
+  "website": "http://www.tracyhonda.com/"
+ },
+ "vacaville-honda|vacaville|95687": {
+  "checked_at": "2026-12-27T22:52:58Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.vacavillehonda.com/"
+ },
+ "victory-honda-of-morgan-hill|morgan-hill|95037": {
+  "checked_at": "2026-12-27T22:52:57Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://victoryhondamorganhill.com/"
+ },
+ "victory-honda-of-san-bruno|san-bruno|94066": {
+  "checked_at": "2026-12-27T22:52:55Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.victorysanbruno.com/"
+ },
+ "walnut-creek-honda|walnut-creek|94596": {
+  "checked_at": "2026-12-27T22:52:58Z",
+  "http": 403,
+  "status": "blocked",
+  "website": "https://www.walnutcreekhonda.com/"
+ }
+}
